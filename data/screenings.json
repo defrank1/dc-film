@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-11-28T07:52:15.701Z",
+ "lastUpdated": "2026-11-28T20:05:47.693Z",
  "films": {
   "14th-2026": {
    "title": "14th",
@@ -38,6 +38,20 @@
     "Drama"
    ],
    "tmdbId": 1476614
+  },
+  "all-that-heaven-allows-1955": {
+   "title": "All That Heaven Allows",
+   "year": 1955,
+   "director": "Douglas Sirk",
+   "runtime": 89,
+   "poster": "https://image.tmdb.org/t/p/w342/wlSmIk6iQ8yQhBG795UOOBUs4gF.jpg",
+   "overview": "Two different social classes collide when Cary Scott, a wealthy upper-class widow, falls in love with her much younger and down-to-earth gardener, prompting disapproval and criticism from her children and country club friends.",
+   "genres": [
+    "Drama",
+    "Romance"
+   ],
+   "tmdbId": 43316,
+   "rep": true
   },
   "aontas-2025": {
    "title": "Aontas",
@@ -123,6 +137,21 @@
    "runtime": 150,
    "poster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100004882?referenceScheme=HeadOffice&allowPlaceHolder=true"
   },
+  "black-christmas-1974": {
+   "title": "Black Christmas",
+   "year": 1974,
+   "director": "Bob Clark",
+   "runtime": 98,
+   "poster": "https://image.tmdb.org/t/p/w342/ym0QcbrKNujzDyAU1IHGYUdRWub.jpg",
+   "overview": "As the residents of the Pi Kappa Sigma sorority house prepare for the festive season, a stranger begins to harass them with a series of obscene phone calls.",
+   "genres": [
+    "Horror",
+    "Mystery",
+    "Crime"
+   ],
+   "tmdbId": 16938,
+   "rep": true
+  },
   "black-money-for-white-nights-2026": {
    "title": "Black Money For White Nights",
    "year": 2026,
@@ -164,6 +193,20 @@
     "Mystery"
    ],
    "tmdbId": 1251608
+  },
+  "brazil-1985": {
+   "title": "Brazil",
+   "year": 1985,
+   "director": "Terry Gilliam",
+   "runtime": 143,
+   "poster": "https://image.tmdb.org/t/p/w342/2w09J0KUnVtJvqPYu8N63XjAyCR.jpg",
+   "overview": "Low-level bureaucrat Sam Lowry escapes the monotony of his day-to-day life through a recurring daydream of himself as a virtuous hero saving a beautiful damsel. Investigating a case that led to the wrongful arrest and eventual death of an innocent man instead of wanted terrorist Harry Tuttle, he meets the woman from his daydream, and in trying to help her gets caught in a web of mistaken…",
+   "genres": [
+    "Comedy",
+    "Science Fiction"
+   ],
+   "tmdbId": 68,
+   "rep": true
   },
   "broken-vein-2025": {
    "title": "Broken Vein",
@@ -380,6 +423,36 @@
    "runtime": 159,
    "poster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005789?referenceScheme=HeadOffice&allowPlaceHolder=true"
   },
+  "deep-red-1975": {
+   "title": "Deep Red",
+   "year": 1975,
+   "director": "Dario Argento",
+   "runtime": 127,
+   "poster": "https://image.tmdb.org/t/p/w342/wq7RxV5gMvgO0EKeWpNhegnpJBh.jpg",
+   "overview": "An English pianist living in Rome witnesses the brutal murder of his psychic neighbor. With the help of a tenacious young reporter, he tries to discover the killer using very unconventional methods. The two are soon drawn into a shocking web of dementia and violence.",
+   "genres": [
+    "Horror",
+    "Mystery",
+    "Thriller"
+   ],
+   "tmdbId": 20126,
+   "rep": true
+  },
+  "dial-code-santa-claus-1990": {
+   "title": "Dial Code Santa Claus",
+   "year": 1990,
+   "director": "René Manzor",
+   "runtime": 88,
+   "poster": "https://image.tmdb.org/t/p/w342/3XcvA3QElu0oqEO9xTVGsrKQQIe.jpg",
+   "overview": "Thomas de Frémont, a precocious child obsessed with action films, sets himself up for a terrifying Christmas Eve after he unwittingly makes contact with a deranged psychopath who claims he's Santa Claus.",
+   "genres": [
+    "Thriller",
+    "Horror",
+    "Action"
+   ],
+   "tmdbId": 46959,
+   "rep": true
+  },
   "diary-of-a-chambermaid-2026": {
    "title": "The Diary of a Chambermaid",
    "year": 2026,
@@ -486,6 +559,29 @@
    ],
    "tmdbId": 1655419
   },
+  "eyes-wide-shut-1999": {
+   "title": "Eyes Wide Shut",
+   "year": 1999,
+   "director": "Stanley Kubrick",
+   "runtime": 159,
+   "poster": "https://image.tmdb.org/t/p/w342/knEIz1eNGl5MQDbrEAVWA7iRqF9.jpg",
+   "overview": "After Dr. Bill Harford's wife, Alice, admits to having sexual fantasies about a man she met, Bill becomes obsessed with having a sexual encounter. He discovers an underground sexual group and attends one of their meetings -- and quickly discovers that he is in over his head.",
+   "genres": [
+    "Drama",
+    "Thriller",
+    "Mystery"
+   ],
+   "tmdbId": 345,
+   "rep": true
+  },
+  "fanny-and-alexander-theatrical-version-1982": {
+   "title": "Fanny and Alexander: Theatrical Version",
+   "year": 1982,
+   "director": "Ingmar Bergman",
+   "runtime": 188,
+   "poster": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/197/2026/11/27130332/hINIehr41DPZ4jB0aKoymGJML4.jpg",
+   "rep": true
+  },
   "fantasy-2025": {
    "title": "Fantasy",
    "year": 2025,
@@ -541,6 +637,21 @@
     "History"
    ],
    "tmdbId": 1567441
+  },
+  "go-1999": {
+   "title": "Go",
+   "year": 1999,
+   "director": "Doug Liman",
+   "runtime": 102,
+   "poster": "https://image.tmdb.org/t/p/w342/7UzD5Dmu3jqb2ls4Lnb4SYQqbYm.jpg",
+   "overview": "A supermarket clerk decides to step in for an absent drug dealer, setting off an explosive, comedic chain of events.",
+   "genres": [
+    "Crime",
+    "Comedy",
+    "Thriller"
+   ],
+   "tmdbId": 9430,
+   "rep": true
   },
   "god-will-not-help-2025": {
    "title": "God Will Not Help",
@@ -665,6 +776,20 @@
    ],
    "tmdbId": 1318824
   },
+  "holdovers-2023": {
+   "title": "The Holdovers",
+   "year": 2023,
+   "director": "Alexander Payne",
+   "runtime": 133,
+   "poster": "https://image.tmdb.org/t/p/w342/VHSzNBTwxV8vh7wylo7O9CLdac.jpg",
+   "overview": "A curmudgeonly instructor at a New England prep school is forced to remain on campus during Christmas break to babysit the handful of students with nowhere to go. Eventually, he forms an unlikely bond with one of them — a damaged, brainy troublemaker — and with the school’s head cook, who has just lost a son in Vietnam.",
+   "genres": [
+    "Drama",
+    "Comedy"
+   ],
+   "tmdbId": 840430,
+   "rep": true
+  },
   "hole-1998": {
    "title": "The Hole",
    "year": 1998,
@@ -769,6 +894,19 @@
    ],
    "tmdbId": 1616833
   },
+  "ikiru-1952": {
+   "title": "Ikiru",
+   "year": 1952,
+   "director": "Akira Kurosawa",
+   "runtime": 143,
+   "poster": "https://image.tmdb.org/t/p/w342/dgNTS4EQDDVfkzJI5msKuHu2Ei3.jpg",
+   "overview": "Kanji Watanabe is a middle-aged man who has worked in the same monotonous bureaucratic position for decades. Learning he has cancer, he starts to look for the meaning of his life.",
+   "genres": [
+    "Drama"
+   ],
+   "tmdbId": 3782,
+   "rep": true
+  },
   "ill-be-gone-in-june-2026": {
    "title": "I'll Be Gone in June",
    "year": 2026,
@@ -798,6 +936,19 @@
   },
   "in-waves": {
    "title": "In Waves"
+  },
+  "infiltrators-2012": {
+   "title": "Infiltrators",
+   "year": 2012,
+   "director": "Khaled Jarrar",
+   "runtime": 70,
+   "poster": "https://image.tmdb.org/t/p/w342/k29pC4MHaha8MkinR0FLQy1rrST.jpg",
+   "overview": "Khaled Jarrar followed Palestinians for over four years on their nerve-racking search for openings in the wall at the heavily militarized Qalandia checkpoint in the West Bank.",
+   "genres": [
+    "Documentary"
+   ],
+   "tmdbId": 205810,
+   "rep": true
   },
   "iron-boy-2026": {
    "title": "Iron Boy",
@@ -907,21 +1058,6 @@
    ],
    "tmdbId": 1426957
   },
-  "lord-of-the-rings-the-fellowship-of-the-ring-2001": {
-   "title": "The Lord of the Rings: The Fellowship of the Ring",
-   "year": 2001,
-   "director": "Peter Jackson",
-   "runtime": 179,
-   "poster": "https://image.tmdb.org/t/p/w342/6oom5QYQ2yQTMJIbnvbkBL9cHo6.jpg",
-   "overview": "Young hobbit Frodo Baggins, after inheriting a mysterious ring from his uncle Bilbo, must leave his home in order to keep it from falling into the hands of its evil creator. Along the way, a fellowship is formed to protect the ringbearer and make sure that the ring arrives at its final destination: Mt. Doom, the only place where it can be destroyed.",
-   "genres": [
-    "Adventure",
-    "Fantasy",
-    "Action"
-   ],
-   "tmdbId": 120,
-   "rep": true
-  },
   "lord-of-the-rings-the-return-of-the-king-2003": {
    "title": "The Lord of the Rings: The Return of the King",
    "year": 2003,
@@ -966,6 +1102,20 @@
    "tmdbId": 1356077,
    "rep": true
   },
+  "lovers-on-the-bridge-1991": {
+   "title": "The Lovers on the Bridge",
+   "year": 1991,
+   "director": "Leos Carax",
+   "runtime": 126,
+   "poster": "https://image.tmdb.org/t/p/w342/un81oln6mAv66sqnkgPSpWONUqP.jpg",
+   "overview": "Set against Paris' oldest bridge, the Pont Neuf, while it was closed for repairs, this film is a love story between two young vagrants: Alex, a would be circus performer addicted to alcohol and sedatives and Michele, a painter driven to a life on the streets because of a failed relationship and an affliction which is slowly turning her blind.",
+   "genres": [
+    "Drama",
+    "Romance"
+   ],
+   "tmdbId": 2767,
+   "rep": true
+  },
   "low-lies-the-land-2026": {
    "title": "Low Lies the Land",
    "year": 2026,
@@ -1004,6 +1154,21 @@
     "Horror"
    ],
    "tmdbId": 593643,
+   "rep": true
+  },
+  "metropolitan-1990": {
+   "title": "Metropolitan",
+   "year": 1990,
+   "director": "Whit Stillman",
+   "runtime": 99,
+   "poster": "https://image.tmdb.org/t/p/w342/852ZwTRj9tRxkGOT0Pu0Ep8yimk.jpg",
+   "overview": "A radical student is adopted by a group of young New Yorkers, serves as a catalyst to alter his and their lives. Gathering in a Manhattan apartment, the group of friends meet to discuss social mobility, Fourier's socialism and play bridge in their cocoon of upper-class society - until they are joined by a man with a critical view of their way of life.",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Romance"
+   ],
+   "tmdbId": 15389,
    "rep": true
   },
   "minotaur-2026": {
@@ -1136,6 +1301,21 @@
    "tmdbId": 1593,
    "rep": true
   },
+  "night-of-the-hunter-1955": {
+   "title": "The Night of the Hunter",
+   "year": 1955,
+   "director": "Charles Laughton",
+   "runtime": 93,
+   "poster": "https://image.tmdb.org/t/p/w342/rBka0nFWiHxabHRLr0KfIA8Yiaq.jpg",
+   "overview": "In Depression-era West Virginia, a serial-killing preacher hunts two young children who know the whereabouts of a stash of money.",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Thriller"
+   ],
+   "tmdbId": 3112,
+   "rep": true
+  },
   "nightmare-before-christmas-1993": {
    "title": "The Nightmare Before Christmas",
    "year": 1993,
@@ -1163,17 +1343,18 @@
    ],
    "tmdbId": 1527449
   },
-  "nine-to-five-1980": {
-   "title": "Nine to Five",
-   "year": 1980,
-   "director": "Colin Higgins",
-   "runtime": 110,
-   "poster": "https://image.tmdb.org/t/p/w342/wndwKY8WnSfhCUn7iSXI37dE7yo.jpg",
-   "overview": "Three female employees of a sexist, egotistical, lying, hypocritical bigot find a way to turn the tables on him.",
+  "notes-on-displacement-2022": {
+   "title": "Notes on Displacement",
+   "year": 2022,
+   "director": "Khaled Jarrar",
+   "runtime": 74,
+   "poster": "https://image.tmdb.org/t/p/w342/is08pNU4I1T3CdbMi1qYu07lVNa.jpg",
+   "overview": "The news is full of images of overcrowded boats and vast tent camps. But how much do we really know about what refugees are going through? Notes on Displacement takes a deep dive by following a single family on a grueling journey, destination Germany. Their fear, disorientation, and solidarity is palpable.",
    "genres": [
-    "Comedy"
+    "Documentary",
+    "Family"
    ],
-   "tmdbId": 19494,
+   "tmdbId": 1047332,
    "rep": true
   },
   "once-upon-a-time-in-harlem-2026": {
@@ -1418,6 +1599,35 @@
    ],
    "tmdbId": 1176962
   },
+  "salome-1923": {
+   "title": "Salomé",
+   "year": 1923,
+   "director": "Charles Bryant",
+   "runtime": 74,
+   "poster": "https://image.tmdb.org/t/p/w342/iF3A7Ob9VSKNSCNt3fC72qGWeQv.jpg",
+   "overview": "Based on Oscar Wilde's play, the films tells the story of how Salomé agrees to dance for King Herod in return for the head of John the Baptist.",
+   "genres": [
+    "Drama",
+    "Fantasy",
+    "Horror"
+   ],
+   "tmdbId": 96951,
+   "rep": true
+  },
+  "salome-2024": {
+   "title": "Salomé",
+   "year": 2024,
+   "director": "André Antônio",
+   "runtime": 119,
+   "poster": "https://image.tmdb.org/t/p/w342/zRKOb9xkC1NZ3l3nGySJJoPeO0w.jpg",
+   "overview": "Cecília, a successful young model, returns to Recife, her hometown, to spend Christmas with her mother. One night, a neighbour she hadn’t seen for a long time, João, shows her a bottle with a mysterious and intoxicating green substance. Cecília begins to fall in love with João, but also discovers he is involved in a secret cult around the figure of Salomé, the luxurious biblical princess.",
+   "genres": [
+    "Drama",
+    "Horror"
+   ],
+   "tmdbId": 1291199,
+   "rep": true
+  },
   "scent-of-things-remembered-2025": {
    "title": "The Scent of Things Remembered",
    "year": 2025,
@@ -1455,6 +1665,19 @@
     "Comedy"
    ],
    "tmdbId": 1477104
+  },
+  "some-of-my-best-friends-are-1971": {
+   "title": "Some of My Best Friends Are...",
+   "year": 1971,
+   "director": "Mervyn Nelson",
+   "runtime": 110,
+   "poster": "https://image.tmdb.org/t/p/w342/z9HuIpKnq25cqOYyQKRbb4EughR.jpg",
+   "overview": "Regulars gather at The Blue Jay, a gay bar in Manhattan's Greenwich Village, to celebrate Christmas Eve 1971 with people they consider family.",
+   "genres": [
+    "Drama"
+   ],
+   "tmdbId": 256418,
+   "rep": true
   },
   "spiral-2026": {
    "title": "The Spiral",
@@ -1533,6 +1756,33 @@
    "poster": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/197/2026/10/29134946/nHDvrm1tpaZIE3g5ZENIW7Kfe1E-scaled.jpg",
    "rep": true
   },
+  "tampopo-1985": {
+   "title": "Tampopo",
+   "year": 1985,
+   "director": "Jūzō Itami",
+   "runtime": 115,
+   "poster": "https://image.tmdb.org/t/p/w342/ArYdSuX3zY9fMsE4LqmBl7xJq5R.jpg",
+   "overview": "In this humorous paean to the joys of food, a pair of truck drivers happen onto a decrepit roadside shop selling ramen noodles. The widowed owner, Tampopo, begs them to help her turn her establishment into a paragon of the \"art of noodle-soup making\". Interspersed are satirical vignettes about the importance of food to different aspects of human life.",
+   "genres": [
+    "Comedy"
+   ],
+   "tmdbId": 11830,
+   "rep": true
+  },
+  "tangerine-2015": {
+   "title": "Tangerine",
+   "year": 2015,
+   "director": "Sean Baker",
+   "runtime": 87,
+   "poster": "https://image.tmdb.org/t/p/w342/EKLR5c61XQzBTeMokFrmS3kdt8.jpg",
+   "overview": "It's Christmas Eve in Tinseltown and Sin-Dee is back on the block. Upon hearing that her pimp boyfriend hasn't been faithful during the 28 days she was locked up, the working girl and her best friend, Alexandra, embark on a mission to get to the bottom of the scandalous rumor. Their rip-roaring odyssey leads them through various subcultures of Los Angeles, including an Armenian family dealing…",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "tmdbId": 308084,
+   "rep": true
+  },
   "taste-of-things-2023": {
    "title": "The Taste of Things",
    "year": 2023,
@@ -1547,6 +1797,19 @@
    "tmdbId": 964960,
    "rep": true
   },
+  "thank-you-for-banking-with-us-2025": {
+   "title": "Thank You for Banking with Us",
+   "year": 2025,
+   "director": "Laila Abbas",
+   "runtime": 92,
+   "poster": "https://image.tmdb.org/t/p/w342/pUZqNRPErUlMvtmvRuYsDUGwy02.jpg",
+   "overview": "After finding out that their father left a huge sum of money behind after his death, Mariam and Noura come up with an elaborate scheme to abscond with the money before their brother — who is legally entitled to half the inheritance — finds out about their father’s death.",
+   "genres": [
+    "Drama",
+    "Comedy"
+   ],
+   "tmdbId": 1225590
+  },
   "third-man-1949": {
    "title": "The Third Man",
    "year": 1949,
@@ -1559,6 +1822,21 @@
     "Mystery"
    ],
    "tmdbId": 1092,
+   "rep": true
+  },
+  "tokyo-godfathers-2003": {
+   "title": "Tokyo Godfathers",
+   "year": 2003,
+   "director": "Satoshi Kon",
+   "runtime": 92,
+   "poster": "https://image.tmdb.org/t/p/w342/sPC66btzQlzuRdPKiSDYZ5Hvxgc.jpg",
+   "overview": "On Christmas Eve, three homeless people living on the streets of Tokyo discover a newborn baby among the trash and set out to find its parents.",
+   "genres": [
+    "Animation",
+    "Drama",
+    "Comedy"
+   ],
+   "tmdbId": 13398,
    "rep": true
   },
   "too-many-beasts-2026": {
@@ -1613,6 +1891,18 @@
    "tmdbId": 13368,
    "rep": true
   },
+  "who-is-still-alive-2026": {
+   "title": "Who Is Still Alive",
+   "year": 2026,
+   "director": "Nicolas Wadimoff",
+   "runtime": 113,
+   "poster": "https://image.tmdb.org/t/p/w342/4hNQfIqiCGHMC2N7SIr7nMAl08j.jpg",
+   "overview": "A map of Gaza, its towns, camps and neighbourhoods. White paint on a black ground. Within the crudely drawn outlines, nine refugees who escaped the inferno tell their stories.",
+   "genres": [
+    "Documentary"
+   ],
+   "tmdbId": 1520514
+  },
   "who-killed-santa-claus-1941": {
    "title": "Who Killed Santa Claus?",
    "year": 1941,
@@ -1655,21 +1945,6 @@
     "Crime"
    ],
    "tmdbId": 1514333
-  },
-  "willy-wonka-and-the-chocolate-factory-1971": {
-   "title": "Willy Wonka & the Chocolate Factory",
-   "year": 1971,
-   "director": "Mel Stuart",
-   "runtime": 100,
-   "poster": "https://image.tmdb.org/t/p/w342/vmpsZkrs4Uvkp9r1atL8B3frA63.jpg",
-   "overview": "When eccentric candy man Willy Wonka promises a lifetime supply of sweets and a tour of his chocolate factory to five lucky kids, penniless Charlie Bucket seeks the golden ticket that will make him a winner.",
-   "genres": [
-    "Family",
-    "Fantasy",
-    "Comedy"
-   ],
-   "tmdbId": 252,
-   "rep": true
   },
   "wizard-of-oz-1939": {
    "title": "The Wizard of Oz",
@@ -1738,176 +2013,6 @@
  },
  "screenings": [
   {
-   "film": "willy-wonka-and-the-chocolate-factory-1971",
-   "title": "Willy Wonka & the Chocolate Factory",
-   "venueId": "4eye",
-   "venue": "4EYE Film Center",
-   "date": "2026-11-28",
-   "time": "10:30",
-   "ticketLink": "https://patron.4eyefilmcenter.org/ticketing/4eye/01f74906-9e10-41fa-baf6-e8f20054d73e",
-   "venuePoster": "https://4eyefilmcenter.org/wp-content/uploads/event-posters/8eaa71d7862b0a53634c6c00070fc6fe-small.jpg",
-   "note": "Family Matinee"
-  },
-  {
-   "film": "wild-horse-nine-2026",
-   "title": "Wild Horse Nine",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2026-11-28",
-   "time": "11:00",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=670108~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/wild-horse-nine"
-  },
-  {
-   "film": "my-undesirable-friends-part-ii-exile-ch-1-3-2026",
-   "title": "My Undesirable Friends: Part II - Exile (Ch. 1-3)",
-   "venueId": "afi",
-   "venue": "AFI Silver Theatre",
-   "date": "2026-11-28",
-   "time": "11:20",
-   "ticketLink": "https://silver.afi.com/movies/detail/0100005828",
-   "note": "Preceded by a recorded intro by executive producer Meryl Streep"
-  },
-  {
-   "film": "elsinore-2026",
-   "title": "Elsinore",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2026-11-28",
-   "time": "11:30",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=670097~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/elsinore"
-  },
-  {
-   "film": "night-at-the-museum-2006",
-   "title": "Night at the Museum",
-   "venueId": "afi",
-   "venue": "AFI Silver Theatre",
-   "date": "2026-11-28",
-   "time": "11:30",
-   "ticketLink": "https://silver.afi.com/movies/detail/0100005758",
-   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005758?referenceScheme=HeadOffice&allowPlaceHolder=true",
-   "note": "20th Anniversary"
-  },
-  {
-   "film": "lord-of-the-rings-the-fellowship-of-the-ring-2001",
-   "title": "The Lord of the Rings: The Fellowship of the Ring",
-   "venueId": "afi",
-   "venue": "AFI Silver Theatre",
-   "date": "2026-11-28",
-   "time": "11:45",
-   "ticketLink": "https://silver.afi.com/movies/detail/0100005760",
-   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005760?referenceScheme=HeadOffice&allowPlaceHolder=true",
-   "note": "35mm · 25th Anniversary"
-  },
-  {
-   "film": "hunger-games-sunrise-on-the-reaping-2026",
-   "title": "The Hunger Games: Sunrise on the Reaping",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
-   "date": "2026-11-28",
-   "time": "12:00",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/the-hunger-games-sunrise-on-the-reaping",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/18407-oj.jpg"
-  },
-  {
-   "film": "hunger-games-sunrise-on-the-reaping-2026",
-   "title": "The Hunger Games: Sunrise on the Reaping",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-11-28",
-   "time": "12:30",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "you-can-see-everything-2026",
-   "title": "You Can See Everything",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-11-28",
-   "time": "12:50",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "la-bola-negra-2026",
-   "title": "La Bola Negra",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
-   "date": "2026-11-28",
-   "time": "13:00",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/la-bola-negra",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/28390-oj.jpg",
-   "note": "English subtitles"
-  },
-  {
-   "film": "club-kid-2026",
-   "title": "Club Kid",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
-   "date": "2026-11-28",
-   "time": "13:15",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/club-kid",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/29379-oj.jpg"
-  },
-  {
-   "film": "club-kid-2026",
-   "title": "Club Kid",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-11-28",
-   "time": "13:15",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "hunger-games-sunrise-on-the-reaping-2026",
-   "title": "The Hunger Games: Sunrise on the Reaping",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-11-28",
-   "time": "13:30",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "wild-horse-nine-2026",
-   "title": "Wild Horse Nine",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2026-11-28",
-   "time": "13:35",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=670112~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/wild-horse-nine"
-  },
-  {
-   "film": "in-waves",
-   "title": "In Waves",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-11-28",
-   "time": "13:40",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "nine-to-five-1980",
-   "title": "Nine to Five",
-   "venueId": "afi",
-   "venue": "AFI Silver Theatre",
-   "date": "2026-11-28",
-   "time": "13:45",
-   "ticketLink": "https://silver.afi.com/movies/detail/0100003481",
-   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100003481?referenceScheme=HeadOffice&allowPlaceHolder=true",
-   "series": "In Memoriam: Dolly Parton (1946–2026)",
-   "note": "4K Restoration | AFI’s 100 Years...100 Songs"
-  },
-  {
-   "film": "14th-2026",
-   "title": "14th",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-11-28",
-   "time": "13:50",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
    "film": "danton-1983",
    "title": "Danton",
    "venueId": "nga",
@@ -1917,16 +2022,6 @@
    "ticketLink": "https://www.nga.gov/calendar/wajda-100-literary-adaptations-film/danton?evd=202611281900",
    "series": "Wajda 100 Literary Adaptations",
    "note": "Free · Registration required"
-  },
-  {
-   "film": "elsinore-2026",
-   "title": "Elsinore",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2026-11-28",
-   "time": "14:00",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=670100~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/elsinore"
   },
   {
    "film": "chef-2014",
@@ -4080,9 +4175,9 @@
    "venue": "Suns Cinema",
    "date": "2026-12-02",
    "time": "19:00",
-   "ticketLink": "https://sunscinema.com/purchase/444120/",
-   "infoLink": "https://sunscinema.com/movies/moonstruck/",
-   "venuePoster": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/197/2021/11/19144023/hH5mm3A5r1Bw8uBAJXbAtJxBpPB.jpg"
+   "ticketLink": "https://sunscinema.com/movies/moonstruck/",
+   "venuePoster": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/197/2021/11/19144023/hH5mm3A5r1Bw8uBAJXbAtJxBpPB.jpg",
+   "soldOut": true
   },
   {
    "film": "hunger-games-sunrise-on-the-reaping-2026",
@@ -4154,6 +4249,17 @@
    "ticketLink": "https://silver.afi.com/movies/detail/0100005730",
    "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005730?referenceScheme=HeadOffice&allowPlaceHolder=true",
    "note": "2027 Oscar® Selection, Spain"
+  },
+  {
+   "film": "moonstruck-1987",
+   "title": "Moonstruck",
+   "venueId": "suns",
+   "venue": "Suns Cinema",
+   "date": "2026-12-02",
+   "time": "21:30",
+   "ticketLink": "https://sunscinema.com/purchase/444121/",
+   "infoLink": "https://sunscinema.com/movies/moonstruck/",
+   "venuePoster": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/197/2021/11/19144023/hH5mm3A5r1Bw8uBAJXbAtJxBpPB.jpg"
   },
   {
    "film": "wild-horse-nine-2026",
@@ -4644,6 +4750,16 @@
    "ticketLink": "https://www.landmarktheatres.com/showtimes/"
   },
   {
+   "film": "tampopo-1985",
+   "title": "Tampopo",
+   "venueId": "4eye",
+   "venue": "4EYE Film Center",
+   "date": "2026-12-04",
+   "time": "16:00",
+   "ticketLink": "https://4eyefilmcenter.org/now-playing/#day-2026-12-04",
+   "venuePoster": "https://4eyefilmcenter.org/wp-content/uploads/event-posters/915e1f044c2a42037d1dcdc40c50671a-small.jpg"
+  },
+  {
    "film": "closure-2026",
    "title": "Closure",
    "venueId": "afi",
@@ -4727,6 +4843,16 @@
    "time": "19:00",
    "ticketLink": "https://themiracletheatre.com/events/miracle-on-34th-street-1947-8/",
    "venuePoster": "https://themiracletheatre.com/wp-content/uploads/2026/11/miracle-on-34th-street-1947-7.jpg"
+  },
+  {
+   "film": "eyes-wide-shut-1999",
+   "title": "Eyes Wide Shut",
+   "venueId": "suns",
+   "venue": "Suns Cinema",
+   "date": "2026-12-04",
+   "time": "21:00",
+   "ticketLink": "https://sunscinema.com/purchase/444131/",
+   "infoLink": "https://sunscinema.com/movies/eyes-wide-shut/"
   },
   {
    "film": "flesh-and-fuel-2026",
@@ -4877,6 +5003,17 @@
    "note": "Special Presentation | 2027 Oscar® Selection, Germany"
   },
   {
+   "film": "gremlins-1984",
+   "title": "Gremlins",
+   "venueId": "suns",
+   "venue": "Suns Cinema",
+   "date": "2026-12-05",
+   "time": "18:00",
+   "ticketLink": "https://sunscinema.com/purchase/444135/",
+   "infoLink": "https://sunscinema.com/movies/gremlins/",
+   "venuePoster": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/197/2021/11/19142510/72Y1X9pMSjXQ7mKB6pBEoMhL0OQ.jpg"
+  },
+  {
    "film": "minotaur-2026",
    "title": "Minotaur",
    "venueId": "afi",
@@ -4898,6 +5035,17 @@
    "ticketLink": "https://silver.afi.com/movies/detail/0100005777",
    "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005777?referenceScheme=HeadOffice&allowPlaceHolder=true",
    "note": "2027 Oscar® Selection, Bulgaria"
+  },
+  {
+   "film": "brazil-1985",
+   "title": "Brazil",
+   "venueId": "suns",
+   "venue": "Suns Cinema",
+   "date": "2026-12-05",
+   "time": "20:35",
+   "ticketLink": "https://sunscinema.com/purchase/444134/",
+   "infoLink": "https://sunscinema.com/movies/brazil/",
+   "venuePoster": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/197/2026/11/25134227/2w09J0KUnVtJvqPYu8N63XjAyCR.jpg"
   },
   {
    "film": "spiral-2026",
@@ -4949,6 +5097,16 @@
    "time": "14:00",
    "ticketLink": "https://www.nga.gov/calendar/beginning-and-beginning-again-robert-beavers?evd=202612061900",
    "note": "Free"
+  },
+  {
+   "film": "home-alone-1990",
+   "title": "Home Alone",
+   "venueId": "miracle",
+   "venue": "Miracle Theatre",
+   "date": "2026-12-06",
+   "time": "14:00",
+   "ticketLink": "https://themiracletheatre.com/events/home-alone-13/",
+   "venuePoster": "https://themiracletheatre.com/wp-content/uploads/2026/11/home-alone-10.jpg"
   },
   {
    "film": "scent-of-things-remembered-2025",
@@ -5013,6 +5171,17 @@
    "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005427?referenceScheme=HeadOffice&allowPlaceHolder=true"
   },
   {
+   "film": "who-is-still-alive-2026",
+   "title": "Who Is Still Alive",
+   "venueId": "suns",
+   "venue": "Suns Cinema",
+   "date": "2026-12-06",
+   "time": "18:00",
+   "ticketLink": "https://sunscinema.com/purchase/444149/",
+   "infoLink": "https://sunscinema.com/movies/who-is-still-alive/",
+   "venuePoster": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/197/2026/11/27120916/4hNQfIqiCGHMC2N7SIr7nMAl08j-scaled.jpg"
+  },
+  {
    "film": "minotaur-2026",
    "title": "Minotaur",
    "venueId": "afi",
@@ -5055,6 +5224,17 @@
    "time": "19:00",
    "ticketLink": "https://themiracletheatre.com/events/miracle-on-34th-street-1947-7/",
    "venuePoster": "https://themiracletheatre.com/wp-content/uploads/2026/11/miracle-on-34th-street-1947-7.jpg"
+  },
+  {
+   "film": "thank-you-for-banking-with-us-2025",
+   "title": "Thank You for Banking with Us",
+   "venueId": "suns",
+   "venue": "Suns Cinema",
+   "date": "2026-12-06",
+   "time": "20:45",
+   "ticketLink": "https://sunscinema.com/purchase/444150/",
+   "infoLink": "https://sunscinema.com/movies/thank-you-for-banking-with-us/",
+   "venuePoster": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/197/2026/11/27120713/pUZqNRPErUlMvtmvRuYsDUGwy02.jpg"
   },
   {
    "film": "shame-and-money-2026",
@@ -5120,6 +5300,17 @@
    "note": "2027 Oscar® Selection, Bulgaria"
   },
   {
+   "film": "all-that-heaven-allows-1955",
+   "title": "All That Heaven Allows",
+   "venueId": "suns",
+   "venue": "Suns Cinema",
+   "date": "2026-12-07",
+   "time": "18:00",
+   "ticketLink": "https://sunscinema.com/purchase/444141/",
+   "infoLink": "https://sunscinema.com/movies/all-that-heaven-allows/",
+   "venuePoster": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/197/2026/11/25134919/wlSmIk6iQ8yQhBG795UOOBUs4gF.jpg"
+  },
+  {
    "film": "la-gradiva-2026",
    "title": "La Gradiva",
    "venueId": "afi",
@@ -5151,6 +5342,17 @@
    "time": "19:30",
    "ticketLink": "https://silver.afi.com/movies/detail/0100005790",
    "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005790?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "lovers-on-the-bridge-1991",
+   "title": "The Lovers on the Bridge",
+   "venueId": "suns",
+   "venue": "Suns Cinema",
+   "date": "2026-12-07",
+   "time": "20:15",
+   "ticketLink": "https://sunscinema.com/purchase/444142/",
+   "infoLink": "https://sunscinema.com/movies/the-lovers-on-the-bridge/",
+   "venuePoster": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/197/2026/11/25140736/l8B0ZynlRdlZ6zJ2TO7OvY3wXrL.jpg"
   },
   {
    "film": "shame-and-money-2026",
@@ -5236,6 +5438,17 @@
    "note": "Special Presentation | 2027 Oscar® Selection, France"
   },
   {
+   "film": "salome-1923",
+   "title": "Salomé",
+   "venueId": "suns",
+   "venue": "Suns Cinema",
+   "date": "2026-12-08",
+   "time": "19:00",
+   "ticketLink": "https://sunscinema.com/purchase/444163/",
+   "infoLink": "https://sunscinema.com/movies/salome-2/",
+   "venuePoster": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/197/2026/11/27122452/iF3A7Ob9VSKNSCNt3fC72qGWeQv.jpg"
+  },
+  {
    "film": "how-to-divorce-during-the-war-2026",
    "title": "How to Divorce During the War",
    "venueId": "afi",
@@ -5245,6 +5458,17 @@
    "ticketLink": "https://silver.afi.com/movies/detail/0100005808",
    "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005808?referenceScheme=HeadOffice&allowPlaceHolder=true",
    "note": "2027 Oscar® Selection, Lithuania"
+  },
+  {
+   "film": "salome-2024",
+   "title": "Salomé",
+   "venueId": "suns",
+   "venue": "Suns Cinema",
+   "date": "2026-12-08",
+   "time": "21:00",
+   "ticketLink": "https://sunscinema.com/purchase/444164/",
+   "infoLink": "https://sunscinema.com/movies/salome/",
+   "venuePoster": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/197/2026/11/27122311/zRKOb9xkC1NZ3l3nGySJJoPeO0w-scaled.jpg"
   },
   {
    "film": "de-gaulle-part-one-resistance-2026",
@@ -5295,6 +5519,17 @@
    "time": "19:00",
    "ticketLink": "https://silver.afi.com/movies/detail/0100005815",
    "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005815?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "night-of-the-hunter-1955",
+   "title": "The Night of the Hunter",
+   "venueId": "suns",
+   "venue": "Suns Cinema",
+   "date": "2026-12-09",
+   "time": "19:00",
+   "ticketLink": "https://sunscinema.com/purchase/444139/",
+   "infoLink": "https://sunscinema.com/movies/the-night-of-the-hunter/",
+   "venuePoster": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/197/2022/12/21144632/rBka0nFWiHxabHRLr0KfIA8Yiaq.jpg"
   },
   {
    "film": "minotaur-2026",
@@ -5402,6 +5637,17 @@
    "note": "Special Presentation | 2027 Oscar® Selection, Germany"
   },
   {
+   "film": "tokyo-godfathers-2003",
+   "title": "Tokyo Godfathers",
+   "venueId": "suns",
+   "venue": "Suns Cinema",
+   "date": "2026-12-10",
+   "time": "19:00",
+   "ticketLink": "https://sunscinema.com/purchase/444122/",
+   "infoLink": "https://sunscinema.com/movies/tokyo-godfathers/",
+   "venuePoster": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/197/2024/11/25121525/sPC66btzQlzuRdPKiSDYZ5Hvxgc-scaled.jpg"
+  },
+  {
    "film": "fantasy-2025",
    "title": "Fantasy",
    "venueId": "afi",
@@ -5411,6 +5657,17 @@
    "ticketLink": "https://silver.afi.com/movies/detail/0100005817",
    "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005817?referenceScheme=HeadOffice&allowPlaceHolder=true",
    "note": "2027 Oscar® Selection, Slovenia"
+  },
+  {
+   "film": "holdovers-2023",
+   "title": "The Holdovers",
+   "venueId": "suns",
+   "venue": "Suns Cinema",
+   "date": "2026-12-10",
+   "time": "21:20",
+   "ticketLink": "https://sunscinema.com/purchase/444126/",
+   "infoLink": "https://sunscinema.com/movies/the-holdovers/",
+   "venuePoster": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/197/2026/11/27115652/VHSzNBTwxV8vh7wylo7O9CLdac-scaled.jpg"
   },
   {
    "film": "ivan-and-hadoum-2026",
@@ -5454,6 +5711,17 @@
    "note": "U.S. Premiere"
   },
   {
+   "film": "phantom-thread-2017",
+   "title": "Phantom Thread",
+   "venueId": "suns",
+   "venue": "Suns Cinema",
+   "date": "2026-12-11",
+   "time": "18:00",
+   "ticketLink": "https://sunscinema.com/purchase/444132/",
+   "infoLink": "https://sunscinema.com/movies/phantom-thread/",
+   "venuePoster": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/197/2022/11/10110001/hgoWjp9Sh0MI97eAMZCnIoVfgvq-scaled.jpg"
+  },
+  {
    "film": "beloved-2026",
    "title": "The Beloved",
    "venueId": "afi",
@@ -5484,6 +5752,16 @@
    "ticketLink": "https://silver.afi.com/movies/detail/0100005785",
    "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005785?referenceScheme=HeadOffice&allowPlaceHolder=true",
    "note": "2027 Oscar® Selection, Finland"
+  },
+  {
+   "film": "eyes-wide-shut-1999",
+   "title": "Eyes Wide Shut",
+   "venueId": "suns",
+   "venue": "Suns Cinema",
+   "date": "2026-12-11",
+   "time": "21:00",
+   "ticketLink": "https://sunscinema.com/purchase/444133/",
+   "infoLink": "https://sunscinema.com/movies/eyes-wide-shut/"
   },
   {
    "film": "wild-wild-east-2026",
@@ -5600,6 +5878,17 @@
    "note": "2027 Oscar® Selection, Malta"
   },
   {
+   "film": "black-christmas-1974",
+   "title": "Black Christmas",
+   "venueId": "suns",
+   "venue": "Suns Cinema",
+   "date": "2026-12-12",
+   "time": "18:00",
+   "ticketLink": "https://sunscinema.com/purchase/444165/",
+   "infoLink": "https://sunscinema.com/movies/black-christmas/",
+   "venuePoster": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/197/2021/11/19143613/qqO98sdPgptFgCua3Z4uZDuPcmP.jpg"
+  },
+  {
    "film": "le-faux-soir-2026",
    "title": "Le Faux Soir",
    "venueId": "afi",
@@ -5629,6 +5918,17 @@
    "time": "19:00",
    "ticketLink": "https://themiracletheatre.com/events/white-christmas-12/",
    "venuePoster": "https://themiracletheatre.com/wp-content/uploads/2026/11/white-christmas-11.jpg"
+  },
+  {
+   "film": "deep-red-1975",
+   "title": "Deep Red",
+   "venueId": "suns",
+   "venue": "Suns Cinema",
+   "date": "2026-12-12",
+   "time": "20:30",
+   "ticketLink": "https://sunscinema.com/purchase/444166/",
+   "infoLink": "https://sunscinema.com/movies/deep-red/",
+   "venuePoster": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/197/2023/11/26124548/wq7RxV5gMvgO0EKeWpNhegnpJBh.jpg"
   },
   {
    "film": "blood-countess-2026",
@@ -5850,6 +6150,17 @@
    "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005799?referenceScheme=HeadOffice&allowPlaceHolder=true"
   },
   {
+   "film": "some-of-my-best-friends-are-1971",
+   "title": "Some of My Best Friends Are...",
+   "venueId": "suns",
+   "venue": "Suns Cinema",
+   "date": "2026-12-15",
+   "time": "19:00",
+   "ticketLink": "https://sunscinema.com/purchase/444170/",
+   "infoLink": "https://sunscinema.com/movies/some-of-my-best-friends-are/",
+   "venuePoster": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/197/2026/11/27123347/z9HuIpKnq25cqOYyQKRbb4EughR.jpg"
+  },
+  {
    "film": "best-christmas-pageant-ever-2024",
    "title": "The Best Christmas Pageant Ever",
    "venueId": "miracle",
@@ -5912,6 +6223,16 @@
    "note": "2027 Oscar® Selection, Latvia"
   },
   {
+   "film": "tangerine-2015",
+   "title": "Tangerine",
+   "venueId": "suns",
+   "venue": "Suns Cinema",
+   "date": "2026-12-15",
+   "time": "21:40",
+   "ticketLink": "https://sunscinema.com/purchase/444171/",
+   "infoLink": "https://sunscinema.com/movies/tangerine/"
+  },
+  {
    "film": "if-pigeons-turned-to-gold-2026",
    "title": "If Pigeons Turned to Gold",
    "venueId": "afi",
@@ -5931,6 +6252,17 @@
    "time": "16:40",
    "ticketLink": "https://silver.afi.com/movies/detail/0100005801",
    "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005801?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "go-1999",
+   "title": "Go",
+   "venueId": "suns",
+   "venue": "Suns Cinema",
+   "date": "2026-12-16",
+   "time": "19:00",
+   "ticketLink": "https://sunscinema.com/purchase/444179/",
+   "infoLink": "https://sunscinema.com/movies/go/",
+   "venuePoster": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/197/2026/11/27123654/7UzD5Dmu3jqb2ls4Lnb4SYQqbYm.jpg"
   },
   {
    "film": "rose-2026",
@@ -6334,6 +6666,17 @@
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/26581-oj.jpg"
   },
   {
+   "film": "black-christmas-1974",
+   "title": "Black Christmas",
+   "venueId": "suns",
+   "venue": "Suns Cinema",
+   "date": "2026-12-18",
+   "time": "18:00",
+   "ticketLink": "https://sunscinema.com/purchase/444181/",
+   "infoLink": "https://sunscinema.com/movies/black-christmas/",
+   "venuePoster": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/197/2021/11/19143613/qqO98sdPgptFgCua3Z4uZDuPcmP.jpg"
+  },
+  {
    "film": "burgundy-2026",
    "title": "Burgundy",
    "venueId": "afi",
@@ -6362,16 +6705,6 @@
    "date": "2026-12-18",
    "time": "19:00",
    "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "its-a-wonderful-life-1946",
-   "title": "It's a Wonderful Life",
-   "venueId": "miracle",
-   "venue": "Miracle Theatre",
-   "date": "2026-12-18",
-   "time": "19:00",
-   "ticketLink": "https://themiracletheatre.com/events/its-a-wonderful-life-13/",
-   "venuePoster": "https://themiracletheatre.com/wp-content/uploads/2026/11/its-a-wonderful-life-12.jpg"
   },
   {
    "film": "dune-part-three-2026",
@@ -6422,6 +6755,17 @@
    "time": "20:30",
    "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/avengers-doomsday-iv",
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/26581-oj.jpg"
+  },
+  {
+   "film": "dial-code-santa-claus-1990",
+   "title": "Dial Code Santa Claus",
+   "venueId": "suns",
+   "venue": "Suns Cinema",
+   "date": "2026-12-18",
+   "time": "20:30",
+   "ticketLink": "https://sunscinema.com/purchase/444182/",
+   "infoLink": "https://sunscinema.com/movies/dial-code-santa-claus/",
+   "venuePoster": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/197/2021/11/19143425/sFbHQyEmrJeSEFDOCdSybeDYWGY.jpg"
   },
   {
    "film": "die-hard-1988",
@@ -6679,6 +7023,17 @@
    "note": "65th Anniversary"
   },
   {
+   "film": "die-hard-1988",
+   "title": "Die Hard",
+   "venueId": "suns",
+   "venue": "Suns Cinema",
+   "date": "2026-12-19",
+   "time": "18:00",
+   "ticketLink": "https://sunscinema.com/purchase/444183/",
+   "infoLink": "https://sunscinema.com/movies/die-hard/",
+   "venuePoster": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/197/2021/11/19143234/yFihWxQcmqcaBR31QM6Y8gT6aYV.jpg"
+  },
+  {
    "film": "parallel-tales-2026",
    "title": "Parallel Tales",
    "venueId": "afi",
@@ -6747,6 +7102,17 @@
    "ticketLink": "https://silver.afi.com/movies/detail/0100005655",
    "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005655?referenceScheme=HeadOffice&allowPlaceHolder=true",
    "note": "70mm"
+  },
+  {
+   "film": "die-hard-1988",
+   "title": "Die Hard",
+   "venueId": "suns",
+   "venue": "Suns Cinema",
+   "date": "2026-12-19",
+   "time": "21:00",
+   "ticketLink": "https://sunscinema.com/purchase/444184/",
+   "infoLink": "https://sunscinema.com/movies/die-hard/",
+   "venuePoster": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/197/2021/11/19143234/yFihWxQcmqcaBR31QM6Y8gT6aYV.jpg"
   },
   {
    "film": "hundreds-of-beavers-a-northwoods-christmas-2022",
@@ -7201,6 +7567,17 @@
    "time": "20:30",
    "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/avengers-doomsday-iv",
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/26581-oj.jpg"
+  },
+  {
+   "film": "ikiru-1952",
+   "title": "Ikiru",
+   "venueId": "suns",
+   "venue": "Suns Cinema",
+   "date": "2026-12-21",
+   "time": "21:00",
+   "ticketLink": "https://sunscinema.com/purchase/444193/",
+   "infoLink": "https://sunscinema.com/movies/ikiru/",
+   "venuePoster": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/197/2026/11/27124840/dgNTS4EQDDVfkzJI5msKuHu2Ei3.jpg"
   },
   {
    "film": "home-alone-1990",
@@ -7918,6 +8295,16 @@
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/26581-oj.jpg"
   },
   {
+   "film": "fanny-and-alexander-theatrical-version-1982",
+   "title": "Fanny and Alexander: Theatrical Version",
+   "venueId": "suns",
+   "venue": "Suns Cinema",
+   "date": "2026-12-26",
+   "time": "18:00",
+   "ticketLink": "https://sunscinema.com/purchase/444228/",
+   "infoLink": "https://sunscinema.com/movies/fanny-and-alexander-theatrical-version/"
+  },
+  {
    "film": "dune-part-three-2026",
    "title": "Dune: Part Three",
    "venueId": "angelika",
@@ -8021,6 +8408,17 @@
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/26581-oj.jpg"
   },
   {
+   "film": "notes-on-displacement-2022",
+   "title": "Notes on Displacement",
+   "venueId": "suns",
+   "venue": "Suns Cinema",
+   "date": "2026-12-27",
+   "time": "18:00",
+   "ticketLink": "https://sunscinema.com/purchase/444221/",
+   "infoLink": "https://sunscinema.com/movies/notes-on-displacement/",
+   "venuePoster": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/197/2026/11/27125624/is08pNU4I1T3CdbMi1qYu07lVNa-scaled.jpg"
+  },
+  {
    "film": "dune-part-three-2026",
    "title": "Dune: Part Three",
    "venueId": "angelika",
@@ -8030,6 +8428,17 @@
    "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/dune-part-three",
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/27754-oj.jpg",
    "note": "Open Captions"
+  },
+  {
+   "film": "infiltrators-2012",
+   "title": "Infiltrators",
+   "venueId": "suns",
+   "venue": "Suns Cinema",
+   "date": "2026-12-27",
+   "time": "20:00",
+   "ticketLink": "https://sunscinema.com/purchase/444222/",
+   "infoLink": "https://sunscinema.com/movies/infiltrators/",
+   "venuePoster": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/197/2026/11/27130044/k29pC4MHaha8MkinR0FLQy1rrST.jpg"
   },
   {
    "film": "avengers-doomsday-2026",
@@ -8182,6 +8591,17 @@
    "time": "17:00",
    "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/avengers-doomsday-iv",
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/26581-oj.jpg"
+  },
+  {
+   "film": "metropolitan-1990",
+   "title": "Metropolitan",
+   "venueId": "suns",
+   "venue": "Suns Cinema",
+   "date": "2026-12-29",
+   "time": "19:00",
+   "ticketLink": "https://sunscinema.com/purchase/444208/",
+   "infoLink": "https://sunscinema.com/movies/metropolitan/",
+   "venuePoster": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/197/2026/11/27125344/852ZwTRj9tRxkGOT0Pu0Ep8yimk.jpg"
   },
   {
    "film": "dune-part-three-2026",
@@ -8263,6 +8683,17 @@
    "time": "17:00",
    "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/avengers-doomsday-iv",
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/26581-oj.jpg"
+  },
+  {
+   "film": "rex-a-dinosaurs-story-1993",
+   "title": "Rex: A Dinosaur's Story",
+   "venueId": "suns",
+   "venue": "Suns Cinema",
+   "date": "2026-12-30",
+   "time": "19:00",
+   "ticketLink": "https://sunscinema.com/purchase/444233/",
+   "infoLink": "https://sunscinema.com/movies/rex-a-dinosaurs-story/",
+   "venuePoster": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/197/2026/11/27130643/f7EsJ9YCIslx2pf4AGOGe8GfqgJ.jpg"
   },
   {
    "film": "dune-part-three-2026",

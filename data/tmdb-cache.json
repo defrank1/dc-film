@@ -83,6 +83,24 @@
    ]
   }
  },
+ "all-that-heaven-allows|1955": {
+  "at": "2026-11-28",
+  "q": "All That Heaven Allows",
+  "sig": "1955|Douglas Sirk||",
+  "data": {
+   "tmdbId": 43316,
+   "title": "All That Heaven Allows",
+   "year": 1955,
+   "poster": "https://image.tmdb.org/t/p/w342/wlSmIk6iQ8yQhBG795UOOBUs4gF.jpg",
+   "director": "Douglas Sirk",
+   "runtime": 89,
+   "overview": "Two different social classes collide when Cary Scott, a wealthy upper-class widow, falls in love with her much younger and down-to-earth gardener, prompting disapproval and criticism from her children and country club friends.",
+   "genres": [
+    "Drama",
+    "Romance"
+   ]
+  }
+ },
  "american-doctor|2026": {
   "at": "2026-11-11",
   "q": "American Doctor",
@@ -418,6 +436,25 @@
   "sig": "|||",
   "data": null
  },
+ "black-christmas|1974": {
+  "at": "2026-11-28",
+  "q": "Black Christmas",
+  "sig": "1974|Bob Clark||",
+  "data": {
+   "tmdbId": 16938,
+   "title": "Black Christmas",
+   "year": 1974,
+   "poster": "https://image.tmdb.org/t/p/w342/ym0QcbrKNujzDyAU1IHGYUdRWub.jpg",
+   "director": "Bob Clark",
+   "runtime": 98,
+   "overview": "As the residents of the Pi Kappa Sigma sorority house prepare for the festive season, a stranger begins to harass them with a series of obscene phone calls.",
+   "genres": [
+    "Horror",
+    "Mystery",
+    "Crime"
+   ]
+  }
+ },
  "black-money-for-white-nights|2026": {
   "at": "2026-11-11",
   "q": "Black Money for White Nights",
@@ -471,6 +508,24 @@
     "Comedy",
     "Horror",
     "Mystery"
+   ]
+  }
+ },
+ "brazil|1985": {
+  "at": "2026-11-28",
+  "q": "Brazil",
+  "sig": "1985|Terry Gilliam||",
+  "data": {
+   "tmdbId": 68,
+   "title": "Brazil",
+   "year": 1985,
+   "poster": "https://image.tmdb.org/t/p/w342/2w09J0KUnVtJvqPYu8N63XjAyCR.jpg",
+   "director": "Terry Gilliam",
+   "runtime": 143,
+   "overview": "Low-level bureaucrat Sam Lowry escapes the monotony of his day-to-day life through a recurring daydream of himself as a virtuous hero saving a beautiful damsel. Investigating a case that led to the wrongful arrest and eventual death of an innocent man instead of wanted terrorist Harry Tuttle, he meets the woman from his daydream, and in trying to help her gets caught in a web of mistaken…",
+   "genres": [
+    "Comedy",
+    "Science Fiction"
    ]
   }
  },
@@ -1000,6 +1055,44 @@
   "sig": "2026|Antonin Baudry||",
   "data": null
  },
+ "deep-red|1975": {
+  "at": "2026-11-28",
+  "q": "Deep Red",
+  "sig": "1975|Dario Argento||",
+  "data": {
+   "tmdbId": 20126,
+   "title": "Deep Red",
+   "year": 1975,
+   "poster": "https://image.tmdb.org/t/p/w342/wq7RxV5gMvgO0EKeWpNhegnpJBh.jpg",
+   "director": "Dario Argento",
+   "runtime": 127,
+   "overview": "An English pianist living in Rome witnesses the brutal murder of his psychic neighbor. With the help of a tenacious young reporter, he tries to discover the killer using very unconventional methods. The two are soon drawn into a shocking web of dementia and violence.",
+   "genres": [
+    "Horror",
+    "Mystery",
+    "Thriller"
+   ]
+  }
+ },
+ "dial-code-santa-claus|1990": {
+  "at": "2026-11-28",
+  "q": "Dial Code Santa Claus",
+  "sig": "1990|René Manzor||",
+  "data": {
+   "tmdbId": 46959,
+   "title": "Dial Code Santa Claus",
+   "year": 1990,
+   "poster": "https://image.tmdb.org/t/p/w342/3XcvA3QElu0oqEO9xTVGsrKQQIe.jpg",
+   "director": "René Manzor",
+   "runtime": 88,
+   "overview": "Thomas de Frémont, a precocious child obsessed with action films, sets himself up for a terrifying Christmas Eve after he unwittingly makes contact with a deranged psychopath who claims he's Santa Claus.",
+   "genres": [
+    "Thriller",
+    "Horror",
+    "Action"
+   ]
+  }
+ },
  "diary-of-a-chambermaid|2026": {
   "at": "2026-11-11",
   "q": "The Diary of a Chambermaid",
@@ -1275,6 +1368,25 @@
    ]
   }
  },
+ "eyes-wide-shut|1999": {
+  "at": "2026-11-28",
+  "q": "Eyes Wide Shut",
+  "sig": "1999|Stanley Kubrick||",
+  "data": {
+   "tmdbId": 345,
+   "title": "Eyes Wide Shut",
+   "year": 1999,
+   "poster": "https://image.tmdb.org/t/p/w342/knEIz1eNGl5MQDbrEAVWA7iRqF9.jpg",
+   "director": "Stanley Kubrick",
+   "runtime": 159,
+   "overview": "After Dr. Bill Harford's wife, Alice, admits to having sexual fantasies about a man she met, Bill becomes obsessed with having a sexual encounter. He discovers an underground sexual group and attends one of their meetings -- and quickly discovers that he is in over his head.",
+   "genres": [
+    "Drama",
+    "Thriller",
+    "Mystery"
+   ]
+  }
+ },
  "fall|2006": {
   "at": "2026-11-11",
   "q": "The Fall",
@@ -1293,6 +1405,12 @@
     "Drama"
    ]
   }
+ },
+ "fanny-and-alexander-theatrical-version|1982": {
+  "at": "2026-11-28",
+  "q": "Fanny and Alexander: Theatrical Version",
+  "sig": "1982|Ingmar Bergman||",
+  "data": null
  },
  "fantasy|": {
   "at": "2026-11-11",
@@ -1596,6 +1714,25 @@
    ]
   }
  },
+ "go|1999": {
+  "at": "2026-11-28",
+  "q": "Go",
+  "sig": "1999|Doug Liman||",
+  "data": {
+   "tmdbId": 9430,
+   "title": "Go",
+   "year": 1999,
+   "poster": "https://image.tmdb.org/t/p/w342/7UzD5Dmu3jqb2ls4Lnb4SYQqbYm.jpg",
+   "director": "Doug Liman",
+   "runtime": 102,
+   "overview": "A supermarket clerk decides to step in for an absent drug dealer, setting off an explosive, comedic chain of events.",
+   "genres": [
+    "Crime",
+    "Comedy",
+    "Thriller"
+   ]
+  }
+ },
  "gremlins|1984": {
   "at": "2026-11-28",
   "q": "Gremlins",
@@ -1824,6 +1961,24 @@
    "genres": [
     "Drama",
     "Romance"
+   ]
+  }
+ },
+ "holdovers|2023": {
+  "at": "2026-11-28",
+  "q": "The Holdovers",
+  "sig": "2023|Alexander Payne||",
+  "data": {
+   "tmdbId": 840430,
+   "title": "The Holdovers",
+   "year": 2023,
+   "poster": "https://image.tmdb.org/t/p/w342/VHSzNBTwxV8vh7wylo7O9CLdac.jpg",
+   "director": "Alexander Payne",
+   "runtime": 133,
+   "overview": "A curmudgeonly instructor at a New England prep school is forced to remain on campus during Christmas break to babysit the handful of students with nowhere to go. Eventually, he forms an unlikely bond with one of them — a damaged, brainy troublemaker — and with the school’s head cook, who has just lost a son in Vietnam.",
+   "genres": [
+    "Drama",
+    "Comedy"
    ]
   }
  },
@@ -2140,6 +2295,23 @@
    ]
   }
  },
+ "ikiru|1952": {
+  "at": "2026-11-28",
+  "q": "Ikiru",
+  "sig": "1952|Akira Kurosawa||",
+  "data": {
+   "tmdbId": 3782,
+   "title": "Ikiru",
+   "year": 1952,
+   "poster": "https://image.tmdb.org/t/p/w342/dgNTS4EQDDVfkzJI5msKuHu2Ei3.jpg",
+   "director": "Akira Kurosawa",
+   "runtime": 143,
+   "overview": "Kanji Watanabe is a middle-aged man who has worked in the same monotonous bureaucratic position for decades. Learning he has cancer, he starts to look for the meaning of his life.",
+   "genres": [
+    "Drama"
+   ]
+  }
+ },
  "ill-be-gone-in-june|2026": {
   "at": "2026-11-11",
   "q": "I'll Be Gone in June",
@@ -2205,6 +2377,23 @@
   "q": "In Waves",
   "sig": "|||",
   "data": null
+ },
+ "infiltrators|2012": {
+  "at": "2026-11-28",
+  "q": "Infiltrators",
+  "sig": "2012|Khaled Jarrar||",
+  "data": {
+   "tmdbId": 205810,
+   "title": "Infiltrators",
+   "year": 2012,
+   "poster": "https://image.tmdb.org/t/p/w342/k29pC4MHaha8MkinR0FLQy1rrST.jpg",
+   "director": "Khaled Jarrar",
+   "runtime": 70,
+   "overview": "Khaled Jarrar followed Palestinians for over four years on their nerve-racking search for openings in the wall at the heavily militarized Qalandia checkpoint in the West Bank.",
+   "genres": [
+    "Documentary"
+   ]
+  }
  },
  "iron-boy|": {
   "at": "2026-11-11",
@@ -2604,6 +2793,24 @@
    ]
   }
  },
+ "lovers-on-the-bridge|1991": {
+  "at": "2026-11-28",
+  "q": "The Lovers on the Bridge",
+  "sig": "1991|Leos Carax||",
+  "data": {
+   "tmdbId": 2767,
+   "title": "The Lovers on the Bridge",
+   "year": 1991,
+   "poster": "https://image.tmdb.org/t/p/w342/un81oln6mAv66sqnkgPSpWONUqP.jpg",
+   "director": "Leos Carax",
+   "runtime": 126,
+   "overview": "Set against Paris' oldest bridge, the Pont Neuf, while it was closed for repairs, this film is a love story between two young vagrants: Alex, a would be circus performer addicted to alcohol and sedatives and Michele, a painter driven to a life on the streets because of a failed relationship and an affliction which is slowly turning her blind.",
+   "genres": [
+    "Drama",
+    "Romance"
+   ]
+  }
+ },
  "low-lies-the-land|": {
   "at": "2026-11-11",
   "q": "Low Lies the Land",
@@ -2726,6 +2933,25 @@
    "genres": [
     "Comedy",
     "Horror"
+   ]
+  }
+ },
+ "metropolitan|1990": {
+  "at": "2026-11-28",
+  "q": "Metropolitan",
+  "sig": "1990|Whit Stillman||",
+  "data": {
+   "tmdbId": 15389,
+   "title": "Metropolitan",
+   "year": 1990,
+   "poster": "https://image.tmdb.org/t/p/w342/852ZwTRj9tRxkGOT0Pu0Ep8yimk.jpg",
+   "director": "Whit Stillman",
+   "runtime": 99,
+   "overview": "A radical student is adopted by a group of young New Yorkers, serves as a catalyst to alter his and their lives. Gathering in a Manhattan apartment, the group of friends meet to discuss social mobility, Fourier's socialism and play bridge in their cocoon of upper-class society - until they are joined by a man with a critical view of their way of life.",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Romance"
    ]
   }
  },
@@ -3028,6 +3254,25 @@
    ]
   }
  },
+ "night-of-the-hunter|1955": {
+  "at": "2026-11-28",
+  "q": "The Night of the Hunter",
+  "sig": "1955|Charles Laughton||",
+  "data": {
+   "tmdbId": 3112,
+   "title": "The Night of the Hunter",
+   "year": 1955,
+   "poster": "https://image.tmdb.org/t/p/w342/rBka0nFWiHxabHRLr0KfIA8Yiaq.jpg",
+   "director": "Charles Laughton",
+   "runtime": 93,
+   "overview": "In Depression-era West Virginia, a serial-killing preacher hunts two young children who know the whereabouts of a stash of money.",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Thriller"
+   ]
+  }
+ },
  "nightmare-before-christmas|1993": {
   "at": "2026-11-18",
   "q": "The Nightmare Before Christmas",
@@ -3095,6 +3340,24 @@
    "overview": "Three female employees of a sexist, egotistical, lying, hypocritical bigot find a way to turn the tables on him.",
    "genres": [
     "Comedy"
+   ]
+  }
+ },
+ "notes-on-displacement|2022": {
+  "at": "2026-11-28",
+  "q": "Notes on Displacement",
+  "sig": "2022|Khaled Jarrar||",
+  "data": {
+   "tmdbId": 1047332,
+   "title": "Notes on Displacement",
+   "year": 2022,
+   "poster": "https://image.tmdb.org/t/p/w342/is08pNU4I1T3CdbMi1qYu07lVNa.jpg",
+   "director": "Khaled Jarrar",
+   "runtime": 74,
+   "overview": "The news is full of images of overcrowded boats and vast tent camps. But how much do we really know about what refugees are going through? Notes on Displacement takes a deep dive by following a single family on a grueling journey, destination Germany. Their fear, disorientation, and solidarity is palpable.",
+   "genres": [
+    "Documentary",
+    "Family"
    ]
   }
  },
@@ -3896,6 +4159,43 @@
    ]
   }
  },
+ "salome|1923": {
+  "at": "2026-11-28",
+  "q": "Salomé",
+  "sig": "1923|Charles Bryant||",
+  "data": {
+   "tmdbId": 96951,
+   "title": "Salomé",
+   "year": 1923,
+   "poster": "https://image.tmdb.org/t/p/w342/iF3A7Ob9VSKNSCNt3fC72qGWeQv.jpg",
+   "director": "Charles Bryant",
+   "runtime": 74,
+   "overview": "Based on Oscar Wilde's play, the films tells the story of how Salomé agrees to dance for King Herod in return for the head of John the Baptist.",
+   "genres": [
+    "Drama",
+    "Fantasy",
+    "Horror"
+   ]
+  }
+ },
+ "salome|2024": {
+  "at": "2026-11-28",
+  "q": "Salomé",
+  "sig": "2024|André Antônio||",
+  "data": {
+   "tmdbId": 1291199,
+   "title": "Salomé",
+   "year": 2024,
+   "poster": "https://image.tmdb.org/t/p/w342/zRKOb9xkC1NZ3l3nGySJJoPeO0w.jpg",
+   "director": "André Antônio",
+   "runtime": 119,
+   "overview": "Cecília, a successful young model, returns to Recife, her hometown, to spend Christmas with her mother. One night, a neighbour she hadn’t seen for a long time, João, shows her a bottle with a mysterious and intoxicating green substance. Cecília begins to fall in love with João, but also discovers he is involved in a secret cult around the figure of Salomé, the luxurious biblical princess.",
+   "genres": [
+    "Drama",
+    "Horror"
+   ]
+  }
+ },
  "scent-of-things-remembered|": {
   "at": "2026-11-11",
   "q": "The Scent of Things Remembered",
@@ -4102,6 +4402,23 @@
     "Comedy",
     "Romance",
     "Crime"
+   ]
+  }
+ },
+ "some-of-my-best-friends-are|1971": {
+  "at": "2026-11-28",
+  "q": "Some of My Best Friends Are...",
+  "sig": "1971|Mervyn Nelson||",
+  "data": {
+   "tmdbId": 256418,
+   "title": "Some of My Best Friends Are...",
+   "year": 1971,
+   "poster": "https://image.tmdb.org/t/p/w342/z9HuIpKnq25cqOYyQKRbb4EughR.jpg",
+   "director": "Mervyn Nelson",
+   "runtime": 110,
+   "overview": "Regulars gather at The Blue Jay, a gay bar in Manhattan's Greenwich Village, to celebrate Christmas Eve 1971 with people they consider family.",
+   "genres": [
+    "Drama"
    ]
   }
  },
@@ -4366,6 +4683,41 @@
    ]
   }
  },
+ "tampopo|": {
+  "at": "2026-11-28",
+  "q": "Tampopo",
+  "sig": "|||",
+  "data": {
+   "tmdbId": 11830,
+   "title": "Tampopo",
+   "year": 1985,
+   "poster": "https://image.tmdb.org/t/p/w342/ArYdSuX3zY9fMsE4LqmBl7xJq5R.jpg",
+   "director": "Jūzō Itami",
+   "runtime": 115,
+   "overview": "In this humorous paean to the joys of food, a pair of truck drivers happen onto a decrepit roadside shop selling ramen noodles. The widowed owner, Tampopo, begs them to help her turn her establishment into a paragon of the \"art of noodle-soup making\". Interspersed are satirical vignettes about the importance of food to different aspects of human life.",
+   "genres": [
+    "Comedy"
+   ]
+  }
+ },
+ "tangerine|2015": {
+  "at": "2026-11-28",
+  "q": "Tangerine",
+  "sig": "2015|Sean Baker||",
+  "data": {
+   "tmdbId": 308084,
+   "title": "Tangerine",
+   "year": 2015,
+   "poster": "https://image.tmdb.org/t/p/w342/EKLR5c61XQzBTeMokFrmS3kdt8.jpg",
+   "director": "Sean Baker",
+   "runtime": 87,
+   "overview": "It's Christmas Eve in Tinseltown and Sin-Dee is back on the block. Upon hearing that her pimp boyfriend hasn't been faithful during the 28 days she was locked up, the working girl and her best friend, Alexandra, embark on a mission to get to the bottom of the scandalous rumor. Their rip-roaring odyssey leads them through various subcultures of Los Angeles, including an Armenian family dealing…",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ]
+  }
+ },
  "taste-of-things|": {
   "at": "2026-11-21",
   "q": "The Taste of Things",
@@ -4398,6 +4750,24 @@
    "overview": "A man pursues the vice lord who killed his daughter, but his journey leads to self-discovery and the desire for a better life.",
    "genres": [
     "Drama"
+   ]
+  }
+ },
+ "thank-you-for-banking-with-us|2025": {
+  "at": "2026-11-28",
+  "q": "Thank You for Banking with Us",
+  "sig": "2025|Laila Abbas||",
+  "data": {
+   "tmdbId": 1225590,
+   "title": "Thank You for Banking with Us",
+   "year": 2025,
+   "poster": "https://image.tmdb.org/t/p/w342/pUZqNRPErUlMvtmvRuYsDUGwy02.jpg",
+   "director": "Laila Abbas",
+   "runtime": 92,
+   "overview": "After finding out that their father left a huge sum of money behind after his death, Mariam and Noura come up with an elaborate scheme to abscond with the money before their brother — who is legally entitled to half the inheritance — finds out about their father’s death.",
+   "genres": [
+    "Drama",
+    "Comedy"
    ]
   }
  },
@@ -4494,6 +4864,25 @@
    "genres": [
     "Crime",
     "Drama"
+   ]
+  }
+ },
+ "tokyo-godfathers|2003": {
+  "at": "2026-11-28",
+  "q": "Tokyo Godfathers",
+  "sig": "2003|Satoshi Kon||",
+  "data": {
+   "tmdbId": 13398,
+   "title": "Tokyo Godfathers",
+   "year": 2003,
+   "poster": "https://image.tmdb.org/t/p/w342/sPC66btzQlzuRdPKiSDYZ5Hvxgc.jpg",
+   "director": "Satoshi Kon",
+   "runtime": 92,
+   "overview": "On Christmas Eve, three homeless people living on the streets of Tokyo discover a newborn baby among the trash and set out to find its parents.",
+   "genres": [
+    "Animation",
+    "Drama",
+    "Comedy"
    ]
   }
  },
@@ -4719,6 +5108,23 @@
     "Comedy",
     "Music",
     "Romance"
+   ]
+  }
+ },
+ "who-is-still-alive|2026": {
+  "at": "2026-11-28",
+  "q": "Who Is Still Alive",
+  "sig": "2026|Nicolas Wadimoff||",
+  "data": {
+   "tmdbId": 1520514,
+   "title": "Who Is Still Alive",
+   "year": 2026,
+   "poster": "https://image.tmdb.org/t/p/w342/4hNQfIqiCGHMC2N7SIr7nMAl08j.jpg",
+   "director": "Nicolas Wadimoff",
+   "runtime": 113,
+   "overview": "A map of Gaza, its towns, camps and neighbourhoods. White paint on a black ground. Within the crudely drawn outlines, nine refugees who escaped the inferno tell their stories.",
+   "genres": [
+    "Documentary"
    ]
   }
  },
