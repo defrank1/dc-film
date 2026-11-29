@@ -1,61 +1,61 @@
 {
- "generatedAt": "2026-11-28T20:05:47.693Z",
+ "generatedAt": "2026-11-29T07:30:53.605Z",
  "venues": {
   "suns": {
    "status": "ok",
-   "count": 47,
-   "lastSuccess": "2026-11-28T20:05:11.566Z",
+   "count": 45,
+   "lastSuccess": "2026-11-29T07:29:14.422Z",
    "seconds": 0.8
   },
   "4eye": {
    "status": "ok",
-   "count": 5,
-   "lastSuccess": "2026-11-28T20:05:11.668Z",
-   "seconds": 0.9
+   "count": 3,
+   "lastSuccess": "2026-11-29T07:29:14.622Z",
+   "seconds": 1
   },
   "miracle": {
    "status": "ok",
    "count": 10,
-   "lastSuccess": "2026-11-28T20:05:12.896Z",
-   "seconds": 2.1
-  },
-  "loc": {
-   "status": "empty",
-   "count": 0,
-   "lastSuccess": "2026-11-28T20:05:13.478Z",
-   "seconds": 2.6,
-   "message": "no upcoming screenings listed"
+   "lastSuccess": "2026-11-29T07:29:15.897Z",
+   "seconds": 2.3
   },
   "afi": {
    "status": "ok",
-   "count": 253,
-   "lastSuccess": "2026-11-28T20:05:21.317Z",
-   "seconds": 10.7
+   "count": 244,
+   "lastSuccess": "2026-11-29T07:29:21.857Z",
+   "seconds": 8.4
   },
   "angelika": {
    "status": "ok",
-   "count": 177,
-   "lastSuccess": "2026-11-28T20:05:22.871Z",
-   "seconds": 12.1
+   "count": 169,
+   "lastSuccess": "2026-11-29T07:29:25.414Z",
+   "seconds": 11.8
   },
   "avalon": {
    "status": "ok",
-   "count": 54,
-   "lastSuccess": "2026-11-28T20:05:28.747Z",
-   "seconds": 18
+   "count": 50,
+   "lastSuccess": "2026-11-29T07:29:29.921Z",
+   "seconds": 16.3
   },
   "nga": {
    "status": "blocked",
-   "count": 17,
+   "count": 16,
    "lastSuccess": "2026-11-25T08:37:21.439Z",
    "message": "nga.gov kept showing its browser check instead of the calendar",
    "keptStale": true
   },
   "landmark": {
    "status": "ok",
-   "count": 109,
-   "lastSuccess": "2026-11-28T20:05:44.138Z",
-   "seconds": 33.2
+   "count": 93,
+   "lastSuccess": "2026-11-29T07:29:47.129Z",
+   "seconds": 33.4
+  },
+  "loc": {
+   "status": "empty",
+   "count": 0,
+   "lastSuccess": "2026-11-29T07:30:53.222Z",
+   "seconds": 99.5,
+   "message": "no upcoming screenings listed"
   }
  }
 }

@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-11-28T20:05:47.693Z",
+ "lastUpdated": "2026-11-29T07:30:53.605Z",
  "films": {
   "14th-2026": {
    "title": "14th",
@@ -96,14 +96,6 @@
   },
   "beginning-and-beginning-again-by-robert-beavers": {
    "title": "Beginning and Beginning Again by Robert Beavers"
-  },
-  "beirut-trilogy-1976": {
-   "title": "The Beirut Trilogy",
-   "year": 1976,
-   "director": "Jocelyne Saab",
-   "runtime": 118,
-   "poster": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/197/2026/10/29143513/Beirut-My-City.jpg",
-   "rep": true
   },
   "beloved-2026": {
    "title": "The Beloved",
@@ -289,19 +281,6 @@
    "tmdbId": 37343,
    "rep": true
   },
-  "chef-2014": {
-   "title": "Chef",
-   "year": 2014,
-   "director": "Jon Favreau",
-   "runtime": 114,
-   "poster": "https://image.tmdb.org/t/p/w342/hyp8EXDmO4dSC8V6Q5jU7gD1kcg.jpg",
-   "overview": "When Chef Carl Casper suddenly quits his job at a prominent Los Angeles restaurant after refusing to compromise his creative integrity for its controlling owner, he is left to figure out what's next. Finding himself in Miami, he teams up with his ex-wife, his friend and his son to launch a food truck. Taking to the road, Chef Carl goes back to his roots to reignite his passion for the kitchen --…",
-   "genres": [
-    "Comedy"
-   ],
-   "tmdbId": 212778,
-   "rep": true
-  },
   "christmas-carol-aka-scrooge-1951": {
    "title": "A Christmas Carol A.k.a. Scrooge",
    "year": 1951,
@@ -393,20 +372,6 @@
     "Drama"
    ],
    "tmdbId": 46919,
-   "rep": true
-  },
-  "danton-1983": {
-   "title": "Danton",
-   "year": 1983,
-   "director": "Andrzej Wajda",
-   "runtime": 136,
-   "poster": "https://image.tmdb.org/t/p/w342/az5XParmpea0fxAjwEgHpUrXzw0.jpg",
-   "overview": "Danton and Robespierre were close friends and fought together in the French Revolution, but by 1793 Robespierre was France's ruler, determined to wipe out opposition with a series of mass executions that became known as the Reign of Terror. Danton, well known as a spokesman of the people, had been living in relative solitude in the French countryside, but he returned to Paris to challenge…",
-   "genres": [
-    "Drama",
-    "History"
-   ],
-   "tmdbId": 4202,
    "rep": true
   },
   "de-gaulle-part-one-resistance-2026": {
@@ -1073,21 +1038,6 @@
    "tmdbId": 122,
    "rep": true
   },
-  "lord-of-the-rings-the-two-towers-2002": {
-   "title": "The Lord of the Rings: The Two Towers",
-   "year": 2002,
-   "director": "Peter Jackson",
-   "runtime": 179,
-   "poster": "https://image.tmdb.org/t/p/w342/5VTN0pR8gcqV3EPUHHfMGnJYN9L.jpg",
-   "overview": "Frodo Baggins and the other members of the Fellowship continue on their sacred quest to destroy the One Ring--but on separate paths. Their destinies lie at two towers - Orthanc Tower in Isengard, where the corrupt wizard Saruman awaits, and Sauron's fortress at Barad-dur, deep within the dark lands of Mordor.",
-   "genres": [
-    "Adventure",
-    "Fantasy",
-    "Action"
-   ],
-   "tmdbId": 121,
-   "rep": true
-  },
   "lost-wolves-of-yellowstone-2024": {
    "title": "Lost Wolves of Yellowstone",
    "year": 2024,
@@ -1141,20 +1091,6 @@
     "Drama"
    ],
    "tmdbId": 1318864
-  },
-  "menu-2022": {
-   "title": "The Menu",
-   "year": 2022,
-   "director": "Mark Mylod",
-   "runtime": 107,
-   "poster": "https://image.tmdb.org/t/p/w342/fPtUgMcLIboqlTlPrq0bQpKK8eq.jpg",
-   "overview": "A young couple travels to a remote island to eat at an exclusive restaurant where the chef has prepared a lavish menu, with some shocking surprises.",
-   "genres": [
-    "Comedy",
-    "Horror"
-   ],
-   "tmdbId": 593643,
-   "rep": true
   },
   "metropolitan-1990": {
    "title": "Metropolitan",
@@ -1524,19 +1460,6 @@
     "Crime"
    ],
    "tmdbId": 940009
-  },
-  "razors-edge-1985": {
-   "title": "The Razor's Edge",
-   "year": 1985,
-   "director": "Jocelyne Saab",
-   "runtime": 103,
-   "poster": "https://image.tmdb.org/t/p/w342/o52ss4RsQ63O245mzkTyZnXnxSI.jpg",
-   "overview": "Samar, a child of the war, finds relief from the chaos around her through Egyptian movies she watches on television. Karim, an artist in retreat from life, remains in his apartment in war-torn West Beirut, confident that he is safe in his familiar neighborhood. An unlikely bond is formed between the two as they face the devastating civil war.",
-   "genres": [
-    "Drama"
-   ],
-   "tmdbId": 330377,
-   "rep": true
   },
   "renoir-and-love-2027": {
    "title": "Renoir & Love",
@@ -2013,398 +1936,6 @@
  },
  "screenings": [
   {
-   "film": "danton-1983",
-   "title": "Danton",
-   "venueId": "nga",
-   "venue": "National Gallery of Art",
-   "date": "2026-11-28",
-   "time": "14:00",
-   "ticketLink": "https://www.nga.gov/calendar/wajda-100-literary-adaptations-film/danton?evd=202611281900",
-   "series": "Wajda 100 Literary Adaptations",
-   "note": "Free · Registration required"
-  },
-  {
-   "film": "chef-2014",
-   "title": "Chef",
-   "venueId": "4eye",
-   "venue": "4EYE Film Center",
-   "date": "2026-11-28",
-   "time": "15:00",
-   "ticketLink": "https://patron.4eyefilmcenter.org/ticketing/4eye/bd5759ac-2a87-4a83-aa58-54cc7ade08ca",
-   "venuePoster": "https://4eyefilmcenter.org/wp-content/uploads/event-posters/1d87d56e472bb563ae585a0d031915ba-small.jpg"
-  },
-  {
-   "film": "my-undesirable-friends-part-ii-exile-ch-4-5-2026",
-   "title": "My Undesirable Friends: Part II - Exile (Ch. 4-5)",
-   "venueId": "afi",
-   "venue": "AFI Silver Theatre",
-   "date": "2026-11-28",
-   "time": "15:00",
-   "ticketLink": "https://silver.afi.com/movies/detail/0100005829"
-  },
-  {
-   "film": "hunger-games-sunrise-on-the-reaping-2026",
-   "title": "The Hunger Games: Sunrise on the Reaping",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
-   "date": "2026-11-28",
-   "time": "15:30",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/the-hunger-games-sunrise-on-the-reaping",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/18407-oj.jpg",
-   "note": "Open Captions"
-  },
-  {
-   "film": "third-man-1949",
-   "title": "The Third Man",
-   "venueId": "afi",
-   "venue": "AFI Silver Theatre",
-   "date": "2026-11-28",
-   "time": "15:45",
-   "ticketLink": "https://silver.afi.com/movies/detail/0100000148",
-   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100000148?referenceScheme=HeadOffice&allowPlaceHolder=true",
-   "note": "35mm · New 35mm Print"
-  },
-  {
-   "film": "you-can-see-everything-2026",
-   "title": "You Can See Everything",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-11-28",
-   "time": "15:50",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "club-kid-2026",
-   "title": "Club Kid",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
-   "date": "2026-11-28",
-   "time": "16:00",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/club-kid",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/29379-oj.jpg"
-  },
-  {
-   "film": "club-kid-2026",
-   "title": "Club Kid",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-11-28",
-   "time": "16:00",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "in-waves",
-   "title": "In Waves",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-11-28",
-   "time": "16:10",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "wild-horse-nine-2026",
-   "title": "Wild Horse Nine",
-   "venueId": "afi",
-   "venue": "AFI Silver Theatre",
-   "date": "2026-11-28",
-   "time": "16:15",
-   "ticketLink": "https://silver.afi.com/movies/detail/0100005767",
-   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005767?referenceScheme=HeadOffice&allowPlaceHolder=true"
-  },
-  {
-   "film": "wild-horse-nine-2026",
-   "title": "Wild Horse Nine",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2026-11-28",
-   "time": "16:15",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=670116~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/wild-horse-nine"
-  },
-  {
-   "film": "hunger-games-sunrise-on-the-reaping-2026",
-   "title": "The Hunger Games: Sunrise on the Reaping",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-11-28",
-   "time": "16:20",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "14th-2026",
-   "title": "14th",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-11-28",
-   "time": "16:30",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "you-can-see-everything-2026",
-   "title": "You Can See Everything",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
-   "date": "2026-11-28",
-   "time": "16:30",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/you-can-see-everything",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/28649-oj.jpg"
-  },
-  {
-   "film": "wild-horse-nine-2026",
-   "title": "Wild Horse Nine",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-11-28",
-   "time": "16:40",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "elsinore-2026",
-   "title": "Elsinore",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2026-11-28",
-   "time": "16:45",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=670103~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/elsinore"
-  },
-  {
-   "film": "cameron-winter-at-carnegie-hall-2026",
-   "title": "Cameron Winter at Carnegie Hall",
-   "venueId": "afi",
-   "venue": "AFI Silver Theatre",
-   "date": "2026-11-28",
-   "time": "18:00",
-   "ticketLink": "https://silver.afi.com/movies/detail/0100005700",
-   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005700?referenceScheme=HeadOffice&allowPlaceHolder=true",
-   "note": "35mm"
-  },
-  {
-   "film": "menu-2022",
-   "title": "The Menu",
-   "venueId": "4eye",
-   "venue": "4EYE Film Center",
-   "date": "2026-11-28",
-   "time": "18:00",
-   "ticketLink": "https://patron.4eyefilmcenter.org/ticketing/4eye/cc0536ff-8ca1-49ee-9442-f823389bdb29",
-   "venuePoster": "https://4eyefilmcenter.org/wp-content/uploads/event-posters/2f6c5ac16b56e6334eaa9352eb7b8bbb-small.jpg"
-  },
-  {
-   "film": "raise-the-red-lantern-1991",
-   "title": "Raise the Red Lantern",
-   "venueId": "afi",
-   "venue": "AFI Silver Theatre",
-   "date": "2026-11-28",
-   "time": "18:15",
-   "ticketLink": "https://silver.afi.com/movies/detail/0100005766",
-   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005766?referenceScheme=HeadOffice&allowPlaceHolder=true",
-   "note": "New 4K Restoration | 35th Anniversary"
-  },
-  {
-   "film": "in-waves",
-   "title": "In Waves",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-11-28",
-   "time": "18:20",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "club-kid-2026",
-   "title": "Club Kid",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
-   "date": "2026-11-28",
-   "time": "18:45",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/club-kid",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/29379-oj.jpg"
-  },
-  {
-   "film": "strangers-on-a-train-1951",
-   "title": "Strangers on a Train",
-   "venueId": "afi",
-   "venue": "AFI Silver Theatre",
-   "date": "2026-11-28",
-   "time": "18:45",
-   "ticketLink": "https://silver.afi.com/movies/detail/0100003992",
-   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100003992?referenceScheme=HeadOffice&allowPlaceHolder=true",
-   "note": "75th Anniversary"
-  },
-  {
-   "film": "14th-2026",
-   "title": "14th",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-11-28",
-   "time": "18:50",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "club-kid-2026",
-   "title": "Club Kid",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-11-28",
-   "time": "19:00",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "hunger-games-sunrise-on-the-reaping-2026",
-   "title": "The Hunger Games: Sunrise on the Reaping",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
-   "date": "2026-11-28",
-   "time": "19:00",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/the-hunger-games-sunrise-on-the-reaping",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/18407-oj.jpg"
-  },
-  {
-   "film": "wild-horse-nine-2026",
-   "title": "Wild Horse Nine",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2026-11-28",
-   "time": "19:00",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=670119~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/wild-horse-nine"
-  },
-  {
-   "film": "wild-horse-nine-2026",
-   "title": "Wild Horse Nine",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-11-28",
-   "time": "19:10",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "you-can-see-everything-2026",
-   "title": "You Can See Everything",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-11-28",
-   "time": "19:20",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "elsinore-2026",
-   "title": "Elsinore",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2026-11-28",
-   "time": "19:30",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=670106~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/elsinore"
-  },
-  {
-   "film": "hunger-games-sunrise-on-the-reaping-2026",
-   "title": "The Hunger Games: Sunrise on the Reaping",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-11-28",
-   "time": "19:30",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "la-bola-negra-2026",
-   "title": "La Bola Negra",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
-   "date": "2026-11-28",
-   "time": "20:00",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/la-bola-negra",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/28390-oj.jpg",
-   "note": "English subtitles"
-  },
-  {
-   "film": "lord-of-the-rings-the-two-towers-2002",
-   "title": "The Lord of the Rings: The Two Towers",
-   "venueId": "afi",
-   "venue": "AFI Silver Theatre",
-   "date": "2026-11-28",
-   "time": "20:15",
-   "ticketLink": "https://silver.afi.com/movies/detail/0100005761",
-   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005761?referenceScheme=HeadOffice&allowPlaceHolder=true",
-   "note": "35mm"
-  },
-  {
-   "film": "hunger-games-sunrise-on-the-reaping-2026",
-   "title": "The Hunger Games: Sunrise on the Reaping",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-11-28",
-   "time": "20:30",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "la-bola-negra-2026",
-   "title": "La Bola Negra",
-   "venueId": "afi",
-   "venue": "AFI Silver Theatre",
-   "date": "2026-11-28",
-   "time": "20:50",
-   "ticketLink": "https://silver.afi.com/movies/detail/0100005730",
-   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005730?referenceScheme=HeadOffice&allowPlaceHolder=true",
-   "note": "2027 Oscar® Selection, Spain"
-  },
-  {
-   "film": "wild-horse-nine-2026",
-   "title": "Wild Horse Nine",
-   "venueId": "afi",
-   "venue": "AFI Silver Theatre",
-   "date": "2026-11-28",
-   "time": "21:00",
-   "ticketLink": "https://silver.afi.com/movies/detail/0100005767",
-   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005767?referenceScheme=HeadOffice&allowPlaceHolder=true"
-  },
-  {
-   "film": "you-can-see-everything-2026",
-   "title": "You Can See Everything",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-11-28",
-   "time": "21:10",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "club-kid-2026",
-   "title": "Club Kid",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-11-28",
-   "time": "21:30",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "hunger-games-sunrise-on-the-reaping-2026",
-   "title": "The Hunger Games: Sunrise on the Reaping",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
-   "date": "2026-11-28",
-   "time": "21:30",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/the-hunger-games-sunrise-on-the-reaping",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/18407-oj.jpg"
-  },
-  {
-   "film": "hunger-games-sunrise-on-the-reaping-2026",
-   "title": "The Hunger Games: Sunrise on the Reaping",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-11-28",
-   "time": "21:40",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "club-kid-2026",
-   "title": "Club Kid",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
-   "date": "2026-11-28",
-   "time": "22:15",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/club-kid",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/29379-oj.jpg"
-  },
-  {
    "film": "shaun-the-sheep-the-beast-of-mossy-bottom-2026",
    "title": "Shaun the Sheep: The Beast of Mossy Bottom",
    "venueId": "afi",
@@ -2739,16 +2270,6 @@
    "note": "35mm · New 35mm Print"
   },
   {
-   "film": "beirut-trilogy-1976",
-   "title": "The Beirut Trilogy",
-   "venueId": "suns",
-   "venue": "Suns Cinema",
-   "date": "2026-11-29",
-   "time": "18:00",
-   "ticketLink": "https://sunscinema.com/purchase/437598/",
-   "infoLink": "https://sunscinema.com/movies/the-beirut-trilogy/"
-  },
-  {
    "film": "la-bola-negra-2026",
    "title": "La Bola Negra",
    "venueId": "afi",
@@ -2892,17 +2413,6 @@
    "date": "2026-11-29",
    "time": "20:45",
    "ticketLink": "https://silver.afi.com/movies/detail/0100005829"
-  },
-  {
-   "film": "razors-edge-1985",
-   "title": "The Razor's Edge",
-   "venueId": "suns",
-   "venue": "Suns Cinema",
-   "date": "2026-11-29",
-   "time": "20:45",
-   "ticketLink": "https://sunscinema.com/purchase/437599/",
-   "infoLink": "https://sunscinema.com/movies/the-razors-edge/",
-   "venuePoster": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/197/2026/10/29143007/o52ss4RsQ63O245mzkTyZnXnxSI-scaled.jpg"
   },
   {
    "film": "you-can-see-everything-2026",
@@ -3737,9 +3247,9 @@
    "venue": "Suns Cinema",
    "date": "2026-12-01",
    "time": "19:00",
-   "ticketLink": "https://sunscinema.com/purchase/444117/",
-   "infoLink": "https://sunscinema.com/movies/in-bruges-2/",
-   "venuePoster": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/197/2024/11/25120606/vz3Vd6nfq9YZrVvyYx5RHFaYKV3.jpg"
+   "ticketLink": "https://sunscinema.com/movies/in-bruges-2/",
+   "venuePoster": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/197/2024/11/25120606/vz3Vd6nfq9YZrVvyYx5RHFaYKV3.jpg",
+   "soldOut": true
   },
   {
    "film": "hunger-games-sunrise-on-the-reaping-2026",
@@ -4797,9 +4307,9 @@
    "venue": "Suns Cinema",
    "date": "2026-12-04",
    "time": "18:00",
-   "ticketLink": "https://sunscinema.com/purchase/444130/",
-   "infoLink": "https://sunscinema.com/movies/phantom-thread/",
-   "venuePoster": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/197/2022/11/10110001/hgoWjp9Sh0MI97eAMZCnIoVfgvq-scaled.jpg"
+   "ticketLink": "https://sunscinema.com/movies/phantom-thread/",
+   "venuePoster": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/197/2022/11/10110001/hgoWjp9Sh0MI97eAMZCnIoVfgvq-scaled.jpg",
+   "soldOut": true
   },
   {
    "film": "minotaur-2026",
@@ -4851,8 +4361,8 @@
    "venue": "Suns Cinema",
    "date": "2026-12-04",
    "time": "21:00",
-   "ticketLink": "https://sunscinema.com/purchase/444131/",
-   "infoLink": "https://sunscinema.com/movies/eyes-wide-shut/"
+   "ticketLink": "https://sunscinema.com/movies/eyes-wide-shut/",
+   "soldOut": true
   },
   {
    "film": "flesh-and-fuel-2026",
@@ -5643,9 +5153,9 @@
    "venue": "Suns Cinema",
    "date": "2026-12-10",
    "time": "19:00",
-   "ticketLink": "https://sunscinema.com/purchase/444122/",
-   "infoLink": "https://sunscinema.com/movies/tokyo-godfathers/",
-   "venuePoster": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/197/2024/11/25121525/sPC66btzQlzuRdPKiSDYZ5Hvxgc-scaled.jpg"
+   "ticketLink": "https://sunscinema.com/movies/tokyo-godfathers/",
+   "venuePoster": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/197/2024/11/25121525/sPC66btzQlzuRdPKiSDYZ5Hvxgc-scaled.jpg",
+   "soldOut": true
   },
   {
    "film": "fantasy-2025",
@@ -5665,9 +5175,9 @@
    "venue": "Suns Cinema",
    "date": "2026-12-10",
    "time": "21:20",
-   "ticketLink": "https://sunscinema.com/purchase/444126/",
-   "infoLink": "https://sunscinema.com/movies/the-holdovers/",
-   "venuePoster": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/197/2026/11/27115652/VHSzNBTwxV8vh7wylo7O9CLdac-scaled.jpg"
+   "ticketLink": "https://sunscinema.com/movies/the-holdovers/",
+   "venuePoster": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/197/2026/11/27115652/VHSzNBTwxV8vh7wylo7O9CLdac-scaled.jpg",
+   "soldOut": true
   },
   {
    "film": "ivan-and-hadoum-2026",
@@ -5760,8 +5270,8 @@
    "venue": "Suns Cinema",
    "date": "2026-12-11",
    "time": "21:00",
-   "ticketLink": "https://sunscinema.com/purchase/444133/",
-   "infoLink": "https://sunscinema.com/movies/eyes-wide-shut/"
+   "ticketLink": "https://sunscinema.com/movies/eyes-wide-shut/",
+   "soldOut": true
   },
   {
    "film": "wild-wild-east-2026",
