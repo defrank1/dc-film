@@ -1,41 +1,54 @@
 {
- "generatedAt": "2026-11-29T07:30:53.605Z",
+ "generatedAt": "2026-11-29T20:33:07.569Z",
  "venues": {
-  "suns": {
-   "status": "ok",
-   "count": 45,
-   "lastSuccess": "2026-11-29T07:29:14.422Z",
-   "seconds": 0.8
-  },
   "4eye": {
    "status": "ok",
    "count": 3,
-   "lastSuccess": "2026-11-29T07:29:14.622Z",
-   "seconds": 1
+   "lastSuccess": "2026-11-29T20:32:35.598Z",
+   "seconds": 0.4
+  },
+  "suns": {
+   "status": "ok",
+   "count": 45,
+   "lastSuccess": "2026-11-29T20:32:35.804Z",
+   "seconds": 0.6
+  },
+  "loc": {
+   "status": "empty",
+   "count": 0,
+   "lastSuccess": "2026-11-29T20:32:37.591Z",
+   "seconds": 2.3,
+   "message": "no upcoming screenings listed"
   },
   "miracle": {
    "status": "ok",
    "count": 10,
-   "lastSuccess": "2026-11-29T07:29:15.897Z",
-   "seconds": 2.3
+   "lastSuccess": "2026-11-29T20:32:38.657Z",
+   "seconds": 3.5
   },
   "afi": {
    "status": "ok",
-   "count": 244,
-   "lastSuccess": "2026-11-29T07:29:21.857Z",
-   "seconds": 8.4
+   "count": 240,
+   "lastSuccess": "2026-11-29T20:32:42.059Z",
+   "seconds": 7
   },
   "angelika": {
    "status": "ok",
-   "count": 169,
-   "lastSuccess": "2026-11-29T07:29:25.414Z",
-   "seconds": 11.8
+   "count": 166,
+   "lastSuccess": "2026-11-29T20:32:45.803Z",
+   "seconds": 10.6
   },
   "avalon": {
    "status": "ok",
-   "count": 50,
-   "lastSuccess": "2026-11-29T07:29:29.921Z",
-   "seconds": 16.3
+   "count": 46,
+   "lastSuccess": "2026-11-29T20:32:50.835Z",
+   "seconds": 15.6
+  },
+  "landmark": {
+   "status": "ok",
+   "count": 87,
+   "lastSuccess": "2026-11-29T20:33:06.600Z",
+   "seconds": 31.3
   },
   "nga": {
    "status": "blocked",
@@ -43,19 +56,6 @@
    "lastSuccess": "2026-11-25T08:37:21.439Z",
    "message": "nga.gov kept showing its browser check instead of the calendar",
    "keptStale": true
-  },
-  "landmark": {
-   "status": "ok",
-   "count": 93,
-   "lastSuccess": "2026-11-29T07:29:47.129Z",
-   "seconds": 33.4
-  },
-  "loc": {
-   "status": "empty",
-   "count": 0,
-   "lastSuccess": "2026-11-29T07:30:53.222Z",
-   "seconds": 99.5,
-   "message": "no upcoming screenings listed"
   }
  }
 }

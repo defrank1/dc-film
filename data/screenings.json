@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-11-29T07:30:53.605Z",
+ "lastUpdated": "2026-11-29T20:33:07.569Z",
  "films": {
   "14th-2026": {
    "title": "14th",
@@ -1023,21 +1023,6 @@
    ],
    "tmdbId": 1426957
   },
-  "lord-of-the-rings-the-return-of-the-king-2003": {
-   "title": "The Lord of the Rings: The Return of the King",
-   "year": 2003,
-   "director": "Peter Jackson",
-   "runtime": 201,
-   "poster": "https://image.tmdb.org/t/p/w342/rCzpDGLbOoPwLjy3OAm5NUPOTrC.jpg",
-   "overview": "As armies mass for a final battle that will decide the fate of the world--and powerful, ancient forces of Light and Dark compete to determine the outcome--one member of the Fellowship of the Ring is revealed as the noble heir to the throne of the Kings of Men. Yet, the sole hope for triumph over evil lies with a brave hobbit, Frodo, who, accompanied by his loyal friend Sam and the hideous,…",
-   "genres": [
-    "Adventure",
-    "Fantasy",
-    "Action"
-   ],
-   "tmdbId": 122,
-   "rep": true
-  },
   "lost-wolves-of-yellowstone-2024": {
    "title": "Lost Wolves of Yellowstone",
    "year": 2024,
@@ -1706,20 +1691,6 @@
    "tmdbId": 308084,
    "rep": true
   },
-  "taste-of-things-2023": {
-   "title": "The Taste of Things",
-   "year": 2023,
-   "director": "Trần Anh Hùng",
-   "runtime": 135,
-   "poster": "https://image.tmdb.org/t/p/w342/pYwK6rg0pmxDxzdtECABUsf49Eu.jpg",
-   "overview": "Set in 1889 France, Dodin Bouffant is a chef living with his personal cook and lover Eugénie. They share a long history of gastronomy and love but Eugénie refuses to marry Dodin, so the food lover decides to do something he has never done before: cook for her.",
-   "genres": [
-    "Romance",
-    "Drama"
-   ],
-   "tmdbId": 964960,
-   "rep": true
-  },
   "thank-you-for-banking-with-us-2025": {
    "title": "Thank You for Banking with Us",
    "year": 2025,
@@ -1745,6 +1716,20 @@
     "Mystery"
    ],
    "tmdbId": 1092,
+   "rep": true
+  },
+  "this-is-spinal-tap-1984": {
+   "title": "This Is Spinal Tap",
+   "year": 1984,
+   "director": "Rob Reiner",
+   "runtime": 82,
+   "poster": "https://image.tmdb.org/t/p/w342/b3lllDltoBws5uKZzBYVSjpjjJx.jpg",
+   "overview": "\"This Is Spinal Tap\" shines a light on the self-contained universe of a metal band struggling to get back on the charts, including everything from its complicated history of ups and downs, gold albums, name changes and undersold concert dates, along with the full host of requisite groupies, promoters, hangers-on and historians, sessions, release events and those special behind-the-scenes moments…",
+   "genres": [
+    "Comedy",
+    "Music"
+   ],
+   "tmdbId": 11031,
    "rep": true
   },
   "tokyo-godfathers-2003": {
@@ -1935,184 +1920,6 @@
   }
  },
  "screenings": [
-  {
-   "film": "shaun-the-sheep-the-beast-of-mossy-bottom-2026",
-   "title": "Shaun the Sheep: The Beast of Mossy Bottom",
-   "venueId": "afi",
-   "venue": "AFI Silver Theatre",
-   "date": "2026-11-29",
-   "time": "11:00",
-   "ticketLink": "https://silver.afi.com/movies/detail/0100005748",
-   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005748?referenceScheme=HeadOffice&allowPlaceHolder=true"
-  },
-  {
-   "film": "wild-horse-nine-2026",
-   "title": "Wild Horse Nine",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2026-11-29",
-   "time": "11:00",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=670109~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/wild-horse-nine"
-  },
-  {
-   "film": "elsinore-2026",
-   "title": "Elsinore",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2026-11-29",
-   "time": "11:30",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=670098~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/elsinore"
-  },
-  {
-   "film": "hunger-games-sunrise-on-the-reaping-2026",
-   "title": "The Hunger Games: Sunrise on the Reaping",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
-   "date": "2026-11-29",
-   "time": "12:00",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/the-hunger-games-sunrise-on-the-reaping",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/18407-oj.jpg"
-  },
-  {
-   "film": "la-bola-negra-2026",
-   "title": "La Bola Negra",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
-   "date": "2026-11-29",
-   "time": "12:15",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/la-bola-negra",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/28390-oj.jpg",
-   "note": "English subtitles"
-  },
-  {
-   "film": "hunger-games-sunrise-on-the-reaping-2026",
-   "title": "The Hunger Games: Sunrise on the Reaping",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-11-29",
-   "time": "12:30",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "you-can-see-everything-2026",
-   "title": "You Can See Everything",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-11-29",
-   "time": "12:50",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "raise-the-red-lantern-1991",
-   "title": "Raise the Red Lantern",
-   "venueId": "afi",
-   "venue": "AFI Silver Theatre",
-   "date": "2026-11-29",
-   "time": "13:00",
-   "ticketLink": "https://silver.afi.com/movies/detail/0100005766",
-   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005766?referenceScheme=HeadOffice&allowPlaceHolder=true",
-   "note": "New 4K Restoration | 35th Anniversary"
-  },
-  {
-   "film": "taste-of-things-2023",
-   "title": "The Taste of Things",
-   "venueId": "4eye",
-   "venue": "4EYE Film Center",
-   "date": "2026-11-29",
-   "time": "13:00",
-   "ticketLink": "https://patron.4eyefilmcenter.org/ticketing/4eye/fd74f733-1b4c-4cef-b4a2-58a8f29e230e",
-   "venuePoster": "https://4eyefilmcenter.org/wp-content/uploads/event-posters/3a1c6de4e3c21e7a3cb52699715e60c5-small.jpg"
-  },
-  {
-   "film": "club-kid-2026",
-   "title": "Club Kid",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
-   "date": "2026-11-29",
-   "time": "13:15",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/club-kid",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/29379-oj.jpg"
-  },
-  {
-   "film": "club-kid-2026",
-   "title": "Club Kid",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-11-29",
-   "time": "13:15",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "fatherland-2026",
-   "title": "Fatherland",
-   "venueId": "afi",
-   "venue": "AFI Silver Theatre",
-   "date": "2026-11-29",
-   "time": "13:15",
-   "ticketLink": "https://silver.afi.com/movies/detail/0100005712",
-   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005712?referenceScheme=HeadOffice&allowPlaceHolder=true",
-   "note": "2027 Oscar® Selection, Poland"
-  },
-  {
-   "film": "hunger-games-sunrise-on-the-reaping-2026",
-   "title": "The Hunger Games: Sunrise on the Reaping",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-11-29",
-   "time": "13:30",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "lord-of-the-rings-the-return-of-the-king-2003",
-   "title": "The Lord of the Rings: The Return of the King",
-   "venueId": "afi",
-   "venue": "AFI Silver Theatre",
-   "date": "2026-11-29",
-   "time": "13:30",
-   "ticketLink": "https://silver.afi.com/movies/detail/0100005762",
-   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005762?referenceScheme=HeadOffice&allowPlaceHolder=true",
-   "note": "35mm"
-  },
-  {
-   "film": "wild-horse-nine-2026",
-   "title": "Wild Horse Nine",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2026-11-29",
-   "time": "13:35",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=670113~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/wild-horse-nine"
-  },
-  {
-   "film": "in-waves",
-   "title": "In Waves",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-11-29",
-   "time": "13:40",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "14th-2026",
-   "title": "14th",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-11-29",
-   "time": "13:50",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "elsinore-2026",
-   "title": "Elsinore",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2026-11-29",
-   "time": "14:00",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=670101~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/elsinore"
-  },
   {
    "film": "powwow-people-2025",
    "title": "Powwow People",
@@ -4478,6 +4285,16 @@
    "date": "2026-12-05",
    "time": "16:00",
    "ticketLink": "https://www.landmarktheatres.com/showtimes/"
+  },
+  {
+   "film": "this-is-spinal-tap-1984",
+   "title": "This Is Spinal Tap",
+   "venueId": "4eye",
+   "venue": "4EYE Film Center",
+   "date": "2026-12-05",
+   "time": "17:00",
+   "ticketLink": "https://4eyefilmcenter.org/now-playing/#day-2026-12-05",
+   "venuePoster": "https://4eyefilmcenter.org/wp-content/uploads/event-posters/a1e06fa3a95894b69ea243fc93764215-small.jpg"
   },
   {
    "film": "minotaur-2026",
