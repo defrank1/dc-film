@@ -1,58 +1,58 @@
 {
- "generatedAt": "2026-11-29T20:33:07.569Z",
+ "generatedAt": "2026-11-30T08:25:57.238Z",
  "venues": {
   "4eye": {
    "status": "ok",
    "count": 3,
-   "lastSuccess": "2026-11-29T20:32:35.598Z",
-   "seconds": 0.4
+   "lastSuccess": "2026-11-30T08:25:25.259Z",
+   "seconds": 0.5
   },
   "suns": {
    "status": "ok",
    "count": 45,
-   "lastSuccess": "2026-11-29T20:32:35.804Z",
-   "seconds": 0.6
-  },
-  "loc": {
-   "status": "empty",
-   "count": 0,
-   "lastSuccess": "2026-11-29T20:32:37.591Z",
-   "seconds": 2.3,
-   "message": "no upcoming screenings listed"
+   "lastSuccess": "2026-11-30T08:25:25.380Z",
+   "seconds": 0.7
   },
   "miracle": {
    "status": "ok",
    "count": 10,
-   "lastSuccess": "2026-11-29T20:32:38.657Z",
-   "seconds": 3.5
+   "lastSuccess": "2026-11-30T08:25:28.063Z",
+   "seconds": 3.3
+  },
+  "loc": {
+   "status": "empty",
+   "count": 0,
+   "lastSuccess": "2026-11-30T08:25:29.078Z",
+   "seconds": 4.3,
+   "message": "no upcoming screenings listed"
   },
   "afi": {
    "status": "ok",
-   "count": 240,
-   "lastSuccess": "2026-11-29T20:32:42.059Z",
-   "seconds": 7
+   "count": 231,
+   "lastSuccess": "2026-11-30T08:25:32.862Z",
+   "seconds": 8.2
   },
   "angelika": {
    "status": "ok",
-   "count": 166,
-   "lastSuccess": "2026-11-29T20:32:45.803Z",
-   "seconds": 10.6
+   "count": 160,
+   "lastSuccess": "2026-11-30T08:25:35.612Z",
+   "seconds": 10.9
   },
   "avalon": {
    "status": "ok",
-   "count": 46,
-   "lastSuccess": "2026-11-29T20:32:50.835Z",
+   "count": 42,
+   "lastSuccess": "2026-11-30T08:25:40.317Z",
    "seconds": 15.6
   },
   "landmark": {
    "status": "ok",
-   "count": 87,
-   "lastSuccess": "2026-11-29T20:33:06.600Z",
-   "seconds": 31.3
+   "count": 71,
+   "lastSuccess": "2026-11-30T08:25:53.505Z",
+   "seconds": 28.7
   },
   "nga": {
    "status": "blocked",
-   "count": 16,
+   "count": 15,
    "lastSuccess": "2026-11-25T08:37:21.439Z",
    "message": "nga.gov kept showing its browser check instead of the calendar",
    "keptStale": true
