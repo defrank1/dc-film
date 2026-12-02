@@ -1,60 +1,61 @@
 {
- "generatedAt": "2026-12-01T02:06:59.737Z",
+ "generatedAt": "2026-12-02T02:35:03.187Z",
  "venues": {
   "4eye": {
    "status": "ok",
    "count": 2,
-   "lastSuccess": "2026-12-01T02:06:28.987Z",
-   "seconds": 0.6
+   "lastSuccess": "2026-12-02T02:34:08.415Z",
+   "seconds": 0.3
   },
   "suns": {
    "status": "ok",
-   "count": 47,
-   "lastSuccess": "2026-12-01T02:06:29.151Z",
+   "count": 45,
+   "lastSuccess": "2026-12-02T02:34:08.879Z",
    "seconds": 0.8
   },
   "miracle": {
    "status": "ok",
    "count": 10,
-   "lastSuccess": "2026-12-01T02:06:32.102Z",
-   "seconds": 3.7
+   "lastSuccess": "2026-12-02T02:34:10.216Z",
+   "seconds": 2.1
+  },
+  "afi": {
+   "status": "ok",
+   "count": 234,
+   "lastSuccess": "2026-12-02T02:34:13.931Z",
+   "seconds": 6
+  },
+  "angelika": {
+   "status": "ok",
+   "count": 263,
+   "lastSuccess": "2026-12-02T02:34:28.009Z",
+   "seconds": 19.9
+  },
+  "avalon": {
+   "status": "ok",
+   "count": 84,
+   "lastSuccess": "2026-12-02T02:34:34.813Z",
+   "seconds": 26.7
+  },
+  "landmark": {
+   "status": "ok",
+   "count": 117,
+   "lastSuccess": "2026-12-02T02:34:38.767Z",
+   "seconds": 30.6
+  },
+  "nga": {
+   "status": "blocked",
+   "count": 15,
+   "lastSuccess": "2026-12-01T02:06:43.326Z",
+   "message": "nga.gov kept showing its browser check instead of the calendar",
+   "keptStale": true
   },
   "loc": {
    "status": "empty",
    "count": 0,
-   "lastSuccess": "2026-12-01T02:06:34.027Z",
-   "seconds": 5.5,
+   "lastSuccess": "2026-12-02T02:35:03.163Z",
+   "seconds": 55,
    "message": "no upcoming screenings listed"
-  },
-  "afi": {
-   "status": "ok",
-   "count": 220,
-   "lastSuccess": "2026-12-01T02:06:34.665Z",
-   "seconds": 6.4
-  },
-  "angelika": {
-   "status": "ok",
-   "count": 220,
-   "lastSuccess": "2026-12-01T02:06:39.323Z",
-   "seconds": 10.9
-  },
-  "nga": {
-   "status": "ok",
-   "count": 15,
-   "lastSuccess": "2026-12-01T02:06:43.326Z",
-   "seconds": 14.9
-  },
-  "avalon": {
-   "status": "ok",
-   "count": 88,
-   "lastSuccess": "2026-12-01T02:06:52.445Z",
-   "seconds": 24.1
-  },
-  "landmark": {
-   "status": "ok",
-   "count": 58,
-   "lastSuccess": "2026-12-01T02:06:57.725Z",
-   "seconds": 29.2
   }
  }
 }
