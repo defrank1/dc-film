@@ -1,48 +1,54 @@
 {
- "generatedAt": "2026-12-03T07:25:06.781Z",
+ "generatedAt": "2026-12-04T07:57:31.802Z",
  "venues": {
-  "4eye": {
-   "status": "ok",
-   "count": 2,
-   "lastSuccess": "2026-12-03T07:24:32.828Z",
-   "seconds": 0.4
-  },
   "suns": {
    "status": "ok",
-   "count": 42,
-   "lastSuccess": "2026-12-03T07:24:33.044Z",
-   "seconds": 0.7
+   "count": 37,
+   "lastSuccess": "2026-12-04T07:56:59.401Z",
+   "seconds": 0.6
   },
-  "miracle": {
+  "4eye": {
    "status": "ok",
-   "count": 10,
-   "lastSuccess": "2026-12-03T07:24:35.533Z",
-   "seconds": 3.2
+   "count": 3,
+   "lastSuccess": "2026-12-04T07:56:59.434Z",
+   "seconds": 0.6
   },
   "loc": {
    "status": "empty",
    "count": 0,
-   "lastSuccess": "2026-12-03T07:24:37.287Z",
-   "seconds": 4.8,
+   "lastSuccess": "2026-12-04T07:57:00.761Z",
+   "seconds": 1.8,
    "message": "no upcoming screenings listed"
+  },
+  "miracle": {
+   "status": "ok",
+   "count": 10,
+   "lastSuccess": "2026-12-04T07:57:02.206Z",
+   "seconds": 3.4
   },
   "afi": {
    "status": "ok",
-   "count": 219,
-   "lastSuccess": "2026-12-03T07:24:40.198Z",
-   "seconds": 7.9
+   "count": 206,
+   "lastSuccess": "2026-12-04T07:57:03.874Z",
+   "seconds": 5.1
   },
   "angelika": {
    "status": "ok",
-   "count": 254,
-   "lastSuccess": "2026-12-03T07:24:49.436Z",
-   "seconds": 17.1
+   "count": 244,
+   "lastSuccess": "2026-12-04T07:57:19.776Z",
+   "seconds": 20.9
   },
   "avalon": {
    "status": "ok",
-   "count": 77,
-   "lastSuccess": "2026-12-03T07:24:57.282Z",
-   "seconds": 24.9
+   "count": 69,
+   "lastSuccess": "2026-12-04T07:57:22.915Z",
+   "seconds": 24.1
+  },
+  "landmark": {
+   "status": "ok",
+   "count": 146,
+   "lastSuccess": "2026-12-04T07:57:31.170Z",
+   "seconds": 32.2
   },
   "nga": {
    "status": "blocked",
@@ -50,12 +56,6 @@
    "lastSuccess": "2026-12-01T02:06:43.326Z",
    "message": "nga.gov kept showing its browser check instead of the calendar",
    "keptStale": true
-  },
-  "landmark": {
-   "status": "ok",
-   "count": 136,
-   "lastSuccess": "2026-12-03T07:25:05.975Z",
-   "seconds": 33.5
   }
  }
 }
