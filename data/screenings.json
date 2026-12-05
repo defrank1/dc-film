@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-04T20:52:53.395Z",
+ "lastUpdated": "2026-12-05T07:49:23.562Z",
  "films": {
   "adult-supervision-2026": {
    "title": "Adult Supervision",
@@ -38,6 +38,21 @@
     "Romance"
    ],
    "tmdbId": 43316,
+   "rep": true
+  },
+  "american-president-1995": {
+   "title": "The American President",
+   "year": 1995,
+   "director": "Rob Reiner",
+   "runtime": 113,
+   "poster": "https://image.tmdb.org/t/p/w342/hudVVQa0jCspRPYGLJwUVsteKsk.jpg",
+   "overview": "Widowed U.S. president Andrew Shepherd, one of the world's most powerful men, can have anything he wants -- and what he covets most is Sydney Ellen Wade, a Washington lobbyist. But Shepherd's attempts at courting her spark wild rumors and decimate his approval ratings.",
+   "genres": [
+    "Drama",
+    "Romance",
+    "Comedy"
+   ],
+   "tmdbId": 9087,
    "rep": true
   },
   "aontas-2025": {
@@ -169,20 +184,6 @@
    ],
    "tmdbId": 1251608
   },
-  "brazil-1985": {
-   "title": "Brazil",
-   "year": 1985,
-   "director": "Terry Gilliam",
-   "runtime": 143,
-   "poster": "https://image.tmdb.org/t/p/w342/2w09J0KUnVtJvqPYu8N63XjAyCR.jpg",
-   "overview": "Low-level bureaucrat Sam Lowry escapes the monotony of his day-to-day life through a recurring daydream of himself as a virtuous hero saving a beautiful damsel. Investigating a case that led to the wrongful arrest and eventual death of an innocent man instead of wanted terrorist Harry Tuttle, he meets the woman from his daydream, and in trying to help her gets caught in a web of mistaken…",
-   "genres": [
-    "Comedy",
-    "Science Fiction"
-   ],
-   "tmdbId": 68,
-   "rep": true
-  },
   "broken-vein-2025": {
    "title": "Broken Vein",
    "year": 2025,
@@ -196,19 +197,6 @@
     "Thriller"
    ],
    "tmdbId": 1324836
-  },
-  "bunker-2026": {
-   "title": "Bunker",
-   "year": 2026,
-   "director": "Florian Zeller",
-   "runtime": 118,
-   "poster": "https://image.tmdb.org/t/p/w342/gPo96q7vKzoCiZlLH4T78FYStk0.jpg",
-   "overview": "When an architect accepts a morally ambiguous project — building a survivalist bunker for a tech billionaire — his wife of 17 years begins to question their relationship.",
-   "genres": [
-    "Thriller",
-    "Drama"
-   ],
-   "tmdbId": 1473784
   },
   "burgundy-2026": {
    "title": "Burgundy",
@@ -613,21 +601,6 @@
     "Romance"
    ],
    "tmdbId": 1457734
-  },
-  "gremlins-1984": {
-   "title": "Gremlins",
-   "year": 1984,
-   "director": "Joe Dante",
-   "runtime": 106,
-   "poster": "https://image.tmdb.org/t/p/w342/6m0F7fsXjQvUbCZrPWcJNrjvIui.jpg",
-   "overview": "After receiving an exotic small animal as a Christmas gift, a young man inadvertently breaks three important rules concerning his new pet, which unleashes a horde of malevolently mischievous creatures on a small town.",
-   "genres": [
-    "Fantasy",
-    "Horror",
-    "Comedy"
-   ],
-   "tmdbId": 927,
-   "rep": true
   },
   "grinch-2018": {
    "title": "The Grinch",
@@ -1239,6 +1212,10 @@
   "peter-hutton-behind-the-camera-no-picnic": {
    "title": "Peter Hutton Behind the Camera: No Picnic"
   },
+  "polar-express-pajama-party": {
+   "title": "The Polar Express Pajama Party",
+   "poster": "https://themiracletheatre.com/wp-content/uploads/2026/11/the-polar-express-13.jpg"
+  },
   "preachers-wife-1996": {
    "title": "The Preacher's Wife",
    "year": 1996,
@@ -1474,19 +1451,6 @@
    "tmdbId": 281,
    "rep": true
   },
-  "tampopo-1985": {
-   "title": "Tampopo",
-   "year": 1985,
-   "director": "Jūzō Itami",
-   "runtime": 115,
-   "poster": "https://image.tmdb.org/t/p/w342/ArYdSuX3zY9fMsE4LqmBl7xJq5R.jpg",
-   "overview": "In this humorous paean to the joys of food, a pair of truck drivers happen onto a decrepit roadside shop selling ramen noodles. The widowed owner, Tampopo, begs them to help her turn her establishment into a paragon of the \"art of noodle-soup making\". Interspersed are satirical vignettes about the importance of food to different aspects of human life.",
-   "genres": [
-    "Comedy"
-   ],
-   "tmdbId": 11830,
-   "rep": true
-  },
   "tangerine-2015": {
    "title": "Tangerine",
    "year": 2015,
@@ -1701,380 +1665,6 @@
   }
  },
  "screenings": [
-  {
-   "film": "minotaur-2026",
-   "title": "Minotaur",
-   "venueId": "afi",
-   "venue": "AFI Silver Theatre",
-   "date": "2026-12-04",
-   "time": "15:30",
-   "ticketLink": "https://silver.afi.com/movies/detail/0100005794",
-   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005794?referenceScheme=HeadOffice&allowPlaceHolder=true",
-   "series": "New Releases",
-   "note": "Special Presentation | 2027 Oscar® Selection, France"
-  },
-  {
-   "film": "you-can-see-everything-2026",
-   "title": "You Can See Everything",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-04",
-   "time": "15:50",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "ray-gunn-2026",
-   "title": "Ray Gunn",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-04",
-   "time": "16:00",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "tampopo-1985",
-   "title": "Tampopo",
-   "venueId": "4eye",
-   "venue": "4EYE Film Center",
-   "date": "2026-12-04",
-   "time": "16:00",
-   "ticketLink": "https://4eyefilmcenter.org/now-playing/#day-2026-12-04",
-   "venuePoster": "https://4eyefilmcenter.org/wp-content/uploads/event-posters/915e1f044c2a42037d1dcdc40c50671a-small.jpg"
-  },
-  {
-   "film": "wild-horse-nine-2026",
-   "title": "Wild Horse Nine",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2026-12-04",
-   "time": "16:15",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=672670~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/wild-horse-nine"
-  },
-  {
-   "film": "hunger-games-sunrise-on-the-reaping-2026",
-   "title": "The Hunger Games: Sunrise on the Reaping",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-04",
-   "time": "16:20",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "closure-2026",
-   "title": "Closure",
-   "venueId": "afi",
-   "venue": "AFI Silver Theatre",
-   "date": "2026-12-04",
-   "time": "16:30",
-   "ticketLink": "https://silver.afi.com/movies/detail/0100005812",
-   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005812?referenceScheme=HeadOffice&allowPlaceHolder=true"
-  },
-  {
-   "film": "home-alone-1990",
-   "title": "Home Alone",
-   "venueId": "miracle",
-   "venue": "Miracle Theatre",
-   "date": "2026-12-04",
-   "time": "16:30",
-   "ticketLink": "https://themiracletheatre.com/events/home-alone-12/",
-   "venuePoster": "https://themiracletheatre.com/wp-content/uploads/2026/11/home-alone-10.jpg"
-  },
-  {
-   "film": "wild-horse-nine-2026",
-   "title": "Wild Horse Nine",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-04",
-   "time": "16:30",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "club-kid-2026",
-   "title": "Club Kid",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-04",
-   "time": "16:40",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "elsinore-2026",
-   "title": "Elsinore",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2026-12-04",
-   "time": "16:45",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=672647~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/elsinore"
-  },
-  {
-   "film": "ray-gunn-2026",
-   "title": "Ray Gunn",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
-   "date": "2026-12-04",
-   "time": "16:45",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/ray-gunn",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/30156-oj.jpg"
-  },
-  {
-   "film": "flood-2025",
-   "title": "Flood",
-   "venueId": "afi",
-   "venue": "AFI Silver Theatre",
-   "date": "2026-12-04",
-   "time": "16:50",
-   "ticketLink": "https://silver.afi.com/movies/detail/0100005816",
-   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005816?referenceScheme=HeadOffice&allowPlaceHolder=true",
-   "note": "2027 Oscar® Selection, Slovak Republic"
-  },
-  {
-   "film": "la-bola-negra-2026",
-   "title": "La Bola Negra",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-04",
-   "time": "18:20",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "minotaur-2026",
-   "title": "Minotaur",
-   "venueId": "afi",
-   "venue": "AFI Silver Theatre",
-   "date": "2026-12-04",
-   "time": "18:20",
-   "ticketLink": "https://silver.afi.com/movies/detail/0100005794",
-   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005794?referenceScheme=HeadOffice&allowPlaceHolder=true",
-   "series": "New Releases",
-   "note": "Special Presentation | 2027 Oscar® Selection, France"
-  },
-  {
-   "film": "club-kid-2026",
-   "title": "Club Kid",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
-   "date": "2026-12-04",
-   "time": "18:35",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/club-kid",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/29379-oj.jpg"
-  },
-  {
-   "film": "ray-gunn-2026",
-   "title": "Ray Gunn",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-04",
-   "time": "18:40",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "bunker-2026",
-   "title": "Bunker",
-   "venueId": "afi",
-   "venue": "AFI Silver Theatre",
-   "date": "2026-12-04",
-   "time": "18:45",
-   "ticketLink": "https://silver.afi.com/movies/detail/0100005822",
-   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005822?referenceScheme=HeadOffice&allowPlaceHolder=true",
-   "note": "Special Presentation"
-  },
-  {
-   "film": "la-bola-negra-2026",
-   "title": "La Bola Negra",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
-   "date": "2026-12-04",
-   "time": "18:45",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/la-bola-negra",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/28390-oj.jpg",
-   "note": "English subtitles"
-  },
-  {
-   "film": "adult-supervision-2026",
-   "title": "Adult Supervision",
-   "venueId": "afi",
-   "venue": "AFI Silver Theatre",
-   "date": "2026-12-04",
-   "time": "19:00",
-   "ticketLink": "https://silver.afi.com/movies/detail/0100005821",
-   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005821?referenceScheme=HeadOffice&allowPlaceHolder=true"
-  },
-  {
-   "film": "miracle-on-34th-street-1947",
-   "title": "Miracle on 34th Street",
-   "venueId": "miracle",
-   "venue": "Miracle Theatre",
-   "date": "2026-12-04",
-   "time": "19:00",
-   "ticketLink": "https://themiracletheatre.com/events/miracle-on-34th-street-1947-8/",
-   "venuePoster": "https://themiracletheatre.com/wp-content/uploads/2026/11/miracle-on-34th-street-1947-7.jpg"
-  },
-  {
-   "film": "wild-horse-nine-2026",
-   "title": "Wild Horse Nine",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2026-12-04",
-   "time": "19:00",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=672676~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/wild-horse-nine"
-  },
-  {
-   "film": "wild-horse-nine-2026",
-   "title": "Wild Horse Nine",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-04",
-   "time": "19:00",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "club-kid-2026",
-   "title": "Club Kid",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-04",
-   "time": "19:10",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "you-can-see-everything-2026",
-   "title": "You Can See Everything",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-04",
-   "time": "19:20",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "ray-gunn-2026",
-   "title": "Ray Gunn",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
-   "date": "2026-12-04",
-   "time": "19:25",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/ray-gunn",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/30156-oj.jpg"
-  },
-  {
-   "film": "elsinore-2026",
-   "title": "Elsinore",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2026-12-04",
-   "time": "19:30",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=672654~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/elsinore"
-  },
-  {
-   "film": "hunger-games-sunrise-on-the-reaping-2026",
-   "title": "The Hunger Games: Sunrise on the Reaping",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-04",
-   "time": "19:30",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "wild-horse-nine-2026",
-   "title": "Wild Horse Nine",
-   "venueId": "afi",
-   "venue": "AFI Silver Theatre",
-   "date": "2026-12-04",
-   "time": "21:10",
-   "ticketLink": "https://silver.afi.com/movies/detail/0100005767",
-   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005767?referenceScheme=HeadOffice&allowPlaceHolder=true"
-  },
-  {
-   "film": "flesh-and-fuel-2026",
-   "title": "Flesh & Fuel",
-   "venueId": "afi",
-   "venue": "AFI Silver Theatre",
-   "date": "2026-12-04",
-   "time": "21:15",
-   "ticketLink": "https://silver.afi.com/movies/detail/0100005790",
-   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005790?referenceScheme=HeadOffice&allowPlaceHolder=true"
-  },
-  {
-   "film": "la-bola-negra-2026",
-   "title": "La Bola Negra",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
-   "date": "2026-12-04",
-   "time": "21:15",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/la-bola-negra",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/28390-oj.jpg",
-   "note": "English subtitles"
-  },
-  {
-   "film": "you-can-see-everything-2026",
-   "title": "You Can See Everything",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-04",
-   "time": "21:15",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "spiral-2026",
-   "title": "The Spiral",
-   "venueId": "afi",
-   "venue": "AFI Silver Theatre",
-   "date": "2026-12-04",
-   "time": "21:20",
-   "ticketLink": "https://silver.afi.com/movies/detail/0100005807",
-   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005807?referenceScheme=HeadOffice&allowPlaceHolder=true",
-   "note": "2027 Oscar® Selection, Italy"
-  },
-  {
-   "film": "hunger-games-sunrise-on-the-reaping-2026",
-   "title": "The Hunger Games: Sunrise on the Reaping",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-04",
-   "time": "21:30",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "wild-horse-nine-2026",
-   "title": "Wild Horse Nine",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-04",
-   "time": "21:40",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "club-kid-2026",
-   "title": "Club Kid",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-04",
-   "time": "21:50",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "ray-gunn-2026",
-   "title": "Ray Gunn",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
-   "date": "2026-12-04",
-   "time": "22:00",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/ray-gunn",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/30156-oj.jpg"
-  },
-  {
-   "film": "club-kid-2026",
-   "title": "Club Kid",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
-   "date": "2026-12-04",
-   "time": "22:05",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/club-kid",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/29379-oj.jpg"
-  },
   {
    "film": "films-for-children-little-kid-flicks-ages-5",
    "title": "Films for Children: Little Kid Flicks, Ages 5+",
@@ -2434,17 +2024,6 @@
    "note": "Special Presentation | 2027 Oscar® Selection, Germany"
   },
   {
-   "film": "gremlins-1984",
-   "title": "Gremlins",
-   "venueId": "suns",
-   "venue": "Suns Cinema",
-   "date": "2026-12-05",
-   "time": "18:00",
-   "ticketLink": "https://sunscinema.com/purchase/444135/",
-   "infoLink": "https://sunscinema.com/movies/gremlins/",
-   "venuePoster": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/197/2021/11/19142510/72Y1X9pMSjXQ7mKB6pBEoMhL0OQ.jpg"
-  },
-  {
    "film": "la-bola-negra-2026",
    "title": "La Bola Negra",
    "venueId": "landmark",
@@ -2572,17 +2151,6 @@
    "ticketLink": "https://silver.afi.com/movies/detail/0100005777",
    "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005777?referenceScheme=HeadOffice&allowPlaceHolder=true",
    "note": "2027 Oscar® Selection, Bulgaria"
-  },
-  {
-   "film": "brazil-1985",
-   "title": "Brazil",
-   "venueId": "suns",
-   "venue": "Suns Cinema",
-   "date": "2026-12-05",
-   "time": "20:35",
-   "ticketLink": "https://sunscinema.com/movies/brazil/",
-   "venuePoster": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/197/2026/11/25134227/2w09J0KUnVtJvqPYu8N63XjAyCR.jpg",
-   "soldOut": true
   },
   {
    "film": "spiral-2026",
@@ -4662,6 +4230,16 @@
    "ticketLink": "https://silver.afi.com/movies/detail/0100005789"
   },
   {
+   "film": "american-president-1995",
+   "title": "The American President",
+   "venueId": "4eye",
+   "venue": "4EYE Film Center",
+   "date": "2026-12-10",
+   "time": "13:30",
+   "ticketLink": "https://4eyefilmcenter.org/now-playing/#day-2026-12-10",
+   "venuePoster": "https://4eyefilmcenter.org/wp-content/uploads/event-posters/88b9b354761dc1a30a1095a0577a2f0c-small.jpg"
+  },
+  {
    "film": "wild-horse-nine-2026",
    "title": "Wild Horse Nine",
    "venueId": "afi",
@@ -5599,9 +5177,9 @@
    "venue": "Suns Cinema",
    "date": "2026-12-16",
    "time": "19:00",
-   "ticketLink": "https://sunscinema.com/purchase/444179/",
-   "infoLink": "https://sunscinema.com/movies/go/",
-   "venuePoster": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/197/2026/11/27123654/7UzD5Dmu3jqb2ls4Lnb4SYQqbYm.jpg"
+   "ticketLink": "https://sunscinema.com/movies/go/",
+   "venuePoster": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/197/2026/11/27123654/7UzD5Dmu3jqb2ls4Lnb4SYQqbYm.jpg",
+   "soldOut": true
   },
   {
    "film": "rose-2026",
@@ -6011,6 +5589,15 @@
    "ticketLink": "https://www.landmarktheatres.com/showtimes/"
   },
   {
+   "film": "avengers-doomsday-2026",
+   "title": "Avengers: Doomsday",
+   "venueId": "landmark",
+   "venue": "Landmark Atlantic Plumbing Cinema",
+   "date": "2026-12-18",
+   "time": "16:30",
+   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
+  },
+  {
    "film": "dune-part-three-2026",
    "title": "Dune: Part Three",
    "venueId": "angelika",
@@ -6081,6 +5668,16 @@
    "date": "2026-12-18",
    "time": "19:00",
    "ticketLink": "https://www.landmarktheatres.com/showtimes/"
+  },
+  {
+   "film": "its-a-wonderful-life-1946",
+   "title": "It's a Wonderful Life",
+   "venueId": "miracle",
+   "venue": "Miracle Theatre",
+   "date": "2026-12-18",
+   "time": "19:00",
+   "ticketLink": "https://themiracletheatre.com/events/its-a-wonderful-life-13/",
+   "venuePoster": "https://themiracletheatre.com/wp-content/uploads/2026/11/its-a-wonderful-life-12.jpg"
   },
   {
    "film": "dune-part-three-2026",
@@ -6201,6 +5798,15 @@
    "time": "10:30",
    "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=668534~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
    "infoLink": "https://www.theavalon.org/films/the-grinch"
+  },
+  {
+   "film": "polar-express-pajama-party",
+   "title": "The Polar Express Pajama Party",
+   "venueId": "miracle",
+   "venue": "Miracle Theatre",
+   "date": "2026-12-19",
+   "time": "10:30",
+   "ticketLink": "https://themiracletheatre.com/events/the-polar-express-13/"
   },
   {
    "film": "dune-part-three-2026",
@@ -7606,6 +7212,24 @@
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/27754-oj.jpg"
   },
   {
+   "film": "avengers-doomsday-2026",
+   "title": "Avengers: Doomsday",
+   "venueId": "landmark",
+   "venue": "Landmark Atlantic Plumbing Cinema",
+   "date": "2026-12-25",
+   "time": "12:00",
+   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
+  },
+  {
+   "film": "dune-part-three-2026",
+   "title": "Dune: Part Three",
+   "venueId": "landmark",
+   "venue": "Landmark Atlantic Plumbing Cinema",
+   "date": "2026-12-25",
+   "time": "12:50",
+   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
+  },
+  {
    "film": "dune-part-three-2026",
    "title": "Dune: Part Three",
    "venueId": "angelika",
@@ -7626,6 +7250,24 @@
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
   },
   {
+   "film": "avengers-doomsday-2026",
+   "title": "Avengers: Doomsday",
+   "venueId": "landmark",
+   "venue": "Landmark Atlantic Plumbing Cinema",
+   "date": "2026-12-25",
+   "time": "15:30",
+   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
+  },
+  {
+   "film": "dune-part-three-2026",
+   "title": "Dune: Part Three",
+   "venueId": "landmark",
+   "venue": "Landmark Atlantic Plumbing Cinema",
+   "date": "2026-12-25",
+   "time": "16:00",
+   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
+  },
+  {
    "film": "dune-part-three-2026",
    "title": "Dune: Part Three",
    "venueId": "angelika",
@@ -7644,6 +7286,24 @@
    "time": "17:00",
    "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/avengers-doomsday",
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
+  },
+  {
+   "film": "avengers-doomsday-2026",
+   "title": "Avengers: Doomsday",
+   "venueId": "landmark",
+   "venue": "Landmark Atlantic Plumbing Cinema",
+   "date": "2026-12-25",
+   "time": "19:00",
+   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
+  },
+  {
+   "film": "dune-part-three-2026",
+   "title": "Dune: Part Three",
+   "venueId": "landmark",
+   "venue": "Landmark Atlantic Plumbing Cinema",
+   "date": "2026-12-25",
+   "time": "19:10",
+   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
   },
   {
    "film": "dune-part-three-2026",
@@ -7716,6 +7376,24 @@
    "note": "Free"
   },
   {
+   "film": "avengers-doomsday-2026",
+   "title": "Avengers: Doomsday",
+   "venueId": "landmark",
+   "venue": "Landmark Atlantic Plumbing Cinema",
+   "date": "2026-12-26",
+   "time": "12:00",
+   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
+  },
+  {
+   "film": "dune-part-three-2026",
+   "title": "Dune: Part Three",
+   "venueId": "landmark",
+   "venue": "Landmark Atlantic Plumbing Cinema",
+   "date": "2026-12-26",
+   "time": "12:50",
+   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
+  },
+  {
    "film": "dune-part-three-2026",
    "title": "Dune: Part Three",
    "venueId": "angelika",
@@ -7747,6 +7425,24 @@
    "note": "Free · Registration required"
   },
   {
+   "film": "avengers-doomsday-2026",
+   "title": "Avengers: Doomsday",
+   "venueId": "landmark",
+   "venue": "Landmark Atlantic Plumbing Cinema",
+   "date": "2026-12-26",
+   "time": "15:30",
+   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
+  },
+  {
+   "film": "dune-part-three-2026",
+   "title": "Dune: Part Three",
+   "venueId": "landmark",
+   "venue": "Landmark Atlantic Plumbing Cinema",
+   "date": "2026-12-26",
+   "time": "16:00",
+   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
+  },
+  {
    "film": "dune-part-three-2026",
    "title": "Dune: Part Three",
    "venueId": "angelika",
@@ -7775,6 +7471,24 @@
    "time": "18:00",
    "ticketLink": "https://sunscinema.com/purchase/444228/",
    "infoLink": "https://sunscinema.com/movies/fanny-and-alexander-theatrical-version/"
+  },
+  {
+   "film": "avengers-doomsday-2026",
+   "title": "Avengers: Doomsday",
+   "venueId": "landmark",
+   "venue": "Landmark Atlantic Plumbing Cinema",
+   "date": "2026-12-26",
+   "time": "19:00",
+   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
+  },
+  {
+   "film": "dune-part-three-2026",
+   "title": "Dune: Part Three",
+   "venueId": "landmark",
+   "venue": "Landmark Atlantic Plumbing Cinema",
+   "date": "2026-12-26",
+   "time": "19:10",
+   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
   },
   {
    "film": "dune-part-three-2026",
@@ -7828,6 +7542,24 @@
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/27754-oj.jpg"
   },
   {
+   "film": "avengers-doomsday-2026",
+   "title": "Avengers: Doomsday",
+   "venueId": "landmark",
+   "venue": "Landmark Atlantic Plumbing Cinema",
+   "date": "2026-12-27",
+   "time": "12:00",
+   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
+  },
+  {
+   "film": "dune-part-three-2026",
+   "title": "Dune: Part Three",
+   "venueId": "landmark",
+   "venue": "Landmark Atlantic Plumbing Cinema",
+   "date": "2026-12-27",
+   "time": "12:50",
+   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
+  },
+  {
    "film": "dune-part-three-2026",
    "title": "Dune: Part Three",
    "venueId": "angelika",
@@ -7860,6 +7592,24 @@
    "note": "Free · Registration required"
   },
   {
+   "film": "avengers-doomsday-2026",
+   "title": "Avengers: Doomsday",
+   "venueId": "landmark",
+   "venue": "Landmark Atlantic Plumbing Cinema",
+   "date": "2026-12-27",
+   "time": "15:30",
+   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
+  },
+  {
+   "film": "dune-part-three-2026",
+   "title": "Dune: Part Three",
+   "venueId": "landmark",
+   "venue": "Landmark Atlantic Plumbing Cinema",
+   "date": "2026-12-27",
+   "time": "16:00",
+   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
+  },
+  {
    "film": "dune-part-three-2026",
    "title": "Dune: Part Three",
    "venueId": "angelika",
@@ -7889,6 +7639,24 @@
    "ticketLink": "https://sunscinema.com/purchase/444221/",
    "infoLink": "https://sunscinema.com/movies/notes-on-displacement/",
    "venuePoster": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/197/2026/11/27125624/is08pNU4I1T3CdbMi1qYu07lVNa-scaled.jpg"
+  },
+  {
+   "film": "avengers-doomsday-2026",
+   "title": "Avengers: Doomsday",
+   "venueId": "landmark",
+   "venue": "Landmark Atlantic Plumbing Cinema",
+   "date": "2026-12-27",
+   "time": "19:00",
+   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
+  },
+  {
+   "film": "dune-part-three-2026",
+   "title": "Dune: Part Three",
+   "venueId": "landmark",
+   "venue": "Landmark Atlantic Plumbing Cinema",
+   "date": "2026-12-27",
+   "time": "19:10",
+   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
   },
   {
    "film": "dune-part-three-2026",

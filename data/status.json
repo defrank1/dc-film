@@ -1,54 +1,42 @@
 {
- "generatedAt": "2026-12-04T20:52:53.395Z",
+ "generatedAt": "2026-12-05T07:49:23.562Z",
  "venues": {
   "suns": {
    "status": "ok",
-   "count": 37,
-   "lastSuccess": "2026-12-04T20:52:20.769Z",
+   "count": 35,
+   "lastSuccess": "2026-12-05T07:48:49.975Z",
    "seconds": 0.6
   },
   "4eye": {
    "status": "ok",
    "count": 3,
-   "lastSuccess": "2026-12-04T20:52:20.820Z",
-   "seconds": 0.7
-  },
-  "loc": {
-   "status": "empty",
-   "count": 0,
-   "lastSuccess": "2026-12-04T20:52:23.365Z",
-   "seconds": 3.1,
-   "message": "no upcoming screenings listed"
+   "lastSuccess": "2026-12-05T07:48:50.275Z",
+   "seconds": 0.9
   },
   "miracle": {
    "status": "ok",
    "count": 10,
-   "lastSuccess": "2026-12-04T20:52:24.549Z",
-   "seconds": 4.4
+   "lastSuccess": "2026-12-05T07:48:53.434Z",
+   "seconds": 4
+  },
+  "loc": {
+   "status": "empty",
+   "count": 0,
+   "lastSuccess": "2026-12-05T07:48:56.231Z",
+   "seconds": 6.7,
+   "message": "no upcoming screenings listed"
   },
   "afi": {
    "status": "ok",
-   "count": 202,
-   "lastSuccess": "2026-12-04T20:52:28.633Z",
-   "seconds": 8.6
+   "count": 193,
+   "lastSuccess": "2026-12-05T07:48:56.636Z",
+   "seconds": 7.4
   },
   "angelika": {
    "status": "ok",
-   "count": 238,
-   "lastSuccess": "2026-12-04T20:52:40.923Z",
-   "seconds": 20.8
-  },
-  "landmark": {
-   "status": "ok",
-   "count": 139,
-   "lastSuccess": "2026-12-04T20:52:52.791Z",
-   "seconds": 32.5
-  },
-  "avalon": {
-   "status": "ok",
-   "count": 65,
-   "lastSuccess": "2026-12-04T20:52:52.829Z",
-   "seconds": 32.7
+   "count": 231,
+   "lastSuccess": "2026-12-05T07:49:10.494Z",
+   "seconds": 21.1
   },
   "nga": {
    "status": "blocked",
@@ -56,6 +44,18 @@
    "lastSuccess": "2026-12-01T02:06:43.326Z",
    "message": "nga.gov kept showing its browser check instead of the calendar",
    "keptStale": true
+  },
+  "avalon": {
+   "status": "ok",
+   "count": 61,
+   "lastSuccess": "2026-12-05T07:49:22.053Z",
+   "seconds": 32.6
+  },
+  "landmark": {
+   "status": "ok",
+   "count": 143,
+   "lastSuccess": "2026-12-05T07:49:22.754Z",
+   "seconds": 33.2
   }
  }
 }
