@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-05T20:31:53.762Z",
+ "lastUpdated": "2026-12-06T07:36:56.797Z",
  "films": {
   "adult-supervision-2026": {
    "title": "Adult Supervision",
@@ -1411,20 +1411,6 @@
    "tmdbId": 256418,
    "rep": true
   },
-  "spiral-2026": {
-   "title": "The Spiral",
-   "year": 2026,
-   "director": "Paolo Strippoli",
-   "runtime": 115,
-   "poster": "https://image.tmdb.org/t/p/w342/hkpxitZPz3cKQMl2g0MxzKQdtpP.jpg",
-   "overview": "On a stormy night in Rome, Anna arrives at her daughter Alice’s apartment with a devastating confession: their entire family history is built on a lie. Twenty years earlier, after a horrific accident that nearly cost Alice her leg, Anna claims she made a pact with a mysterious Stranger to save her. But the miracle came at a price. What she believed was a single desperate bargain has in fact…",
-   "genres": [
-    "Drama",
-    "Thriller",
-    "Horror"
-   ],
-   "tmdbId": 1412795
-  },
   "squirrel-2026": {
    "title": "The Squirrel",
    "year": 2026,
@@ -1477,33 +1463,6 @@
     "Drama"
    ],
    "tmdbId": 308084,
-   "rep": true
-  },
-  "thank-you-for-banking-with-us-2025": {
-   "title": "Thank You for Banking with Us",
-   "year": 2025,
-   "director": "Laila Abbas",
-   "runtime": 92,
-   "poster": "https://image.tmdb.org/t/p/w342/pUZqNRPErUlMvtmvRuYsDUGwy02.jpg",
-   "overview": "After finding out that their father left a huge sum of money behind after his death, Mariam and Noura come up with an elaborate scheme to abscond with the money before their brother — who is legally entitled to half the inheritance — finds out about their father’s death.",
-   "genres": [
-    "Drama",
-    "Comedy"
-   ],
-   "tmdbId": 1225590
-  },
-  "this-is-spinal-tap-1984": {
-   "title": "This Is Spinal Tap",
-   "year": 1984,
-   "director": "Rob Reiner",
-   "runtime": 82,
-   "poster": "https://image.tmdb.org/t/p/w342/b3lllDltoBws5uKZzBYVSjpjjJx.jpg",
-   "overview": "\"This Is Spinal Tap\" shines a light on the self-contained universe of a metal band struggling to get back on the charts, including everything from its complicated history of ups and downs, gold albums, name changes and undersold concert dates, along with the full host of requisite groupies, promoters, hangers-on and historians, sessions, release events and those special behind-the-scenes moments…",
-   "genres": [
-    "Comedy",
-    "Music"
-   ],
-   "tmdbId": 11031,
    "rep": true
   },
   "tokyo-godfathers-2003": {
@@ -1572,18 +1531,6 @@
    ],
    "tmdbId": 13368,
    "rep": true
-  },
-  "who-is-still-alive-2026": {
-   "title": "Who Is Still Alive",
-   "year": 2026,
-   "director": "Nicolas Wadimoff",
-   "runtime": 113,
-   "poster": "https://image.tmdb.org/t/p/w342/4hNQfIqiCGHMC2N7SIr7nMAl08j.jpg",
-   "overview": "A map of Gaza, its towns, camps and neighbourhoods. White paint on a black ground. Within the crudely drawn outlines, nine refugees who escaped the inferno tell their stories.",
-   "genres": [
-    "Documentary"
-   ],
-   "tmdbId": 1520514
   },
   "who-killed-santa-claus-1941": {
    "title": "Who Killed Santa Claus?",
@@ -1679,383 +1626,6 @@
   }
  },
  "screenings": [
-  {
-   "film": "films-for-children-little-kid-flicks-ages-5",
-   "title": "Films for Children: Little Kid Flicks, Ages 5+",
-   "venueId": "nga",
-   "venue": "National Gallery of Art",
-   "date": "2026-12-05",
-   "time": "10:15",
-   "ticketLink": "https://www.nga.gov/calendar/first-saturday-festivals/films-children-little-kid-flicks-ages-5?evd=202612051515",
-   "series": "First Saturday Festivals",
-   "note": "Free · Registration required"
-  },
-  {
-   "film": "films-for-children-big-kid-flicks-ages-8",
-   "title": "Films for Children: Big Kid Flicks, Ages 8+",
-   "venueId": "nga",
-   "venue": "National Gallery of Art",
-   "date": "2026-12-05",
-   "time": "11:15",
-   "ticketLink": "https://www.nga.gov/calendar/first-saturday-festivals/films-children-big-kid-flicks-ages-8?evd=202612051615",
-   "series": "First Saturday Festivals",
-   "note": "Free · Registration required"
-  },
-  {
-   "film": "la-bola-negra-2026",
-   "title": "La Bola Negra",
-   "venueId": "afi",
-   "venue": "AFI Silver Theatre",
-   "date": "2026-12-05",
-   "time": "14:45",
-   "ticketLink": "https://silver.afi.com/movies/detail/0100005820",
-   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005820?referenceScheme=HeadOffice&allowPlaceHolder=true",
-   "note": "35mm · Special Presentation | 2027 Oscar® Selection, Spain"
-  },
-  {
-   "film": "la-bola-negra-2026",
-   "title": "La Bola Negra",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-05",
-   "time": "15:10",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "diary-of-a-chambermaid-2026",
-   "title": "The Diary of a Chambermaid",
-   "venueId": "afi",
-   "venue": "AFI Silver Theatre",
-   "date": "2026-12-05",
-   "time": "15:40",
-   "ticketLink": "https://silver.afi.com/movies/detail/0100005815",
-   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005815?referenceScheme=HeadOffice&allowPlaceHolder=true"
-  },
-  {
-   "film": "you-can-see-everything-2026",
-   "title": "You Can See Everything",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-05",
-   "time": "15:50",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "ray-gunn-2026",
-   "title": "Ray Gunn",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-05",
-   "time": "16:00",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "ray-gunn-2026",
-   "title": "Ray Gunn",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
-   "date": "2026-12-05",
-   "time": "16:15",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/ray-gunn",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/30156-oj.jpg"
-  },
-  {
-   "film": "wild-horse-nine-2026",
-   "title": "Wild Horse Nine",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2026-12-05",
-   "time": "16:15",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=672671~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/wild-horse-nine"
-  },
-  {
-   "film": "hunger-games-sunrise-on-the-reaping-2026",
-   "title": "The Hunger Games: Sunrise on the Reaping",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-05",
-   "time": "16:20",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "wild-horse-nine-2026",
-   "title": "Wild Horse Nine",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-05",
-   "time": "16:30",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "club-kid-2026",
-   "title": "Club Kid",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-05",
-   "time": "16:40",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "elsinore-2026",
-   "title": "Elsinore",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2026-12-05",
-   "time": "16:45",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=672648~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/elsinore"
-  },
-  {
-   "film": "this-is-spinal-tap-1984",
-   "title": "This Is Spinal Tap",
-   "venueId": "4eye",
-   "venue": "4EYE Film Center",
-   "date": "2026-12-05",
-   "time": "17:00",
-   "ticketLink": "https://4eyefilmcenter.org/now-playing/#day-2026-12-05",
-   "venuePoster": "https://4eyefilmcenter.org/wp-content/uploads/event-posters/a1e06fa3a95894b69ea243fc93764215-small.jpg"
-  },
-  {
-   "film": "minotaur-2026",
-   "title": "Minotaur",
-   "venueId": "afi",
-   "venue": "AFI Silver Theatre",
-   "date": "2026-12-05",
-   "time": "17:10",
-   "ticketLink": "https://silver.afi.com/movies/detail/0100005794",
-   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005794?referenceScheme=HeadOffice&allowPlaceHolder=true",
-   "series": "New Releases",
-   "note": "Special Presentation | 2027 Oscar® Selection, France"
-  },
-  {
-   "film": "queen-at-sea-2026",
-   "title": "Queen at Sea",
-   "venueId": "afi",
-   "venue": "AFI Silver Theatre",
-   "date": "2026-12-05",
-   "time": "17:45",
-   "ticketLink": "https://silver.afi.com/movies/detail/0100005824",
-   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005824?referenceScheme=HeadOffice&allowPlaceHolder=true"
-  },
-  {
-   "film": "everytime-2026",
-   "title": "Everytime",
-   "venueId": "afi",
-   "venue": "AFI Silver Theatre",
-   "date": "2026-12-05",
-   "time": "18:00",
-   "ticketLink": "https://silver.afi.com/movies/detail/0100005797",
-   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005797?referenceScheme=HeadOffice&allowPlaceHolder=true",
-   "note": "Special Presentation | 2027 Oscar® Selection, Germany"
-  },
-  {
-   "film": "la-bola-negra-2026",
-   "title": "La Bola Negra",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-05",
-   "time": "18:20",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "club-kid-2026",
-   "title": "Club Kid",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
-   "date": "2026-12-05",
-   "time": "18:35",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/club-kid",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/29379-oj.jpg",
-   "note": "Open Captions"
-  },
-  {
-   "film": "ray-gunn-2026",
-   "title": "Ray Gunn",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-05",
-   "time": "18:40",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "la-bola-negra-2026",
-   "title": "La Bola Negra",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
-   "date": "2026-12-05",
-   "time": "18:45",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/la-bola-negra",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/28390-oj.jpg",
-   "note": "English subtitles"
-  },
-  {
-   "film": "ray-gunn-2026",
-   "title": "Ray Gunn",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
-   "date": "2026-12-05",
-   "time": "19:00",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/ray-gunn",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/30156-oj.jpg"
-  },
-  {
-   "film": "wild-horse-nine-2026",
-   "title": "Wild Horse Nine",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2026-12-05",
-   "time": "19:00",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=672677~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/wild-horse-nine"
-  },
-  {
-   "film": "wild-horse-nine-2026",
-   "title": "Wild Horse Nine",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-05",
-   "time": "19:00",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "club-kid-2026",
-   "title": "Club Kid",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-05",
-   "time": "19:10",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "you-can-see-everything-2026",
-   "title": "You Can See Everything",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-05",
-   "time": "19:20",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "elsinore-2026",
-   "title": "Elsinore",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2026-12-05",
-   "time": "19:30",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=672655~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/elsinore"
-  },
-  {
-   "film": "hunger-games-sunrise-on-the-reaping-2026",
-   "title": "The Hunger Games: Sunrise on the Reaping",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-05",
-   "time": "19:30",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "minotaur-2026",
-   "title": "Minotaur",
-   "venueId": "afi",
-   "venue": "AFI Silver Theatre",
-   "date": "2026-12-05",
-   "time": "20:00",
-   "ticketLink": "https://silver.afi.com/movies/detail/0100005794",
-   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005794?referenceScheme=HeadOffice&allowPlaceHolder=true",
-   "series": "New Releases",
-   "note": "Special Presentation | 2027 Oscar® Selection, France"
-  },
-  {
-   "film": "dreamed-adventure-2026",
-   "title": "The Dreamed Adventure",
-   "venueId": "afi",
-   "venue": "AFI Silver Theatre",
-   "date": "2026-12-05",
-   "time": "20:15",
-   "ticketLink": "https://silver.afi.com/movies/detail/0100005777",
-   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005777?referenceScheme=HeadOffice&allowPlaceHolder=true",
-   "note": "2027 Oscar® Selection, Bulgaria"
-  },
-  {
-   "film": "spiral-2026",
-   "title": "The Spiral",
-   "venueId": "afi",
-   "venue": "AFI Silver Theatre",
-   "date": "2026-12-05",
-   "time": "20:45",
-   "ticketLink": "https://silver.afi.com/movies/detail/0100005807",
-   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005807?referenceScheme=HeadOffice&allowPlaceHolder=true",
-   "note": "2027 Oscar® Selection, Italy"
-  },
-  {
-   "film": "la-bola-negra-2026",
-   "title": "La Bola Negra",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
-   "date": "2026-12-05",
-   "time": "21:15",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/la-bola-negra",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/28390-oj.jpg",
-   "note": "English subtitles"
-  },
-  {
-   "film": "you-can-see-everything-2026",
-   "title": "You Can See Everything",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-05",
-   "time": "21:15",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "hunger-games-sunrise-on-the-reaping-2026",
-   "title": "The Hunger Games: Sunrise on the Reaping",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-05",
-   "time": "21:30",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "wild-horse-nine-2026",
-   "title": "Wild Horse Nine",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-05",
-   "time": "21:40",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "ray-gunn-2026",
-   "title": "Ray Gunn",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
-   "date": "2026-12-05",
-   "time": "21:45",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/ray-gunn",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/30156-oj.jpg"
-  },
-  {
-   "film": "club-kid-2026",
-   "title": "Club Kid",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-05",
-   "time": "21:50",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "club-kid-2026",
-   "title": "Club Kid",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
-   "date": "2026-12-05",
-   "time": "22:05",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/club-kid",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/29379-oj.jpg"
-  },
   {
    "film": "de-gaulle-part-two-liberte-2026",
    "title": "De Gaulle - Part Two: Liberté",
@@ -2410,17 +1980,6 @@
    "venuePoster": "https://4eyefilmcenter.org/wp-content/uploads/event-posters/13f5ace953454718a2859ec2931571e1-small.jpg"
   },
   {
-   "film": "who-is-still-alive-2026",
-   "title": "Who Is Still Alive",
-   "venueId": "suns",
-   "venue": "Suns Cinema",
-   "date": "2026-12-06",
-   "time": "18:00",
-   "ticketLink": "https://sunscinema.com/purchase/444149/",
-   "infoLink": "https://sunscinema.com/movies/who-is-still-alive/",
-   "venuePoster": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/197/2026/11/27120916/4hNQfIqiCGHMC2N7SIr7nMAl08j-scaled.jpg"
-  },
-  {
    "film": "la-bola-negra-2026",
    "title": "La Bola Negra",
    "venueId": "landmark",
@@ -2569,17 +2128,6 @@
    "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/ray-gunn",
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/30156-oj.jpg",
    "note": "Open Captions"
-  },
-  {
-   "film": "thank-you-for-banking-with-us-2025",
-   "title": "Thank You for Banking with Us",
-   "venueId": "suns",
-   "venue": "Suns Cinema",
-   "date": "2026-12-06",
-   "time": "20:45",
-   "ticketLink": "https://sunscinema.com/purchase/444150/",
-   "infoLink": "https://sunscinema.com/movies/thank-you-for-banking-with-us/",
-   "venuePoster": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/197/2026/11/27120713/pUZqNRPErUlMvtmvRuYsDUGwy02.jpg"
   },
   {
    "film": "shame-and-money-2026",
@@ -6288,9 +5836,9 @@
    "venue": "Suns Cinema",
    "date": "2026-12-20",
    "time": "20:45",
-   "ticketLink": "https://sunscinema.com/purchase/444200/",
-   "infoLink": "https://sunscinema.com/movies/carol/",
-   "venuePoster": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/197/2023/11/26123121/cJeled7EyPdur6TnCA5GYg0UVna-scaled.jpg"
+   "ticketLink": "https://sunscinema.com/movies/carol/",
+   "venuePoster": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/197/2023/11/26123121/cJeled7EyPdur6TnCA5GYg0UVna-scaled.jpg",
+   "soldOut": true
   },
   {
    "film": "in-bruges-2008",
