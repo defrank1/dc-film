@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-06T07:36:56.797Z",
+ "lastUpdated": "2026-12-06T20:33:46.269Z",
  "films": {
   "adult-supervision-2026": {
    "title": "Adult Supervision",
@@ -55,6 +55,9 @@
    "tmdbId": 9087,
    "rep": true
   },
+  "annual-raji-vaidya-memorial-lecture-beginning-and-beginning-again-by-robert-beavers": {
+   "title": "Annual Raji Vaidya Memorial Lecture: Beginning and Beginning Again by Robert Beavers"
+  },
   "aontas-2025": {
    "title": "Aontas",
    "year": 2025,
@@ -97,9 +100,6 @@
    ],
    "tmdbId": 1003596
   },
-  "beginning-and-beginning-again-by-robert-beavers": {
-   "title": "Beginning and Beginning Again by Robert Beavers"
-  },
   "beloved-2026": {
    "title": "The Beloved",
    "year": 2026,
@@ -141,19 +141,6 @@
    ],
    "tmdbId": 16938,
    "rep": true
-  },
-  "black-money-for-white-nights-2026": {
-   "title": "Black Money For White Nights",
-   "year": 2026,
-   "director": "Kristina Grozeva, Petar Valchanov",
-   "runtime": 95,
-   "poster": "https://image.tmdb.org/t/p/w342/uOasWl7DegAZD6U0oKAtclsX4W6.jpg",
-   "overview": "After years of saving from the petty bribes they collect, sixty-year-old Marina and Gosha from Bulgaria dream of travelling to Saint Petersburg for the White Nights. When Russia invades Ukraine and the travel agency vanishes with all their savings, their dream collapses along with their illusion of control over their morals and their relationship.",
-   "genres": [
-    "Drama",
-    "Comedy"
-   ],
-   "tmdbId": 1706715
   },
   "blast-of-silence-1961": {
    "title": "Blast of Silence",
@@ -209,19 +196,6 @@
     "Documentary"
    ],
    "tmdbId": 1736399
-  },
-  "cameron-winter-at-carnegie-hall-2026": {
-   "title": "Cameron Winter at Carnegie Hall",
-   "year": 2026,
-   "director": "Paul Thomas Anderson",
-   "runtime": 75,
-   "poster": "https://image.tmdb.org/t/p/w342/sQt2KQWkpGb79UKlCJNJ2BKobjo.jpg",
-   "overview": "A concert film documenting Cameron Winter's sold-out performance at Carnegie Hall.",
-   "genres": [
-    "Documentary",
-    "Music"
-   ],
-   "tmdbId": 1597242
   },
   "carol-2015": {
    "title": "Carol",
@@ -1231,6 +1205,21 @@
    "tmdbId": 21539,
    "rep": true
   },
+  "princess-bride-1987": {
+   "title": "The Princess Bride",
+   "year": 1987,
+   "director": "Rob Reiner",
+   "runtime": 99,
+   "poster": "https://image.tmdb.org/t/p/w342/2FC9L9MrjBoGHYjYZjdWQdopVYb.jpg",
+   "overview": "In this enchantingly cracked fairy tale, the beautiful Princess Buttercup and the dashing Westley must overcome staggering odds to find happiness amid six-fingered swordsmen, murderous princes, Sicilians and rodents of unusual size. But even death can't stop these true lovebirds from triumphing.",
+   "genres": [
+    "Fantasy",
+    "Comedy",
+    "Romance"
+   ],
+   "tmdbId": 2493,
+   "rep": true
+  },
   "prosecution-2026": {
    "title": "Prosecution",
    "year": 2026,
@@ -1627,169 +1616,14 @@
  },
  "screenings": [
   {
-   "film": "de-gaulle-part-two-liberte-2026",
-   "title": "De Gaulle - Part Two: Liberté",
-   "venueId": "afi",
-   "venue": "AFI Silver Theatre",
-   "date": "2026-12-06",
-   "time": "11:00",
-   "ticketLink": "https://silver.afi.com/movies/detail/0100005789"
-  },
-  {
-   "film": "wild-horse-nine-2026",
-   "title": "Wild Horse Nine",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2026-12-06",
-   "time": "11:00",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=672662~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/wild-horse-nine"
-  },
-  {
-   "film": "elsinore-2026",
-   "title": "Elsinore",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2026-12-06",
-   "time": "11:30",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=672638~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/elsinore"
-  },
-  {
-   "film": "ray-gunn-2026",
-   "title": "Ray Gunn",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
-   "date": "2026-12-06",
-   "time": "11:45",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/ray-gunn",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/30156-oj.jpg"
-  },
-  {
-   "film": "la-bola-negra-2026",
-   "title": "La Bola Negra",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
-   "date": "2026-12-06",
-   "time": "12:15",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/la-bola-negra",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/28390-oj.jpg",
-   "note": "English subtitles"
-  },
-  {
-   "film": "hunger-games-sunrise-on-the-reaping-2026",
-   "title": "The Hunger Games: Sunrise on the Reaping",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-06",
-   "time": "12:40",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "you-can-see-everything-2026",
-   "title": "You Can See Everything",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-06",
-   "time": "12:50",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "in-waves",
-   "title": "In Waves",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-06",
-   "time": "13:00",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "black-money-for-white-nights-2026",
-   "title": "Black Money For White Nights",
-   "venueId": "afi",
-   "venue": "AFI Silver Theatre",
-   "date": "2026-12-06",
-   "time": "13:15",
-   "ticketLink": "https://silver.afi.com/movies/detail/0100005776",
-   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005776?referenceScheme=HeadOffice&allowPlaceHolder=true"
-  },
-  {
-   "film": "club-kid-2026",
-   "title": "Club Kid",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
-   "date": "2026-12-06",
-   "time": "13:15",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/club-kid",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/29379-oj.jpg"
-  },
-  {
-   "film": "ray-gunn-2026",
-   "title": "Ray Gunn",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-06",
-   "time": "13:15",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "cameron-winter-at-carnegie-hall-2026",
-   "title": "Cameron Winter at Carnegie Hall",
-   "venueId": "afi",
-   "venue": "AFI Silver Theatre",
-   "date": "2026-12-06",
-   "time": "13:30",
-   "ticketLink": "https://silver.afi.com/movies/detail/0100005700",
-   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005700?referenceScheme=HeadOffice&allowPlaceHolder=true",
-   "note": "35mm"
-  },
-  {
-   "film": "wild-horse-nine-2026",
-   "title": "Wild Horse Nine",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-06",
-   "time": "13:30",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "wild-horse-nine-2026",
-   "title": "Wild Horse Nine",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2026-12-06",
-   "time": "13:35",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=672669~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/wild-horse-nine"
-  },
-  {
-   "film": "club-kid-2026",
-   "title": "Club Kid",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-06",
-   "time": "13:40",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "beginning-and-beginning-again-by-robert-beavers",
-   "title": "Beginning and Beginning Again by Robert Beavers",
+   "film": "annual-raji-vaidya-memorial-lecture-beginning-and-beginning-again-by-robert-beavers",
+   "title": "Annual Raji Vaidya Memorial Lecture: Beginning and Beginning Again by Robert Beavers",
    "venueId": "nga",
    "venue": "National Gallery of Art",
    "date": "2026-12-06",
    "time": "14:00",
-   "ticketLink": "https://www.nga.gov/calendar/beginning-and-beginning-again-robert-beavers?evd=202612061900",
+   "ticketLink": "https://www.nga.gov/calendar/annual-raji-vaidya-memorial-lecture-beginning-and-beginning-again-robert-beavers?evd=202612061900",
    "note": "Free"
-  },
-  {
-   "film": "elsinore-2026",
-   "title": "Elsinore",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2026-12-06",
-   "time": "14:00",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=672644~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/elsinore"
   },
   {
    "film": "home-alone-1990",
@@ -1800,26 +1634,6 @@
    "time": "14:00",
    "ticketLink": "https://themiracletheatre.com/events/home-alone-13/",
    "venuePoster": "https://themiracletheatre.com/wp-content/uploads/2026/11/home-alone-10.jpg"
-  },
-  {
-   "film": "scent-of-things-remembered-2025",
-   "title": "The Scent of Things Remembered",
-   "venueId": "afi",
-   "venue": "AFI Silver Theatre",
-   "date": "2026-12-06",
-   "time": "14:10",
-   "ticketLink": "https://silver.afi.com/movies/detail/0100005814",
-   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005814?referenceScheme=HeadOffice&allowPlaceHolder=true"
-  },
-  {
-   "film": "ray-gunn-2026",
-   "title": "Ray Gunn",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
-   "date": "2026-12-06",
-   "time": "14:25",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/ray-gunn",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/30156-oj.jpg"
   },
   {
    "film": "la-bola-negra-2026",
@@ -4093,6 +3907,16 @@
    "time": "10:30",
    "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=673056~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
    "infoLink": "https://www.theavalon.org/films/lost-wolves-of-yellowstone-2"
+  },
+  {
+   "film": "princess-bride-1987",
+   "title": "The Princess Bride",
+   "venueId": "4eye",
+   "venue": "4EYE Film Center",
+   "date": "2026-12-12",
+   "time": "10:30",
+   "ticketLink": "https://4eyefilmcenter.org/now-playing/#day-2026-12-12",
+   "venuePoster": "https://4eyefilmcenter.org/wp-content/uploads/event-posters/41bc854c50815b4afb59faf9e19a7b21-small.jpg"
   },
   {
    "film": "films-for-children-big-kid-flicks-ages-8",

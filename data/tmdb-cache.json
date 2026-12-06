@@ -137,6 +137,12 @@
    ]
   }
  },
+ "annual-raji-vaidya-memorial-lecture-beginning-and-beginning-again-by-robert-beavers|": {
+  "at": "2026-12-06",
+  "q": "Annual Raji Vaidya Memorial Lecture: Beginning and Beginning Again by Robert Beavers",
+  "sig": "|||",
+  "data": null
+ },
  "annual-rajiv-vaidya-memorial-lecture-beginning-and-beginning-again-by-robert-beavers|": {
   "at": "2026-11-16",
   "q": "The Annual Rajiv Vaidya Memorial Lecture: Beginning and Beginning Again by Robert Beavers",
@@ -3878,6 +3884,25 @@
    "runtime": 115,
    "overview": "Prepare for an electrifying, once in a lifetime concert experience as Prince commands the stage in 3121 Las Vegas Live. At the height of his legendary Las Vegas residency, Prince delivers a breathtaking showcase of unparalleled musicianship, explosive energy, dazzling guitar work, and unforgettable performances. Blending funk, rock, soul, R&B, and pop, he tears through hits, fan favorites, deep…",
    "genres": []
+  }
+ },
+ "princess-bride|": {
+  "at": "2026-12-06",
+  "q": "The Princess Bride",
+  "sig": "|||",
+  "data": {
+   "tmdbId": 2493,
+   "title": "The Princess Bride",
+   "year": 1987,
+   "poster": "https://image.tmdb.org/t/p/w342/2FC9L9MrjBoGHYjYZjdWQdopVYb.jpg",
+   "director": "Rob Reiner",
+   "runtime": 99,
+   "overview": "In this enchantingly cracked fairy tale, the beautiful Princess Buttercup and the dashing Westley must overcome staggering odds to find happiness amid six-fingered swordsmen, murderous princes, Sicilians and rodents of unusual size. But even death can't stop these true lovebirds from triumphing.",
+   "genres": [
+    "Fantasy",
+    "Comedy",
+    "Romance"
+   ]
   }
  },
  "prison-on-fire-ii|1991": {
