@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-06T20:33:46.269Z",
+ "lastUpdated": "2026-12-07T08:16:27.200Z",
  "films": {
   "adult-supervision-2026": {
    "title": "Adult Supervision",
@@ -26,20 +26,6 @@
    ],
    "tmdbId": 1476614
   },
-  "all-that-heaven-allows-1955": {
-   "title": "All That Heaven Allows",
-   "year": 1955,
-   "director": "Douglas Sirk",
-   "runtime": 89,
-   "poster": "https://image.tmdb.org/t/p/w342/wlSmIk6iQ8yQhBG795UOOBUs4gF.jpg",
-   "overview": "Two different social classes collide when Cary Scott, a wealthy upper-class widow, falls in love with her much younger and down-to-earth gardener, prompting disapproval and criticism from her children and country club friends.",
-   "genres": [
-    "Drama",
-    "Romance"
-   ],
-   "tmdbId": 43316,
-   "rep": true
-  },
   "american-president-1995": {
    "title": "The American President",
    "year": 1995,
@@ -54,9 +40,6 @@
    ],
    "tmdbId": 9087,
    "rep": true
-  },
-  "annual-raji-vaidya-memorial-lecture-beginning-and-beginning-again-by-robert-beavers": {
-   "title": "Annual Raji Vaidya Memorial Lecture: Beginning and Beginning Again by Robert Beavers"
   },
   "aontas-2025": {
    "title": "Aontas",
@@ -217,7 +200,6 @@
    "director": "Dominik Moll",
    "runtime": 115,
    "poster": "https://image.tmdb.org/t/p/w342/4QL4LcsYX8mdNktst0CnyHQDRLg.jpg",
-   "still": "https://www.theavalon.org/wp-content/uploads/2026/11/case-137FEATURED1web-300x177.jpg",
    "overview": "When Internal Affairs officer Stéphanie investigates a young man severely injured during a chaotic Paris demonstration and finds no police misconduct, the routine case hits close to home upon her discovering the victim is from her native town.",
    "genres": [
     "Crime",
@@ -464,7 +446,6 @@
    "director": "Simon Stone",
    "runtime": 111,
    "poster": "https://image.tmdb.org/t/p/w342/kohUtEueIVyDXC30MaOdi36aAwn.jpg",
-   "still": "https://www.theavalon.org/wp-content/uploads/2026/10/ELSINOREfeaturedWEB-300x179.jpg",
    "overview": "The deeply emotional and inspirational true story of Ian Charleson, a gifted actor whose greatest challenge becomes his greatest triumph. Facing his own mortality with unflinching honesty, wit, and grace, Charleson delivers a courageous performance that becomes a source of healing and inspiration for those around him.",
    "genres": [
     "Drama"
@@ -534,19 +515,6 @@
    ],
    "tmdbId": 1084814
   },
-  "flood-2025": {
-   "title": "Flood",
-   "year": 2025,
-   "director": "Martin Gonda",
-   "runtime": 102,
-   "poster": "https://image.tmdb.org/t/p/w342/qtom3MULMUp4vFA3rEkTwEIfWVe.jpg",
-   "overview": "In communist Czechoslovakia in 1980, 15-year-old Mara dreams of leaving her village to study in the city and become a pilot. But her father, a widowed Ruthenian farmer, insists she stay and work the land. When her village faces destruction due to a new dam, their generational conflict intensifies, revealing the struggle between tradition, identity, and the desire for freedom in a context of historical change.",
-   "genres": [
-    "Drama",
-    "History"
-   ],
-   "tmdbId": 1567441
-  },
   "go-1999": {
    "title": "Go",
    "year": 1999,
@@ -582,7 +550,6 @@
    "director": "Yarrow Cheney, Scott Mosier",
    "runtime": 85,
    "poster": "https://image.tmdb.org/t/p/w342/Al7DMUp8bqUN4JwXVNxfJYyv5cH.jpg",
-   "still": "https://www.theavalon.org/wp-content/uploads/2026/11/THEGRINCHfeaturedWEB-300x162.jpg",
    "overview": "The Grinch hatches a scheme to ruin Christmas when the residents of Whoville plan their annual holiday celebration. But a certain little who might change things.",
    "genres": [
     "Animation",
@@ -634,16 +601,7 @@
   },
   "hay-fever-2027": {
    "title": "Hay Fever",
-   "year": 2027,
-   "director": "Emily Burns",
-   "runtime": 120,
-   "poster": "https://image.tmdb.org/t/p/w342/idaFzvv0msHN54Zi2N3olNwYclO.jpg",
-   "still": "https://www.theavalon.org/wp-content/uploads/2026/11/HAYFEVERfeaturedWEB-300x158.jpg",
-   "overview": "It's loathsome being looked after. Last year, Judith retired from her life-on-stage. Already, she misses the applause. Idling away at their country home, the rest of the family—reclusive novelist husband David and failure-to-launch children Sorrel and Simon—are too self-involved to be a good audience. So, Judith invites a young fan as her guest for the weekend. But unbeknownst to her, each of the…",
-   "genres": [
-    "Comedy"
-   ],
-   "tmdbId": 1791571
+   "year": 2027
   },
   "heysel-85-2026": {
    "title": "Heysel 85",
@@ -657,18 +615,6 @@
     "History"
    ],
    "tmdbId": 1447885
-  },
-  "hold-onto-me-2026": {
-   "title": "Hold onto Me",
-   "year": 2026,
-   "director": "Myrsini Aristidou",
-   "runtime": 102,
-   "poster": "https://image.tmdb.org/t/p/w342/8rYobduMoE26eQiU1iC1dsjjF1e.jpg",
-   "overview": "11-year-old Iris learns her estranged father, Aris, is back in town for his own father’s funeral. Determined to know him, Iris tracks him down to a dilapidated shipyard, where he’s been keeping to himself. What begins as a stubborn attempt to reconnect slowly unfolds into a fragile bond.",
-   "genres": [
-    "Drama"
-   ],
-   "tmdbId": 1318824
   },
   "holdovers-2023": {
    "title": "The Holdovers",
@@ -710,27 +656,12 @@
    ],
    "tmdbId": 1529024
   },
-  "hundred-foot-journey-2014": {
-   "title": "The Hundred-Foot Journey",
-   "year": 2014,
-   "director": "Lasse Hallström",
-   "runtime": 122,
-   "poster": "https://image.tmdb.org/t/p/w342/1vFhSr7INoulu18smHqicft05i8.jpg",
-   "overview": "A story centered around an Indian family who moves to France and opens a restaurant across the street from a Michelin-starred French restaurant.",
-   "genres": [
-    "Drama",
-    "Comedy"
-   ],
-   "tmdbId": 228194,
-   "rep": true
-  },
   "hundreds-of-beavers-2024": {
    "title": "Hundreds of Beavers",
    "year": 2024,
    "director": "Mike Cheslik",
    "runtime": 108,
    "poster": "https://image.tmdb.org/t/p/w342/jBg64OA2QEWL0zaOFMoAGipeGjJ.jpg",
-   "still": "https://www.theavalon.org/wp-content/uploads/2026/11/HOBfeaturedWEB-300x165.jpg",
    "overview": "In the 19th century, a drunken applejack salesman must go from zero to hero and become North America's greatest fur trapper by defeating hundreds of beavers.",
    "genres": [
     "Comedy",
@@ -874,7 +805,7 @@
   "la-bola-negra-2026": {
    "title": "La Bola Negra",
    "year": 2026,
-   "director": "Javier Ambrossi, Javier Calvo",
+   "director": "Javier Calvo, Javier Ambrossi",
    "runtime": 159,
    "poster": "https://image.tmdb.org/t/p/w342/7HwFQTMghL6HOvzEnXYUvyuZXeh.jpg",
    "overview": "The intertwined lives of three men in three different eras, three lives intimately linked by sexuality and desire, pain, and legacy.",
@@ -915,7 +846,6 @@
    "director": "Greta Gerwig",
    "runtime": 135,
    "poster": "https://image.tmdb.org/t/p/w342/yn5ihODtZ7ofn8pDYfxCmxh8AXI.jpg",
-   "still": "https://www.theavalon.org/wp-content/uploads/2026/11/LITTLEWOMENfeaturedWEB-300x173.jpg",
    "overview": "Four sisters come of age in America in the aftermath of the Civil War.",
    "genres": [
     "Drama",
@@ -943,26 +873,11 @@
    "director": "Thomas Winston",
    "runtime": 90,
    "poster": "https://image.tmdb.org/t/p/w342/lM983GPSFdNF9FUP2q3cDj23cvj.jpg",
-   "still": "https://www.theavalon.org/wp-content/uploads/2026/10/LWOYfeaturedWEB-300x169.jpg",
    "overview": "Once on the brink of extinction in the American West, the gray wolf’s comeback is astonishing, an incredible true story with many heroes, and one crucial heroine.",
    "genres": [
     "Documentary"
    ],
    "tmdbId": 1356077,
-   "rep": true
-  },
-  "lovers-on-the-bridge-1991": {
-   "title": "The Lovers on the Bridge",
-   "year": 1991,
-   "director": "Leos Carax",
-   "runtime": 126,
-   "poster": "https://image.tmdb.org/t/p/w342/un81oln6mAv66sqnkgPSpWONUqP.jpg",
-   "overview": "Set against Paris' oldest bridge, the Pont Neuf, while it was closed for repairs, this film is a love story between two young vagrants: Alex, a would be circus performer addicted to alcohol and sedatives and Michele, a painter driven to a life on the streets because of a failed relationship and an affliction which is slowly turning her blind.",
-   "genres": [
-    "Drama",
-    "Romance"
-   ],
-   "tmdbId": 2767,
    "rep": true
   },
   "low-lies-the-land-2026": {
@@ -1020,21 +935,6 @@
    ],
    "tmdbId": 848700
   },
-  "miracle-on-34th-street-1947": {
-   "title": "Miracle on 34th Street",
-   "year": 1947,
-   "director": "George Seaton",
-   "runtime": 96,
-   "poster": "https://image.tmdb.org/t/p/w342/vehuIm3y6BeMI7mYjxzaA1H8M0k.jpg",
-   "overview": "Kris Kringle, seemingly the embodiment of Santa Claus, is asked to portray the jolly old fellow at Macy's following his performance in the Thanksgiving Day parade. His portrayal is so complete that many begin to question if he truly is Santa Claus, while others question his sanity.",
-   "genres": [
-    "Comedy",
-    "Drama",
-    "Family"
-   ],
-   "tmdbId": 11881,
-   "rep": true
-  },
   "monty-pythons-the-life-of-brian-1979": {
    "title": "Monty Python's the Life of Brian",
    "year": 1979,
@@ -1054,7 +954,6 @@
    "director": "Alex Thompson, Kelly O'Sullivan",
    "runtime": 120,
    "poster": "https://image.tmdb.org/t/p/w342/iKBFfOCdeu21lxxLxWaSAXxkmJ5.jpg",
-   "still": "https://www.theavalon.org/wp-content/uploads/2026/11/MOUSEfeaturedWEB-300x162.jpg",
    "overview": "In 2002 Arkansas, Callie and Minnie’s friendship is suddenly upended the summer before their senior year of high school. Left rudderless without her best friend, Minnie forms a complicated bond with Callie’s mother.",
    "genres": [
     "Drama",
@@ -1279,7 +1178,6 @@
    "director": "Ali Ray",
    "runtime": 90,
    "poster": "https://image.tmdb.org/t/p/w342/50h9zwCwzrTgnaHJ1GZwT5UyuMV.jpg",
-   "still": "https://www.theavalon.org/wp-content/uploads/2026/11/renoirloveFEATUREDweb-300x177.jpg",
    "overview": "Pierre-Auguste Renoir is one of the world’s favourite artists, a founding member of the Impressionist movement and a constantly evolving artist. With exclusive access to the National Gallery’s new exciting show of the same name (3 October 2026 – 31 January 2027), Exhibition on Screen will bring Renoir’s world class works to cinema audiences. Be transported back to a Parisian summer of love…",
    "genres": [
     "Documentary"
@@ -1511,7 +1409,6 @@
    "director": "Michael Curtiz",
    "runtime": 120,
    "poster": "https://image.tmdb.org/t/p/w342/A5kBQsHKbIptxJyELEpHQJROCRj.jpg",
-   "still": "https://www.theavalon.org/wp-content/uploads/2026/11/WhiteChristmasFEATUREDweb-300x174.jpg",
    "overview": "Two talented song-and-dance men team up after the war to become one of the hottest acts in show business. In time they befriend and become romantically involved with the beautiful Haynes sisters who comprise a sister act.",
    "genres": [
     "Comedy",
@@ -1540,8 +1437,7 @@
    "year": 2026,
    "director": "Martin McDonagh",
    "runtime": 117,
-   "poster": "https://image.tmdb.org/t/p/w342/jc9lhVWASTgkuQiukNNxaivsTns.jpg",
-   "still": "https://www.theavalon.org/wp-content/uploads/2026/09/WILDHORSENINEfeaturedWEB-300x163.jpg",
+   "poster": "https://image.tmdb.org/t/p/w342/dNJFRtVg3xLQ7dbNIQ55cmmIniD.jpg",
    "overview": "Shortly before the 1973 Chilean coup, CIA agents Chris and Lee are dispatched from Santiago to Easter Island by their bureau chief, MJ. Amongst the Island's iconic statues, and as the longtime partners wrestle with their dark pasts and present conspiracies, Chris's newfound bond with a pair of rebellious students threatens to send everyone’s trip to this remote paradise sideways.",
    "genres": [
     "Comedy",
@@ -1615,366 +1511,6 @@
   }
  },
  "screenings": [
-  {
-   "film": "annual-raji-vaidya-memorial-lecture-beginning-and-beginning-again-by-robert-beavers",
-   "title": "Annual Raji Vaidya Memorial Lecture: Beginning and Beginning Again by Robert Beavers",
-   "venueId": "nga",
-   "venue": "National Gallery of Art",
-   "date": "2026-12-06",
-   "time": "14:00",
-   "ticketLink": "https://www.nga.gov/calendar/annual-raji-vaidya-memorial-lecture-beginning-and-beginning-again-robert-beavers?evd=202612061900",
-   "note": "Free"
-  },
-  {
-   "film": "home-alone-1990",
-   "title": "Home Alone",
-   "venueId": "miracle",
-   "venue": "Miracle Theatre",
-   "date": "2026-12-06",
-   "time": "14:00",
-   "ticketLink": "https://themiracletheatre.com/events/home-alone-13/",
-   "venuePoster": "https://themiracletheatre.com/wp-content/uploads/2026/11/home-alone-10.jpg"
-  },
-  {
-   "film": "la-bola-negra-2026",
-   "title": "La Bola Negra",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-06",
-   "time": "15:10",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "minotaur-2026",
-   "title": "Minotaur",
-   "venueId": "afi",
-   "venue": "AFI Silver Theatre",
-   "date": "2026-12-06",
-   "time": "15:20",
-   "ticketLink": "https://silver.afi.com/movies/detail/0100005794",
-   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005794?referenceScheme=HeadOffice&allowPlaceHolder=true",
-   "series": "New Releases",
-   "note": "Special Presentation | 2027 Oscar® Selection, France"
-  },
-  {
-   "film": "la-bola-negra-2026",
-   "title": "La Bola Negra",
-   "venueId": "afi",
-   "venue": "AFI Silver Theatre",
-   "date": "2026-12-06",
-   "time": "15:30",
-   "ticketLink": "https://silver.afi.com/movies/detail/0100005820",
-   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005820?referenceScheme=HeadOffice&allowPlaceHolder=true",
-   "note": "35mm · Special Presentation | 2027 Oscar® Selection, Spain"
-  },
-  {
-   "film": "la-bola-negra-2026",
-   "title": "La Bola Negra",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
-   "date": "2026-12-06",
-   "time": "15:40",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/la-bola-negra",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/28390-oj.jpg",
-   "note": "English subtitles"
-  },
-  {
-   "film": "you-can-see-everything-2026",
-   "title": "You Can See Everything",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-06",
-   "time": "15:50",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "ray-gunn-2026",
-   "title": "Ray Gunn",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-06",
-   "time": "16:00",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "you-can-see-everything-2026",
-   "title": "You Can See Everything",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
-   "date": "2026-12-06",
-   "time": "16:00",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/you-can-see-everything",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/28649-oj.jpg"
-  },
-  {
-   "film": "wild-horse-nine-2026",
-   "title": "Wild Horse Nine",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2026-12-06",
-   "time": "16:15",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=672672~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/wild-horse-nine"
-  },
-  {
-   "film": "hunger-games-sunrise-on-the-reaping-2026",
-   "title": "The Hunger Games: Sunrise on the Reaping",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-06",
-   "time": "16:20",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "grinch-2018",
-   "title": "The Grinch",
-   "venueId": "miracle",
-   "venue": "Miracle Theatre",
-   "date": "2026-12-06",
-   "time": "16:30",
-   "ticketLink": "https://themiracletheatre.com/events/the-grinch/",
-   "venuePoster": "https://themiracletheatre.com/wp-content/uploads/2026/11/the-grinch.jpg"
-  },
-  {
-   "film": "wild-horse-nine-2026",
-   "title": "Wild Horse Nine",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-06",
-   "time": "16:30",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "aontas-2025",
-   "title": "Aontas",
-   "venueId": "afi",
-   "venue": "AFI Silver Theatre",
-   "date": "2026-12-06",
-   "time": "16:40",
-   "ticketLink": "https://silver.afi.com/movies/detail/0100005427",
-   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005427?referenceScheme=HeadOffice&allowPlaceHolder=true"
-  },
-  {
-   "film": "club-kid-2026",
-   "title": "Club Kid",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-06",
-   "time": "16:40",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "elsinore-2026",
-   "title": "Elsinore",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2026-12-06",
-   "time": "16:45",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=672649~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/elsinore"
-  },
-  {
-   "film": "ray-gunn-2026",
-   "title": "Ray Gunn",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
-   "date": "2026-12-06",
-   "time": "17:00",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/ray-gunn",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/30156-oj.jpg"
-  },
-  {
-   "film": "hundred-foot-journey-2014",
-   "title": "The Hundred-Foot Journey",
-   "venueId": "4eye",
-   "venue": "4EYE Film Center",
-   "date": "2026-12-06",
-   "time": "17:00",
-   "ticketLink": "https://patron.4eyefilmcenter.org/ticketing/4eye/22af53ea-2b87-46ec-b477-24abeb4aa60e",
-   "venuePoster": "https://4eyefilmcenter.org/wp-content/uploads/event-posters/13f5ace953454718a2859ec2931571e1-small.jpg"
-  },
-  {
-   "film": "la-bola-negra-2026",
-   "title": "La Bola Negra",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-06",
-   "time": "18:20",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "minotaur-2026",
-   "title": "Minotaur",
-   "venueId": "afi",
-   "venue": "AFI Silver Theatre",
-   "date": "2026-12-06",
-   "time": "18:20",
-   "ticketLink": "https://silver.afi.com/movies/detail/0100005794",
-   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005794?referenceScheme=HeadOffice&allowPlaceHolder=true",
-   "series": "New Releases",
-   "note": "Special Presentation | 2027 Oscar® Selection, France"
-  },
-  {
-   "film": "hold-onto-me-2026",
-   "title": "Hold onto Me",
-   "venueId": "afi",
-   "venue": "AFI Silver Theatre",
-   "date": "2026-12-06",
-   "time": "18:40",
-   "ticketLink": "https://silver.afi.com/movies/detail/0100005780",
-   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005780?referenceScheme=HeadOffice&allowPlaceHolder=true",
-   "note": "2027 Oscar® Selection, Cyprus"
-  },
-  {
-   "film": "ray-gunn-2026",
-   "title": "Ray Gunn",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-06",
-   "time": "18:40",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "flood-2025",
-   "title": "Flood",
-   "venueId": "afi",
-   "venue": "AFI Silver Theatre",
-   "date": "2026-12-06",
-   "time": "19:00",
-   "ticketLink": "https://silver.afi.com/movies/detail/0100005816",
-   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005816?referenceScheme=HeadOffice&allowPlaceHolder=true",
-   "note": "2027 Oscar® Selection, Slovak Republic"
-  },
-  {
-   "film": "la-bola-negra-2026",
-   "title": "La Bola Negra",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
-   "date": "2026-12-06",
-   "time": "19:00",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/la-bola-negra",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/28390-oj.jpg",
-   "note": "English subtitles"
-  },
-  {
-   "film": "miracle-on-34th-street-1947",
-   "title": "Miracle on 34th Street",
-   "venueId": "miracle",
-   "venue": "Miracle Theatre",
-   "date": "2026-12-06",
-   "time": "19:00",
-   "ticketLink": "https://themiracletheatre.com/events/miracle-on-34th-street-1947-7/",
-   "venuePoster": "https://themiracletheatre.com/wp-content/uploads/2026/11/miracle-on-34th-street-1947-7.jpg"
-  },
-  {
-   "film": "wild-horse-nine-2026",
-   "title": "Wild Horse Nine",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2026-12-06",
-   "time": "19:00",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=672684~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/wild-horse-nine"
-  },
-  {
-   "film": "wild-horse-nine-2026",
-   "title": "Wild Horse Nine",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-06",
-   "time": "19:00",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "club-kid-2026",
-   "title": "Club Kid",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-06",
-   "time": "19:10",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "you-can-see-everything-2026",
-   "title": "You Can See Everything",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-06",
-   "time": "19:20",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "club-kid-2026",
-   "title": "Club Kid",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
-   "date": "2026-12-06",
-   "time": "19:30",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/club-kid",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/29379-oj.jpg"
-  },
-  {
-   "film": "elsinore-2026",
-   "title": "Elsinore",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2026-12-06",
-   "time": "19:30",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=672679~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/elsinore"
-  },
-  {
-   "film": "hunger-games-sunrise-on-the-reaping-2026",
-   "title": "The Hunger Games: Sunrise on the Reaping",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-06",
-   "time": "19:30",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "ray-gunn-2026",
-   "title": "Ray Gunn",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
-   "date": "2026-12-06",
-   "time": "19:45",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/ray-gunn",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/30156-oj.jpg",
-   "note": "Open Captions"
-  },
-  {
-   "film": "shame-and-money-2026",
-   "title": "Shame and Money",
-   "venueId": "afi",
-   "venue": "AFI Silver Theatre",
-   "date": "2026-12-06",
-   "time": "20:50",
-   "ticketLink": "https://silver.afi.com/movies/detail/0100005825",
-   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005825?referenceScheme=HeadOffice&allowPlaceHolder=true"
-  },
-  {
-   "film": "fatherland-2026",
-   "title": "Fatherland",
-   "venueId": "afi",
-   "venue": "AFI Silver Theatre",
-   "date": "2026-12-06",
-   "time": "21:10",
-   "ticketLink": "https://silver.afi.com/movies/detail/0100005712",
-   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005712?referenceScheme=HeadOffice&allowPlaceHolder=true",
-   "note": "2027 Oscar® Selection, Poland"
-  },
-  {
-   "film": "how-to-divorce-during-the-war-2026",
-   "title": "How to Divorce During the War",
-   "venueId": "afi",
-   "venue": "AFI Silver Theatre",
-   "date": "2026-12-06",
-   "time": "21:10",
-   "ticketLink": "https://silver.afi.com/movies/detail/0100005808",
-   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005808?referenceScheme=HeadOffice&allowPlaceHolder=true",
-   "note": "2027 Oscar® Selection, Lithuania"
-  },
   {
    "film": "wild-horse-nine-2026",
    "title": "Wild Horse Nine",
@@ -2239,17 +1775,6 @@
    "ticketLink": "https://www.landmarktheatres.com/showtimes/"
   },
   {
-   "film": "all-that-heaven-allows-1955",
-   "title": "All That Heaven Allows",
-   "venueId": "suns",
-   "venue": "Suns Cinema",
-   "date": "2026-12-07",
-   "time": "18:00",
-   "ticketLink": "https://sunscinema.com/purchase/444141/",
-   "infoLink": "https://sunscinema.com/movies/all-that-heaven-allows/",
-   "venuePoster": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/197/2026/11/25134919/wlSmIk6iQ8yQhBG795UOOBUs4gF.jpg"
-  },
-  {
    "film": "minotaur-2026",
    "title": "Minotaur",
    "venueId": "afi",
@@ -2388,17 +1913,6 @@
    "date": "2026-12-07",
    "time": "19:50",
    "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "lovers-on-the-bridge-1991",
-   "title": "The Lovers on the Bridge",
-   "venueId": "suns",
-   "venue": "Suns Cinema",
-   "date": "2026-12-07",
-   "time": "20:15",
-   "ticketLink": "https://sunscinema.com/purchase/444142/",
-   "infoLink": "https://sunscinema.com/movies/the-lovers-on-the-bridge/",
-   "venuePoster": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/197/2026/11/25140736/l8B0ZynlRdlZ6zJ2TO7OvY3wXrL.jpg"
   },
   {
    "film": "wild-horse-nine-2026",
@@ -4119,6 +3633,16 @@
    "note": "Free · Registration required"
   },
   {
+   "film": "elf-2003",
+   "title": "Elf",
+   "venueId": "4eye",
+   "venue": "4EYE Film Center",
+   "date": "2026-12-13",
+   "time": "14:00",
+   "ticketLink": "https://4eyefilmcenter.org/now-playing/#day-2026-12-13",
+   "venuePoster": "https://4eyefilmcenter.org/wp-content/uploads/event-posters/01ae76fa61bb5485f19162e694e18c89-small.jpg"
+  },
+  {
    "film": "nina-roza-2026",
    "title": "Nina Roza",
    "venueId": "afi",
@@ -5450,6 +4974,16 @@
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
   },
   {
+   "film": "elf-2003",
+   "title": "Elf",
+   "venueId": "miracle",
+   "venue": "Miracle Theatre",
+   "date": "2026-12-20",
+   "time": "14:00",
+   "ticketLink": "https://themiracletheatre.com/events/elf-18/",
+   "venuePoster": "https://themiracletheatre.com/wp-content/uploads/2026/11/elf-17.jpg"
+  },
+  {
    "film": "who-killed-santa-claus-1941",
    "title": "Who Killed Santa Claus?",
    "venueId": "nga",
@@ -5529,6 +5063,16 @@
    "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/dune-part-three",
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/27754-oj.jpg",
    "note": "Open Captions"
+  },
+  {
+   "film": "white-christmas-1954",
+   "title": "White Christmas",
+   "venueId": "miracle",
+   "venue": "Miracle Theatre",
+   "date": "2026-12-20",
+   "time": "16:30",
+   "ticketLink": "https://themiracletheatre.com/events/white-christmas-11/",
+   "venuePoster": "https://themiracletheatre.com/wp-content/uploads/2026/11/white-christmas-11.jpg"
   },
   {
    "film": "home-alone-1990",
@@ -5810,6 +5354,16 @@
    "time": "18:30",
    "ticketLink": "https://silver.afi.com/movies/detail/0100000082",
    "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100000082?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "home-alone-1990",
+   "title": "Home Alone",
+   "venueId": "miracle",
+   "venue": "Miracle Theatre",
+   "date": "2026-12-21",
+   "time": "19:00",
+   "ticketLink": "https://themiracletheatre.com/events/home-alone-10/",
+   "venuePoster": "https://themiracletheatre.com/wp-content/uploads/2026/11/home-alone-10.jpg"
   },
   {
    "film": "christmas-in-connecticut-1945",

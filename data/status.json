@@ -1,60 +1,62 @@
 {
- "generatedAt": "2026-12-06T20:33:46.269Z",
+ "generatedAt": "2026-12-07T08:16:27.200Z",
  "venues": {
   "suns": {
    "status": "ok",
-   "count": 33,
-   "lastSuccess": "2026-12-06T20:33:14.208Z",
-   "seconds": 0.3
+   "count": 31,
+   "lastSuccess": "2026-12-07T08:15:56.305Z",
+   "seconds": 0.8
   },
   "4eye": {
    "status": "ok",
    "count": 4,
-   "lastSuccess": "2026-12-06T20:33:14.366Z",
-   "seconds": 0.5
+   "lastSuccess": "2026-12-07T08:15:56.601Z",
+   "seconds": 1.1
+  },
+  "avalon": {
+   "status": "error",
+   "count": 45,
+   "lastSuccess": "2026-12-06T20:33:32.234Z",
+   "message": "no dated links found on the Avalon homepage",
+   "keptStale": true
   },
   "loc": {
    "status": "empty",
    "count": 0,
-   "lastSuccess": "2026-12-06T20:33:14.860Z",
-   "seconds": 0.9,
+   "lastSuccess": "2026-12-07T08:15:57.495Z",
+   "seconds": 1.9,
    "message": "no upcoming screenings listed"
   },
   "miracle": {
    "status": "ok",
    "count": 10,
-   "lastSuccess": "2026-12-06T20:33:15.857Z",
-   "seconds": 1.9
+   "lastSuccess": "2026-12-07T08:15:57.762Z",
+   "seconds": 2.3
   },
   "afi": {
    "status": "ok",
-   "count": 177,
-   "lastSuccess": "2026-12-06T20:33:19.482Z",
-   "seconds": 5.7
-  },
-  "nga": {
-   "status": "ok",
-   "count": 13,
-   "lastSuccess": "2026-12-06T20:33:28.479Z",
-   "seconds": 14.6
-  },
-  "avalon": {
-   "status": "ok",
-   "count": 49,
-   "lastSuccess": "2026-12-06T20:33:32.234Z",
-   "seconds": 18.3
+   "count": 168,
+   "lastSuccess": "2026-12-07T08:16:02.450Z",
+   "seconds": 7.1
   },
   "angelika": {
    "status": "ok",
-   "count": 215,
-   "lastSuccess": "2026-12-06T20:33:32.966Z",
-   "seconds": 19.1
+   "count": 209,
+   "lastSuccess": "2026-12-07T08:16:14.958Z",
+   "seconds": 19.5
   },
   "landmark": {
    "status": "ok",
-   "count": 115,
-   "lastSuccess": "2026-12-06T20:33:46.048Z",
-   "seconds": 32.1
+   "count": 103,
+   "lastSuccess": "2026-12-07T08:16:25.171Z",
+   "seconds": 29.6
+  },
+  "nga": {
+   "status": "blocked",
+   "count": 12,
+   "lastSuccess": "2026-12-06T20:33:28.479Z",
+   "message": "nga.gov kept showing its browser check instead of the calendar",
+   "keptStale": true
   }
  }
 }

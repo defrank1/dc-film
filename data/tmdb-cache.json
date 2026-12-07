@@ -1951,7 +1951,7 @@
   }
  },
  "hay-fever|2027": {
-  "at": "2026-11-20",
+  "at": "2026-12-07",
   "q": "Hay Fever",
   "sig": "2027|||",
   "data": null
@@ -2215,6 +2215,24 @@
   "at": "2026-11-24",
   "q": "Hundreds of Beavers",
   "sig": "||tt12818328|",
+  "data": {
+   "tmdbId": 1019939,
+   "title": "Hundreds of Beavers",
+   "year": 2024,
+   "poster": "https://image.tmdb.org/t/p/w342/jBg64OA2QEWL0zaOFMoAGipeGjJ.jpg",
+   "director": "Mike Cheslik",
+   "runtime": 108,
+   "overview": "In the 19th century, a drunken applejack salesman must go from zero to hero and become North America's greatest fur trapper by defeating hundreds of beavers.",
+   "genres": [
+    "Comedy",
+    "Adventure"
+   ]
+  }
+ },
+ "hundreds-of-beavers|2024": {
+  "at": "2026-12-07",
+  "q": "Hundreds of Beavers",
+  "sig": "2024|||",
   "data": {
    "tmdbId": 1019939,
    "title": "Hundreds of Beavers",
@@ -4142,6 +4160,23 @@
    ]
   }
  },
+ "renoir-and-love|2027": {
+  "at": "2026-12-07",
+  "q": "Renoir & Love",
+  "sig": "2027|||",
+  "data": {
+   "tmdbId": 1747216,
+   "title": "Renoir & Love",
+   "year": 2027,
+   "poster": "https://image.tmdb.org/t/p/w342/50h9zwCwzrTgnaHJ1GZwT5UyuMV.jpg",
+   "director": "Ali Ray",
+   "runtime": 90,
+   "overview": "Pierre-Auguste Renoir is one of the world’s favourite artists, a founding member of the Impressionist movement and a constantly evolving artist. With exclusive access to the National Gallery’s new exciting show of the same name (3 October 2026 – 31 January 2027), Exhibition on Screen will bring Renoir’s world class works to cinema audiences. Be transported back to a Parisian summer of love…",
+   "genres": [
+    "Documentary"
+   ]
+  }
+ },
  "rex-a-dinosaurs-story-mickeys-christmas-carol|1993": {
   "at": "2026-12-03",
   "q": "Rex: A Dinosaur's Story + Mickey's Christmas Carol",
@@ -5228,9 +5263,9 @@
   }
  },
  "white-christmas|1954": {
-  "at": "2026-11-20",
+  "at": "2026-12-07",
   "q": "White Christmas",
-  "sig": "1954|Michael Curtiz|tt0047673|",
+  "sig": "1954|Michael Curtiz||",
   "data": {
    "tmdbId": 13368,
    "title": "White Christmas",
@@ -5391,14 +5426,14 @@
   }
  },
  "wild-horse-nine|2026": {
-  "at": "2026-11-20",
+  "at": "2026-12-07",
   "q": "Wild Horse Nine",
-  "sig": "2026|Martin McDonagh|tt15799564|",
+  "sig": "2026|Martin McDonagh||",
   "data": {
    "tmdbId": 891621,
    "title": "Wild Horse Nine",
    "year": 2026,
-   "poster": "https://image.tmdb.org/t/p/w342/jc9lhVWASTgkuQiukNNxaivsTns.jpg",
+   "poster": "https://image.tmdb.org/t/p/w342/dNJFRtVg3xLQ7dbNIQ55cmmIniD.jpg",
    "director": "Martin McDonagh",
    "runtime": 117,
    "overview": "Shortly before the 1973 Chilean coup, CIA agents Chris and Lee are dispatched from Santiago to Easter Island by their bureau chief, MJ. Amongst the Island's iconic statues, and as the longtime partners wrestle with their dark pasts and present conspiracies, Chris's newfound bond with a pair of rebellious students threatens to send everyone’s trip to this remote paradise sideways.",
