@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-08T02:02:29.776Z",
+ "lastUpdated": "2026-12-08T18:30:10.925Z",
  "films": {
   "adult-supervision-2026": {
    "title": "Adult Supervision",
@@ -1227,35 +1227,6 @@
    ],
    "tmdbId": 1176962
   },
-  "salome-1923": {
-   "title": "Salomé",
-   "year": 1923,
-   "director": "Charles Bryant",
-   "runtime": 74,
-   "poster": "https://image.tmdb.org/t/p/w342/iF3A7Ob9VSKNSCNt3fC72qGWeQv.jpg",
-   "overview": "Based on Oscar Wilde's play, the films tells the story of how Salomé agrees to dance for King Herod in return for the head of John the Baptist.",
-   "genres": [
-    "Drama",
-    "Fantasy",
-    "Horror"
-   ],
-   "tmdbId": 96951,
-   "rep": true
-  },
-  "salome-2024": {
-   "title": "Salomé",
-   "year": 2024,
-   "director": "André Antônio",
-   "runtime": 119,
-   "poster": "https://image.tmdb.org/t/p/w342/zRKOb9xkC1NZ3l3nGySJJoPeO0w.jpg",
-   "overview": "Cecília, a successful young model, returns to Recife, her hometown, to spend Christmas with her mother. One night, a neighbour she hadn’t seen for a long time, João, shows her a bottle with a mysterious and intoxicating green substance. Cecília begins to fall in love with João, but also discovers he is involved in a secret cult around the figure of Salomé, the luxurious biblical princess.",
-   "genres": [
-    "Drama",
-    "Horror"
-   ],
-   "tmdbId": 1291199,
-   "rep": true
-  },
   "scent-of-things-remembered-2025": {
    "title": "The Scent of Things Remembered",
    "year": 2025,
@@ -1509,111 +1480,6 @@
  },
  "screenings": [
   {
-   "film": "wild-horse-nine-2026",
-   "title": "Wild Horse Nine",
-   "venueId": "afi",
-   "venue": "AFI Silver Theatre",
-   "date": "2026-12-07",
-   "time": "21:10",
-   "ticketLink": "https://silver.afi.com/movies/detail/0100005767",
-   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005767?referenceScheme=HeadOffice&allowPlaceHolder=true"
-  },
-  {
-   "film": "shame-and-money-2026",
-   "title": "Shame and Money",
-   "venueId": "afi",
-   "venue": "AFI Silver Theatre",
-   "date": "2026-12-07",
-   "time": "21:25",
-   "ticketLink": "https://silver.afi.com/movies/detail/0100005825",
-   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005825?referenceScheme=HeadOffice&allowPlaceHolder=true"
-  },
-  {
-   "film": "fantasy-2025",
-   "title": "Fantasy",
-   "venueId": "afi",
-   "venue": "AFI Silver Theatre",
-   "date": "2026-12-07",
-   "time": "21:30",
-   "ticketLink": "https://silver.afi.com/movies/detail/0100005817",
-   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005817?referenceScheme=HeadOffice&allowPlaceHolder=true",
-   "note": "2027 Oscar® Selection, Slovenia"
-  },
-  {
-   "film": "wild-horse-nine-2026",
-   "title": "Wild Horse Nine",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2026-12-08",
-   "time": "11:00",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=672707~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/wild-horse-nine"
-  },
-  {
-   "film": "elsinore-2026",
-   "title": "Elsinore",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2026-12-08",
-   "time": "11:30",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=672696~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/elsinore"
-  },
-  {
-   "film": "fatherland-2026",
-   "title": "Fatherland",
-   "venueId": "afi",
-   "venue": "AFI Silver Theatre",
-   "date": "2026-12-08",
-   "time": "11:40",
-   "ticketLink": "https://silver.afi.com/movies/detail/0100005712",
-   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005712?referenceScheme=HeadOffice&allowPlaceHolder=true",
-   "note": "2027 Oscar® Selection, Poland"
-  },
-  {
-   "film": "ray-gunn-2026",
-   "title": "Ray Gunn",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
-   "date": "2026-12-08",
-   "time": "12:00",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/ray-gunn",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/30156-oj.jpg"
-  },
-  {
-   "film": "minotaur-2026",
-   "title": "Minotaur",
-   "venueId": "afi",
-   "venue": "AFI Silver Theatre",
-   "date": "2026-12-08",
-   "time": "12:10",
-   "ticketLink": "https://silver.afi.com/movies/detail/0100005794",
-   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005794?referenceScheme=HeadOffice&allowPlaceHolder=true",
-   "series": "New Releases",
-   "note": "Special Presentation | 2027 Oscar® Selection, France"
-  },
-  {
-   "film": "la-bola-negra-2026",
-   "title": "La Bola Negra",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
-   "date": "2026-12-08",
-   "time": "12:15",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/la-bola-negra",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/28390-oj.jpg",
-   "note": "English subtitles"
-  },
-  {
-   "film": "club-kid-2026",
-   "title": "Club Kid",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
-   "date": "2026-12-08",
-   "time": "12:45",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/club-kid",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/29379-oj.jpg"
-  },
-  {
    "film": "de-gaulle-part-two-liberte-2026",
    "title": "De Gaulle - Part Two: Liberté",
    "venueId": "afi",
@@ -1862,17 +1728,6 @@
    "note": "Special Presentation | 2027 Oscar® Selection, France"
   },
   {
-   "film": "salome-1923",
-   "title": "Salomé",
-   "venueId": "suns",
-   "venue": "Suns Cinema",
-   "date": "2026-12-08",
-   "time": "19:00",
-   "ticketLink": "https://sunscinema.com/purchase/444163/",
-   "infoLink": "https://sunscinema.com/movies/salome-2/",
-   "venuePoster": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/197/2026/11/27122452/iF3A7Ob9VSKNSCNt3fC72qGWeQv.jpg"
-  },
-  {
    "film": "wild-horse-nine-2026",
    "title": "Wild Horse Nine",
    "venueId": "avalon",
@@ -1967,17 +1822,6 @@
    "ticketLink": "https://silver.afi.com/movies/detail/0100005808",
    "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005808?referenceScheme=HeadOffice&allowPlaceHolder=true",
    "note": "2027 Oscar® Selection, Lithuania"
-  },
-  {
-   "film": "salome-2024",
-   "title": "Salomé",
-   "venueId": "suns",
-   "venue": "Suns Cinema",
-   "date": "2026-12-08",
-   "time": "21:00",
-   "ticketLink": "https://sunscinema.com/purchase/444164/",
-   "infoLink": "https://sunscinema.com/movies/salome/",
-   "venuePoster": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/197/2026/11/27122311/zRKOb9xkC1NZ3l3nGySJJoPeO0w-scaled.jpg"
   },
   {
    "film": "wild-horse-nine-2026",
@@ -2904,6 +2748,26 @@
    "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005819?referenceScheme=HeadOffice&allowPlaceHolder=true"
   },
   {
+   "film": "wild-horse-nine-2026",
+   "title": "Wild Horse Nine",
+   "venueId": "avalon",
+   "venue": "Avalon Theatre",
+   "date": "2026-12-11",
+   "time": "11:00",
+   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=674031~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
+   "infoLink": "https://www.theavalon.org/films/wild-horse-nine"
+  },
+  {
+   "film": "elsinore-2026",
+   "title": "Elsinore",
+   "venueId": "avalon",
+   "venue": "Avalon Theatre",
+   "date": "2026-12-11",
+   "time": "11:15",
+   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=673924~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
+   "infoLink": "https://www.theavalon.org/films/elsinore"
+  },
+  {
    "film": "ray-gunn-2026",
    "title": "Ray Gunn",
    "venueId": "angelika",
@@ -2912,6 +2776,17 @@
    "time": "11:50",
    "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/ray-gunn",
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/30156-oj.jpg"
+  },
+  {
+   "film": "fatherland-2026",
+   "title": "Fatherland",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2026-12-11",
+   "time": "12:00",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005712",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005712?referenceScheme=HeadOffice&allowPlaceHolder=true",
+   "note": "2027 Oscar® Selection, Poland"
   },
   {
    "film": "minotaur-2026",
@@ -2925,6 +2800,18 @@
    "note": "English subtitles"
   },
   {
+   "film": "minotaur-2026",
+   "title": "Minotaur",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2026-12-11",
+   "time": "12:30",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005794",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005794?referenceScheme=HeadOffice&allowPlaceHolder=true",
+   "series": "New Releases",
+   "note": "Special Presentation | 2027 Oscar® Selection, France"
+  },
+  {
    "film": "ink-2026",
    "title": "Ink",
    "venueId": "angelika",
@@ -2935,6 +2822,36 @@
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/30161-oj.jpg"
   },
   {
+   "film": "wild-horse-nine-2026",
+   "title": "Wild Horse Nine",
+   "venueId": "avalon",
+   "venue": "Avalon Theatre",
+   "date": "2026-12-11",
+   "time": "13:35",
+   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=674060~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
+   "infoLink": "https://www.theavalon.org/films/wild-horse-nine"
+  },
+  {
+   "film": "elsinore-2026",
+   "title": "Elsinore",
+   "venueId": "avalon",
+   "venue": "Avalon Theatre",
+   "date": "2026-12-11",
+   "time": "14:00",
+   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=673925~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
+   "infoLink": "https://www.theavalon.org/films/elsinore"
+  },
+  {
+   "film": "wild-horse-nine-2026",
+   "title": "Wild Horse Nine",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2026-12-11",
+   "time": "14:00",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005767",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005767?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
    "film": "club-kid-2026",
    "title": "Club Kid",
    "venueId": "angelika",
@@ -2943,6 +2860,18 @@
    "time": "14:30",
    "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/club-kid",
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/29379-oj.jpg"
+  },
+  {
+   "film": "minotaur-2026",
+   "title": "Minotaur",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2026-12-11",
+   "time": "15:20",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005794",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005794?referenceScheme=HeadOffice&allowPlaceHolder=true",
+   "series": "New Releases",
+   "note": "Special Presentation | 2027 Oscar® Selection, France"
   },
   {
    "film": "minotaur-2026",
@@ -2976,6 +2905,16 @@
    "venuePoster": "https://4eyefilmcenter.org/wp-content/uploads/event-posters/538e26da71e3b5a796c1b9dd9cbb2ff9-small.jpg"
   },
   {
+   "film": "wild-horse-nine-2026",
+   "title": "Wild Horse Nine",
+   "venueId": "avalon",
+   "venue": "Avalon Theatre",
+   "date": "2026-12-11",
+   "time": "16:15",
+   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=674061~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
+   "infoLink": "https://www.theavalon.org/films/wild-horse-nine"
+  },
+  {
    "film": "robert-richardson-the-white-devil-2026",
    "title": "Robert Richardson: The White Devil",
    "venueId": "afi",
@@ -2994,6 +2933,16 @@
    "time": "16:30",
    "ticketLink": "https://themiracletheatre.com/events/the-best-christmas-pageant-ever-11/",
    "venuePoster": "https://themiracletheatre.com/wp-content/uploads/2026/11/the-best-christmas-pageant-ever-11.jpg"
+  },
+  {
+   "film": "elsinore-2026",
+   "title": "Elsinore",
+   "venueId": "avalon",
+   "venue": "Avalon Theatre",
+   "date": "2026-12-11",
+   "time": "16:45",
+   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=673926~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
+   "infoLink": "https://www.theavalon.org/films/elsinore"
   },
   {
    "film": "women-as-lovers-2026",
@@ -3016,6 +2965,18 @@
    "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/la-bola-negra",
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/28390-oj.jpg",
    "note": "English subtitles"
+  },
+  {
+   "film": "minotaur-2026",
+   "title": "Minotaur",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2026-12-11",
+   "time": "18:15",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005794",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005794?referenceScheme=HeadOffice&allowPlaceHolder=true",
+   "series": "New Releases",
+   "note": "Special Presentation | 2027 Oscar® Selection, France"
   },
   {
    "film": "minotaur-2026",
@@ -3071,6 +3032,26 @@
    "note": "2027 Oscar® Selection, Finland"
   },
   {
+   "film": "wild-horse-nine-2026",
+   "title": "Wild Horse Nine",
+   "venueId": "avalon",
+   "venue": "Avalon Theatre",
+   "date": "2026-12-11",
+   "time": "19:00",
+   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=674062~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
+   "infoLink": "https://www.theavalon.org/films/wild-horse-nine"
+  },
+  {
+   "film": "elsinore-2026",
+   "title": "Elsinore",
+   "venueId": "avalon",
+   "venue": "Avalon Theatre",
+   "date": "2026-12-11",
+   "time": "19:30",
+   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=673927~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
+   "infoLink": "https://www.theavalon.org/films/elsinore"
+  },
+  {
    "film": "la-bola-negra-2026",
    "title": "La Bola Negra",
    "venueId": "angelika",
@@ -3090,6 +3071,18 @@
    "time": "21:00",
    "ticketLink": "https://silver.afi.com/movies/detail/0100005813",
    "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005813?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "minotaur-2026",
+   "title": "Minotaur",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2026-12-11",
+   "time": "21:05",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005794",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005794?referenceScheme=HeadOffice&allowPlaceHolder=true",
+   "series": "New Releases",
+   "note": "Special Presentation | 2027 Oscar® Selection, France"
   },
   {
    "film": "too-many-beasts-2026",
@@ -3153,6 +3146,27 @@
    "venuePoster": "https://4eyefilmcenter.org/wp-content/uploads/event-posters/41bc854c50815b4afb59faf9e19a7b21-small.jpg"
   },
   {
+   "film": "fatherland-2026",
+   "title": "Fatherland",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2026-12-12",
+   "time": "11:00",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005712",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005712?referenceScheme=HeadOffice&allowPlaceHolder=true",
+   "note": "2027 Oscar® Selection, Poland"
+  },
+  {
+   "film": "elsinore-2026",
+   "title": "Elsinore",
+   "venueId": "avalon",
+   "venue": "Avalon Theatre",
+   "date": "2026-12-12",
+   "time": "11:15",
+   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=673934~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
+   "infoLink": "https://www.theavalon.org/films/elsinore"
+  },
+  {
    "film": "films-for-children-big-kid-flicks-ages-8",
    "title": "Films for Children: Big Kid Flicks, Ages 8+",
    "venueId": "nga",
@@ -3205,6 +3219,16 @@
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/30156-oj.jpg"
   },
   {
+   "film": "wild-horse-nine-2026",
+   "title": "Wild Horse Nine",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2026-12-12",
+   "time": "12:50",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005767",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005767?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
    "film": "ink-2026",
    "title": "Ink",
    "venueId": "angelika",
@@ -3213,6 +3237,16 @@
    "time": "13:00",
    "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/ink",
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/30161-oj.jpg"
+  },
+  {
+   "film": "wild-horse-nine-2026",
+   "title": "Wild Horse Nine",
+   "venueId": "avalon",
+   "venue": "Avalon Theatre",
+   "date": "2026-12-12",
+   "time": "13:35",
+   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=674070~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
+   "infoLink": "https://www.theavalon.org/films/wild-horse-nine"
   },
   {
    "film": "yellow-letters-2026",
@@ -3246,6 +3280,28 @@
    "note": "Free · Registration required"
   },
   {
+   "film": "elsinore-2026",
+   "title": "Elsinore",
+   "venueId": "avalon",
+   "venue": "Avalon Theatre",
+   "date": "2026-12-12",
+   "time": "14:00",
+   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=673928~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
+   "infoLink": "https://www.theavalon.org/films/elsinore"
+  },
+  {
+   "film": "minotaur-2026",
+   "title": "Minotaur",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2026-12-12",
+   "time": "15:20",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005794",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005794?referenceScheme=HeadOffice&allowPlaceHolder=true",
+   "series": "New Releases",
+   "note": "Special Presentation | 2027 Oscar® Selection, France"
+  },
+  {
    "film": "minotaur-2026",
    "title": "Minotaur",
    "venueId": "angelika",
@@ -3277,6 +3333,16 @@
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/30161-oj.jpg"
   },
   {
+   "film": "wild-horse-nine-2026",
+   "title": "Wild Horse Nine",
+   "venueId": "avalon",
+   "venue": "Avalon Theatre",
+   "date": "2026-12-12",
+   "time": "16:15",
+   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=674071~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
+   "infoLink": "https://www.theavalon.org/films/wild-horse-nine"
+  },
+  {
    "film": "coward-2026",
    "title": "Coward",
    "venueId": "afi",
@@ -3299,6 +3365,16 @@
    "note": "2027 Oscar® Selection, Malta"
   },
   {
+   "film": "elsinore-2026",
+   "title": "Elsinore",
+   "venueId": "avalon",
+   "venue": "Avalon Theatre",
+   "date": "2026-12-12",
+   "time": "16:45",
+   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=673930~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
+   "infoLink": "https://www.theavalon.org/films/elsinore"
+  },
+  {
    "film": "black-christmas-1974",
    "title": "Black Christmas",
    "venueId": "suns",
@@ -3308,6 +3384,18 @@
    "ticketLink": "https://sunscinema.com/purchase/444165/",
    "infoLink": "https://sunscinema.com/movies/black-christmas/",
    "venuePoster": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/197/2021/11/19143613/qqO98sdPgptFgCua3Z4uZDuPcmP.jpg"
+  },
+  {
+   "film": "minotaur-2026",
+   "title": "Minotaur",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2026-12-12",
+   "time": "18:15",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005794",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005794?referenceScheme=HeadOffice&allowPlaceHolder=true",
+   "series": "New Releases",
+   "note": "Special Presentation | 2027 Oscar® Selection, France"
   },
   {
    "film": "la-bola-negra-2026",
@@ -3373,6 +3461,26 @@
    "venuePoster": "https://themiracletheatre.com/wp-content/uploads/2026/11/white-christmas-11.jpg"
   },
   {
+   "film": "wild-horse-nine-2026",
+   "title": "Wild Horse Nine",
+   "venueId": "avalon",
+   "venue": "Avalon Theatre",
+   "date": "2026-12-12",
+   "time": "19:00",
+   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=674072~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
+   "infoLink": "https://www.theavalon.org/films/wild-horse-nine"
+  },
+  {
+   "film": "elsinore-2026",
+   "title": "Elsinore",
+   "venueId": "avalon",
+   "venue": "Avalon Theatre",
+   "date": "2026-12-12",
+   "time": "19:30",
+   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=673929~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
+   "infoLink": "https://www.theavalon.org/films/elsinore"
+  },
+  {
    "film": "menu-2022",
    "title": "The Menu",
    "venueId": "4eye",
@@ -3402,6 +3510,18 @@
    "time": "21:00",
    "ticketLink": "https://silver.afi.com/movies/detail/0100005770",
    "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005770?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "minotaur-2026",
+   "title": "Minotaur",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2026-12-12",
+   "time": "21:05",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005794",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005794?referenceScheme=HeadOffice&allowPlaceHolder=true",
+   "series": "New Releases",
+   "note": "Special Presentation | 2027 Oscar® Selection, France"
   },
   {
    "film": "women-as-lovers-2026",
@@ -3446,6 +3566,16 @@
    "infoLink": "https://www.theavalon.org/films/white-christmas"
   },
   {
+   "film": "elsinore-2026",
+   "title": "Elsinore",
+   "venueId": "avalon",
+   "venue": "Avalon Theatre",
+   "date": "2026-12-13",
+   "time": "11:15",
+   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=673935~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
+   "infoLink": "https://www.theavalon.org/films/elsinore"
+  },
+  {
    "film": "god-will-not-help-2025",
    "title": "God Will Not Help",
    "venueId": "afi",
@@ -3478,6 +3608,17 @@
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/30156-oj.jpg"
   },
   {
+   "film": "fatherland-2026",
+   "title": "Fatherland",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2026-12-13",
+   "time": "13:15",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005712",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005712?referenceScheme=HeadOffice&allowPlaceHolder=true",
+   "note": "2027 Oscar® Selection, Poland"
+  },
+  {
    "film": "ink-2026",
    "title": "Ink",
    "venueId": "angelika",
@@ -3496,6 +3637,16 @@
    "time": "13:30",
    "ticketLink": "https://silver.afi.com/movies/detail/0100005781",
    "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005781?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "wild-horse-nine-2026",
+   "title": "Wild Horse Nine",
+   "venueId": "avalon",
+   "venue": "Avalon Theatre",
+   "date": "2026-12-13",
+   "time": "13:35",
+   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=674073~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
+   "infoLink": "https://www.theavalon.org/films/wild-horse-nine"
   },
   {
    "film": "cine-concert-berlin-symphony-of-a-great-city",
@@ -3519,6 +3670,16 @@
    "venuePoster": "https://4eyefilmcenter.org/wp-content/uploads/event-posters/01ae76fa61bb5485f19162e694e18c89-small.jpg"
   },
   {
+   "film": "elsinore-2026",
+   "title": "Elsinore",
+   "venueId": "avalon",
+   "venue": "Avalon Theatre",
+   "date": "2026-12-13",
+   "time": "14:00",
+   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=673931~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
+   "infoLink": "https://www.theavalon.org/films/elsinore"
+  },
+  {
    "film": "nina-roza-2026",
    "title": "Nina Roza",
    "venueId": "afi",
@@ -3527,6 +3688,18 @@
    "time": "14:15",
    "ticketLink": "https://silver.afi.com/movies/detail/0100005778",
    "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005778?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "minotaur-2026",
+   "title": "Minotaur",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2026-12-13",
+   "time": "15:10",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005794",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005794?referenceScheme=HeadOffice&allowPlaceHolder=true",
+   "series": "New Releases",
+   "note": "Special Presentation | 2027 Oscar® Selection, France"
   },
   {
    "film": "minotaur-2026",
@@ -3570,6 +3743,16 @@
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/30161-oj.jpg"
   },
   {
+   "film": "wild-horse-nine-2026",
+   "title": "Wild Horse Nine",
+   "venueId": "avalon",
+   "venue": "Avalon Theatre",
+   "date": "2026-12-13",
+   "time": "16:15",
+   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=674074~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
+   "infoLink": "https://www.theavalon.org/films/wild-horse-nine"
+  },
+  {
    "film": "heysel-85-2026",
    "title": "Heysel 85",
    "venueId": "afi",
@@ -3580,6 +3763,16 @@
    "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005775?referenceScheme=HeadOffice&allowPlaceHolder=true"
   },
   {
+   "film": "elsinore-2026",
+   "title": "Elsinore",
+   "venueId": "avalon",
+   "venue": "Avalon Theatre",
+   "date": "2026-12-13",
+   "time": "16:45",
+   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=673932~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
+   "infoLink": "https://www.theavalon.org/films/elsinore"
+  },
+  {
    "film": "loneliest-man-in-town-2026",
    "title": "The Loneliest Man in Town",
    "venueId": "afi",
@@ -3588,6 +3781,18 @@
    "time": "17:45",
    "ticketLink": "https://silver.afi.com/movies/detail/0100005771",
    "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005771?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "minotaur-2026",
+   "title": "Minotaur",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2026-12-13",
+   "time": "18:00",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005794",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005794?referenceScheme=HeadOffice&allowPlaceHolder=true",
+   "series": "New Releases",
+   "note": "Special Presentation | 2027 Oscar® Selection, France"
   },
   {
    "film": "la-bola-negra-2026",
@@ -3632,6 +3837,26 @@
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/30161-oj.jpg"
   },
   {
+   "film": "wild-horse-nine-2026",
+   "title": "Wild Horse Nine",
+   "venueId": "avalon",
+   "venue": "Avalon Theatre",
+   "date": "2026-12-13",
+   "time": "19:00",
+   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=674075~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
+   "infoLink": "https://www.theavalon.org/films/wild-horse-nine"
+  },
+  {
+   "film": "elsinore-2026",
+   "title": "Elsinore",
+   "venueId": "avalon",
+   "venue": "Avalon Theatre",
+   "date": "2026-12-13",
+   "time": "19:30",
+   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=673933~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
+   "infoLink": "https://www.theavalon.org/films/elsinore"
+  },
+  {
    "film": "prosecution-2026",
    "title": "Prosecution",
    "venueId": "afi",
@@ -3653,6 +3878,38 @@
    "note": "2027 Oscar® Selection, Latvia"
   },
   {
+   "film": "minotaur-2026",
+   "title": "Minotaur",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2026-12-13",
+   "time": "20:50",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005794",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005794?referenceScheme=HeadOffice&allowPlaceHolder=true",
+   "series": "New Releases",
+   "note": "Special Presentation | 2027 Oscar® Selection, France"
+  },
+  {
+   "film": "wild-horse-nine-2026",
+   "title": "Wild Horse Nine",
+   "venueId": "avalon",
+   "venue": "Avalon Theatre",
+   "date": "2026-12-14",
+   "time": "11:00",
+   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=674076~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
+   "infoLink": "https://www.theavalon.org/films/wild-horse-nine"
+  },
+  {
+   "film": "elsinore-2026",
+   "title": "Elsinore",
+   "venueId": "avalon",
+   "venue": "Avalon Theatre",
+   "date": "2026-12-14",
+   "time": "11:15",
+   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=673936~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
+   "infoLink": "https://www.theavalon.org/films/elsinore"
+  },
+  {
    "film": "la-bola-negra-2026",
    "title": "La Bola Negra",
    "venueId": "angelika",
@@ -3662,6 +3919,18 @@
    "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/la-bola-negra",
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/28390-oj.jpg",
    "note": "English subtitles"
+  },
+  {
+   "film": "minotaur-2026",
+   "title": "Minotaur",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2026-12-14",
+   "time": "12:30",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005794",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005794?referenceScheme=HeadOffice&allowPlaceHolder=true",
+   "series": "New Releases",
+   "note": "Special Presentation | 2027 Oscar® Selection, France"
   },
   {
    "film": "ray-gunn-2026",
@@ -3682,6 +3951,59 @@
    "time": "13:00",
    "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/ink",
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/30161-oj.jpg"
+  },
+  {
+   "film": "wild-horse-nine-2026",
+   "title": "Wild Horse Nine",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2026-12-14",
+   "time": "13:15",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005767",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005767?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "wild-horse-nine-2026",
+   "title": "Wild Horse Nine",
+   "venueId": "avalon",
+   "venue": "Avalon Theatre",
+   "date": "2026-12-14",
+   "time": "13:35",
+   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=674077~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
+   "infoLink": "https://www.theavalon.org/films/wild-horse-nine"
+  },
+  {
+   "film": "elsinore-2026",
+   "title": "Elsinore",
+   "venueId": "avalon",
+   "venue": "Avalon Theatre",
+   "date": "2026-12-14",
+   "time": "14:00",
+   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=673937~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
+   "infoLink": "https://www.theavalon.org/films/elsinore"
+  },
+  {
+   "film": "fatherland-2026",
+   "title": "Fatherland",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2026-12-14",
+   "time": "14:30",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005712",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005712?referenceScheme=HeadOffice&allowPlaceHolder=true",
+   "note": "2027 Oscar® Selection, Poland"
+  },
+  {
+   "film": "minotaur-2026",
+   "title": "Minotaur",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2026-12-14",
+   "time": "15:20",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005794",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005794?referenceScheme=HeadOffice&allowPlaceHolder=true",
+   "series": "New Releases",
+   "note": "Special Presentation | 2027 Oscar® Selection, France"
   },
   {
    "film": "minotaur-2026",
@@ -3726,6 +4048,16 @@
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/30161-oj.jpg"
   },
   {
+   "film": "wild-horse-nine-2026",
+   "title": "Wild Horse Nine",
+   "venueId": "avalon",
+   "venue": "Avalon Theatre",
+   "date": "2026-12-14",
+   "time": "16:15",
+   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=674078~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
+   "infoLink": "https://www.theavalon.org/films/wild-horse-nine"
+  },
+  {
    "film": "nina-roza-2026",
    "title": "Nina Roza",
    "venueId": "afi",
@@ -3734,6 +4066,28 @@
    "time": "16:30",
    "ticketLink": "https://silver.afi.com/movies/detail/0100005778",
    "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005778?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "elsinore-2026",
+   "title": "Elsinore",
+   "venueId": "avalon",
+   "venue": "Avalon Theatre",
+   "date": "2026-12-14",
+   "time": "16:45",
+   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=673938~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
+   "infoLink": "https://www.theavalon.org/films/elsinore"
+  },
+  {
+   "film": "minotaur-2026",
+   "title": "Minotaur",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2026-12-14",
+   "time": "18:15",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005794",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005794?referenceScheme=HeadOffice&allowPlaceHolder=true",
+   "series": "New Releases",
+   "note": "Special Presentation | 2027 Oscar® Selection, France"
   },
   {
    "film": "coward-2026",
@@ -3781,6 +4135,16 @@
    "note": "Monday Epics"
   },
   {
+   "film": "wild-horse-nine-2026",
+   "title": "Wild Horse Nine",
+   "venueId": "avalon",
+   "venue": "Avalon Theatre",
+   "date": "2026-12-14",
+   "time": "19:00",
+   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=674079~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
+   "infoLink": "https://www.theavalon.org/films/wild-horse-nine"
+  },
+  {
    "film": "ink-2026",
    "title": "Ink",
    "venueId": "angelika",
@@ -3789,6 +4153,28 @@
    "time": "19:10",
    "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/ink",
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/30161-oj.jpg"
+  },
+  {
+   "film": "elsinore-2026",
+   "title": "Elsinore",
+   "venueId": "avalon",
+   "venue": "Avalon Theatre",
+   "date": "2026-12-14",
+   "time": "19:30",
+   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=673939~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
+   "infoLink": "https://www.theavalon.org/films/elsinore"
+  },
+  {
+   "film": "minotaur-2026",
+   "title": "Minotaur",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2026-12-14",
+   "time": "21:05",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005794",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005794?referenceScheme=HeadOffice&allowPlaceHolder=true",
+   "series": "New Releases",
+   "note": "Special Presentation | 2027 Oscar® Selection, France"
   },
   {
    "film": "blood-countess-2026",
@@ -3809,6 +4195,37 @@
    "time": "21:40",
    "ticketLink": "https://silver.afi.com/movies/detail/0100005805",
    "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005805?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "wild-horse-nine-2026",
+   "title": "Wild Horse Nine",
+   "venueId": "avalon",
+   "venue": "Avalon Theatre",
+   "date": "2026-12-15",
+   "time": "11:00",
+   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=674080~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
+   "infoLink": "https://www.theavalon.org/films/wild-horse-nine"
+  },
+  {
+   "film": "elsinore-2026",
+   "title": "Elsinore",
+   "venueId": "avalon",
+   "venue": "Avalon Theatre",
+   "date": "2026-12-15",
+   "time": "11:15",
+   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=673940~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
+   "infoLink": "https://www.theavalon.org/films/elsinore"
+  },
+  {
+   "film": "fatherland-2026",
+   "title": "Fatherland",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2026-12-15",
+   "time": "12:00",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005712",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005712?referenceScheme=HeadOffice&allowPlaceHolder=true",
+   "note": "2027 Oscar® Selection, Poland"
   },
   {
    "film": "minotaur-2026",
@@ -3842,6 +4259,59 @@
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/30161-oj.jpg"
   },
   {
+   "film": "wild-horse-nine-2026",
+   "title": "Wild Horse Nine",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2026-12-15",
+   "time": "13:15",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005767",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005767?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "wild-horse-nine-2026",
+   "title": "Wild Horse Nine",
+   "venueId": "avalon",
+   "venue": "Avalon Theatre",
+   "date": "2026-12-15",
+   "time": "13:35",
+   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=674081~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
+   "infoLink": "https://www.theavalon.org/films/wild-horse-nine"
+  },
+  {
+   "film": "elsinore-2026",
+   "title": "Elsinore",
+   "venueId": "avalon",
+   "venue": "Avalon Theatre",
+   "date": "2026-12-15",
+   "time": "14:00",
+   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=673941~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
+   "infoLink": "https://www.theavalon.org/films/elsinore"
+  },
+  {
+   "film": "minotaur-2026",
+   "title": "Minotaur",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2026-12-15",
+   "time": "14:00",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005794",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005794?referenceScheme=HeadOffice&allowPlaceHolder=true",
+   "series": "New Releases",
+   "note": "Special Presentation | 2027 Oscar® Selection, France"
+  },
+  {
+   "film": "fatherland-2026",
+   "title": "Fatherland",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2026-12-15",
+   "time": "14:15",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005712",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005712?referenceScheme=HeadOffice&allowPlaceHolder=true",
+   "note": "2027 Oscar® Selection, Poland"
+  },
+  {
    "film": "club-kid-2026",
    "title": "Club Kid",
    "venueId": "angelika",
@@ -3873,6 +4343,18 @@
    "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005799?referenceScheme=HeadOffice&allowPlaceHolder=true"
   },
   {
+   "film": "minotaur-2026",
+   "title": "Minotaur",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2026-12-15",
+   "time": "16:10",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005794",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005794?referenceScheme=HeadOffice&allowPlaceHolder=true",
+   "series": "New Releases",
+   "note": "Special Presentation | 2027 Oscar® Selection, France"
+  },
+  {
    "film": "ink-2026",
    "title": "Ink",
    "venueId": "angelika",
@@ -3881,6 +4363,27 @@
    "time": "16:15",
    "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/ink",
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/30161-oj.jpg"
+  },
+  {
+   "film": "wild-horse-nine-2026",
+   "title": "Wild Horse Nine",
+   "venueId": "avalon",
+   "venue": "Avalon Theatre",
+   "date": "2026-12-15",
+   "time": "16:15",
+   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=674082~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
+   "infoLink": "https://www.theavalon.org/films/wild-horse-nine"
+  },
+  {
+   "film": "women-as-lovers-2026",
+   "title": "Women as Lovers",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2026-12-15",
+   "time": "16:50",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005809",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005809?referenceScheme=HeadOffice&allowPlaceHolder=true",
+   "note": "U.S. Premiere"
   },
   {
    "film": "la-bola-negra-2026",
@@ -3936,6 +4439,16 @@
    "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005783?referenceScheme=HeadOffice&allowPlaceHolder=true"
   },
   {
+   "film": "wild-horse-nine-2026",
+   "title": "Wild Horse Nine",
+   "venueId": "avalon",
+   "venue": "Avalon Theatre",
+   "date": "2026-12-15",
+   "time": "19:00",
+   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=674083~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
+   "infoLink": "https://www.theavalon.org/films/wild-horse-nine"
+  },
+  {
    "film": "wild-wild-east-2026",
    "title": "Wild Wild East",
    "venueId": "afi",
@@ -3965,6 +4478,16 @@
    "ticketLink": "https://silver.afi.com/movies/detail/0100005655",
    "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005655?referenceScheme=HeadOffice&allowPlaceHolder=true",
    "note": "70mm"
+  },
+  {
+   "film": "elsinore-2026",
+   "title": "Elsinore",
+   "venueId": "avalon",
+   "venue": "Avalon Theatre",
+   "date": "2026-12-15",
+   "time": "20:00",
+   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=673942~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
+   "infoLink": "https://www.theavalon.org/films/elsinore"
   },
   {
    "film": "our-erika-2026",
@@ -3998,6 +4521,59 @@
    "infoLink": "https://sunscinema.com/movies/tangerine/"
   },
   {
+   "film": "wild-horse-nine-2026",
+   "title": "Wild Horse Nine",
+   "venueId": "avalon",
+   "venue": "Avalon Theatre",
+   "date": "2026-12-16",
+   "time": "11:00",
+   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=674084~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
+   "infoLink": "https://www.theavalon.org/films/wild-horse-nine"
+  },
+  {
+   "film": "elsinore-2026",
+   "title": "Elsinore",
+   "venueId": "avalon",
+   "venue": "Avalon Theatre",
+   "date": "2026-12-16",
+   "time": "11:15",
+   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=673943~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
+   "infoLink": "https://www.theavalon.org/films/elsinore"
+  },
+  {
+   "film": "fatherland-2026",
+   "title": "Fatherland",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2026-12-16",
+   "time": "12:15",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005712",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005712?referenceScheme=HeadOffice&allowPlaceHolder=true",
+   "note": "2027 Oscar® Selection, Poland"
+  },
+  {
+   "film": "wild-horse-nine-2026",
+   "title": "Wild Horse Nine",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2026-12-16",
+   "time": "12:20",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005767",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005767?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "minotaur-2026",
+   "title": "Minotaur",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2026-12-16",
+   "time": "12:30",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005794",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005794?referenceScheme=HeadOffice&allowPlaceHolder=true",
+   "series": "New Releases",
+   "note": "Special Presentation | 2027 Oscar® Selection, France"
+  },
+  {
    "film": "minotaur-2026",
    "title": "Minotaur",
    "venueId": "angelika",
@@ -4027,6 +4603,59 @@
    "time": "13:15",
    "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/ink",
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/30161-oj.jpg"
+  },
+  {
+   "film": "wild-horse-nine-2026",
+   "title": "Wild Horse Nine",
+   "venueId": "avalon",
+   "venue": "Avalon Theatre",
+   "date": "2026-12-16",
+   "time": "13:35",
+   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=674086~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
+   "infoLink": "https://www.theavalon.org/films/wild-horse-nine"
+  },
+  {
+   "film": "elsinore-2026",
+   "title": "Elsinore",
+   "venueId": "avalon",
+   "venue": "Avalon Theatre",
+   "date": "2026-12-16",
+   "time": "14:00",
+   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=673944~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
+   "infoLink": "https://www.theavalon.org/films/elsinore"
+  },
+  {
+   "film": "wild-horse-nine-2026",
+   "title": "Wild Horse Nine",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2026-12-16",
+   "time": "14:10",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005767",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005767?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "fatherland-2026",
+   "title": "Fatherland",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2026-12-16",
+   "time": "14:45",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005712",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005712?referenceScheme=HeadOffice&allowPlaceHolder=true",
+   "note": "2027 Oscar® Selection, Poland"
+  },
+  {
+   "film": "minotaur-2026",
+   "title": "Minotaur",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2026-12-16",
+   "time": "15:20",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005794",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005794?referenceScheme=HeadOffice&allowPlaceHolder=true",
+   "series": "New Releases",
+   "note": "Special Presentation | 2027 Oscar® Selection, France"
   },
   {
    "film": "club-kid-2026",
@@ -4060,6 +4689,16 @@
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/30161-oj.jpg"
   },
   {
+   "film": "wild-horse-nine-2026",
+   "title": "Wild Horse Nine",
+   "venueId": "avalon",
+   "venue": "Avalon Theatre",
+   "date": "2026-12-16",
+   "time": "16:15",
+   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=674087~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
+   "infoLink": "https://www.theavalon.org/films/wild-horse-nine"
+  },
+  {
    "film": "if-pigeons-turned-to-gold-2026",
    "title": "If Pigeons Turned to Gold",
    "venueId": "afi",
@@ -4079,6 +4718,28 @@
    "time": "16:40",
    "ticketLink": "https://silver.afi.com/movies/detail/0100005801",
    "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005801?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "elsinore-2026",
+   "title": "Elsinore",
+   "venueId": "avalon",
+   "venue": "Avalon Theatre",
+   "date": "2026-12-16",
+   "time": "16:45",
+   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=673945~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
+   "infoLink": "https://www.theavalon.org/films/elsinore"
+  },
+  {
+   "film": "minotaur-2026",
+   "title": "Minotaur",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2026-12-16",
+   "time": "18:15",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005794",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005794?referenceScheme=HeadOffice&allowPlaceHolder=true",
+   "series": "New Releases",
+   "note": "Special Presentation | 2027 Oscar® Selection, France"
   },
   {
    "film": "la-bola-negra-2026",
@@ -4145,6 +4806,16 @@
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/30161-oj.jpg"
   },
   {
+   "film": "elsinore-2026",
+   "title": "Elsinore",
+   "venueId": "avalon",
+   "venue": "Avalon Theatre",
+   "date": "2026-12-16",
+   "time": "19:30",
+   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=673946~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
+   "infoLink": "https://www.theavalon.org/films/elsinore"
+  },
+  {
    "film": "case-137-2025",
    "title": "Case 137",
    "venueId": "avalon",
@@ -4164,6 +4835,18 @@
    "ticketLink": "https://silver.afi.com/movies/detail/0100005818",
    "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005818?referenceScheme=HeadOffice&allowPlaceHolder=true",
    "note": "Post-screening reception sponsored by the Embassy of Spain on Dec. 11"
+  },
+  {
+   "film": "minotaur-2026",
+   "title": "Minotaur",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2026-12-16",
+   "time": "21:05",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005794",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005794?referenceScheme=HeadOffice&allowPlaceHolder=true",
+   "series": "New Releases",
+   "note": "Special Presentation | 2027 Oscar® Selection, France"
   },
   {
    "film": "le-faux-soir-2026",
@@ -4197,6 +4880,39 @@
    "infoLink": "https://www.theavalon.org/films/elsinore"
   },
   {
+   "film": "wild-horse-nine-2026",
+   "title": "Wild Horse Nine",
+   "venueId": "avalon",
+   "venue": "Avalon Theatre",
+   "date": "2026-12-17",
+   "time": "11:00",
+   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=674085~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
+   "infoLink": "https://www.theavalon.org/films/wild-horse-nine"
+  },
+  {
+   "film": "fatherland-2026",
+   "title": "Fatherland",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2026-12-17",
+   "time": "12:15",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005712",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005712?referenceScheme=HeadOffice&allowPlaceHolder=true",
+   "note": "2027 Oscar® Selection, Poland"
+  },
+  {
+   "film": "minotaur-2026",
+   "title": "Minotaur",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2026-12-17",
+   "time": "12:40",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005794",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005794?referenceScheme=HeadOffice&allowPlaceHolder=true",
+   "series": "New Releases",
+   "note": "Special Presentation | 2027 Oscar® Selection, France"
+  },
+  {
    "film": "ink-2026",
    "title": "Ink",
    "venueId": "angelika",
@@ -4205,6 +4921,16 @@
    "time": "13:15",
    "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/ink",
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/30161-oj.jpg"
+  },
+  {
+   "film": "wild-horse-nine-2026",
+   "title": "Wild Horse Nine",
+   "venueId": "avalon",
+   "venue": "Avalon Theatre",
+   "date": "2026-12-17",
+   "time": "13:35",
+   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=674088~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
+   "infoLink": "https://www.theavalon.org/films/wild-horse-nine"
   },
   {
    "film": "dune-part-three-2026",
@@ -4217,6 +4943,26 @@
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/27754-oj.jpg"
   },
   {
+   "film": "elsinore-2026",
+   "title": "Elsinore",
+   "venueId": "avalon",
+   "venue": "Avalon Theatre",
+   "date": "2026-12-17",
+   "time": "14:00",
+   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=673947~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
+   "infoLink": "https://www.theavalon.org/films/elsinore"
+  },
+  {
+   "film": "wild-horse-nine-2026",
+   "title": "Wild Horse Nine",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2026-12-17",
+   "time": "14:10",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005767",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005767?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
    "film": "avengers-doomsday-2026",
    "title": "Avengers: Doomsday",
    "venueId": "angelika",
@@ -4227,6 +4973,17 @@
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
   },
   {
+   "film": "fatherland-2026",
+   "title": "Fatherland",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2026-12-17",
+   "time": "14:30",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005712",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005712?referenceScheme=HeadOffice&allowPlaceHolder=true",
+   "note": "2027 Oscar® Selection, Poland"
+  },
+  {
    "film": "avengers-doomsday-2026",
    "title": "Avengers: Doomsday",
    "venueId": "landmark",
@@ -4234,6 +4991,18 @@
    "date": "2026-12-17",
    "time": "15:30",
    "ticketLink": "https://www.landmarktheatres.com/showtimes/"
+  },
+  {
+   "film": "minotaur-2026",
+   "title": "Minotaur",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2026-12-17",
+   "time": "15:40",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005794",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005794?referenceScheme=HeadOffice&allowPlaceHolder=true",
+   "series": "New Releases",
+   "note": "Special Presentation | 2027 Oscar® Selection, France"
   },
   {
    "film": "dune-part-three-2026",
@@ -4255,6 +5024,16 @@
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/30161-oj.jpg"
   },
   {
+   "film": "wild-horse-nine-2026",
+   "title": "Wild Horse Nine",
+   "venueId": "avalon",
+   "venue": "Avalon Theatre",
+   "date": "2026-12-17",
+   "time": "16:15",
+   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=674089~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
+   "infoLink": "https://www.theavalon.org/films/wild-horse-nine"
+  },
+  {
    "film": "ill-be-gone-in-june-2026",
    "title": "I'll Be Gone in June",
    "venueId": "afi",
@@ -4272,6 +5051,16 @@
    "date": "2026-12-17",
    "time": "16:30",
    "ticketLink": "https://www.landmarktheatres.com/showtimes/"
+  },
+  {
+   "film": "elsinore-2026",
+   "title": "Elsinore",
+   "venueId": "avalon",
+   "venue": "Avalon Theatre",
+   "date": "2026-12-17",
+   "time": "16:45",
+   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=673960~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
+   "infoLink": "https://www.theavalon.org/films/elsinore"
   },
   {
    "film": "loneliest-man-in-town-2026",
@@ -4333,6 +5122,16 @@
    "venuePoster": "https://themiracletheatre.com/wp-content/uploads/2026/11/white-christmas-11.jpg"
   },
   {
+   "film": "wild-horse-nine-2026",
+   "title": "Wild Horse Nine",
+   "venueId": "avalon",
+   "venue": "Avalon Theatre",
+   "date": "2026-12-17",
+   "time": "19:00",
+   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=674090~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
+   "infoLink": "https://www.theavalon.org/films/wild-horse-nine"
+  },
+  {
    "film": "zejtune-2026",
    "title": "Zejtune",
    "venueId": "afi",
@@ -4372,6 +5171,16 @@
    "ticketLink": "https://silver.afi.com/movies/detail/0100005655",
    "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005655?referenceScheme=HeadOffice&allowPlaceHolder=true",
    "note": "70mm"
+  },
+  {
+   "film": "elsinore-2026",
+   "title": "Elsinore",
+   "venueId": "avalon",
+   "venue": "Avalon Theatre",
+   "date": "2026-12-17",
+   "time": "19:30",
+   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=673961~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
+   "infoLink": "https://www.theavalon.org/films/elsinore"
   },
   {
    "film": "avengers-doomsday-2026",
@@ -7630,16 +8439,6 @@
    "date": "2027-02-09",
    "time": "10:30",
    "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=671890~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/renoir-love"
-  },
-  {
-   "film": "renoir-and-love-2027",
-   "title": "Renoir & Love",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2027-02-14",
-   "time": "10:30",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=671892~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
    "infoLink": "https://www.theavalon.org/films/renoir-love"
   }
  ]
