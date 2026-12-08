@@ -832,7 +832,7 @@
   }
  },
  "christmas-carol-aka-scrooge|1951": {
-  "at": "2026-12-03",
+  "at": "2026-12-08",
   "q": "A Christmas Carol A.k.a. Scrooge",
   "sig": "1951|Brian Desmond Hurst||",
   "data": null
@@ -1469,7 +1469,7 @@
   }
  },
  "fanny-and-alexander-theatrical-version|1982": {
-  "at": "2026-12-03",
+  "at": "2026-12-08",
   "q": "Fanny and Alexander: Theatrical Version",
   "sig": "1982|Ingmar Bergman||",
   "data": null
@@ -2472,6 +2472,24 @@
    "overview": "Khaled Jarrar followed Palestinians for over four years on their nerve-racking search for openings in the wall at the heavily militarized Qalandia checkpoint in the West Bank.",
    "genres": [
     "Documentary"
+   ]
+  }
+ },
+ "ink|": {
+  "at": "2026-12-08",
+  "q": "Ink",
+  "sig": "|Danny Boyle||",
+  "data": {
+   "tmdbId": 1532610,
+   "title": "Ink",
+   "year": 2026,
+   "poster": "https://image.tmdb.org/t/p/w342/aZECpoGsveEXtxogaz0GMiyVB6n.jpg",
+   "director": "Danny Boyle",
+   "runtime": 116,
+   "overview": "After buying a struggling British tabloid in 1969, mogul Rupert Murdoch and editor Larry Lamb band together a group of misfits and visionaries to reshape the image of the news industry as we know it.",
+   "genres": [
+    "Drama",
+    "History"
    ]
   }
  },
@@ -4178,7 +4196,7 @@
   }
  },
  "rex-a-dinosaurs-story-mickeys-christmas-carol|1993": {
-  "at": "2026-12-03",
+  "at": "2026-12-08",
   "q": "Rex: A Dinosaur's Story + Mickey's Christmas Carol",
   "sig": "1993|Haruki Kadokawa||",
   "data": null
@@ -5262,6 +5280,25 @@
    ]
   }
  },
+ "white-christmas|": {
+  "at": "2026-12-08",
+  "q": "White Christmas",
+  "sig": "||tt0047673|",
+  "data": {
+   "tmdbId": 13368,
+   "title": "White Christmas",
+   "year": 1954,
+   "poster": "https://image.tmdb.org/t/p/w342/A5kBQsHKbIptxJyELEpHQJROCRj.jpg",
+   "director": "Michael Curtiz",
+   "runtime": 120,
+   "overview": "Two talented song-and-dance men team up after the war to become one of the hottest acts in show business. In time they befriend and become romantically involved with the beautiful Haynes sisters who comprise a sister act.",
+   "genres": [
+    "Comedy",
+    "Music",
+    "Romance"
+   ]
+  }
+ },
  "white-christmas|1954": {
   "at": "2026-12-07",
   "q": "White Christmas",
@@ -5426,9 +5463,9 @@
   }
  },
  "wild-horse-nine|2026": {
-  "at": "2026-12-07",
+  "at": "2026-12-08",
   "q": "Wild Horse Nine",
-  "sig": "2026|Martin McDonagh||",
+  "sig": "2026|Martin McDonagh|tt15799564|",
   "data": {
    "tmdbId": 891621,
    "title": "Wild Horse Nine",
