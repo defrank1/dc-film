@@ -338,9 +338,9 @@
   }
  },
  "being-heumann|": {
-  "at": "2026-11-11",
+  "at": "2026-12-09",
   "q": "Being Heumann",
-  "sig": "|Siân Heder||",
+  "sig": "||tt15095848|",
   "data": {
    "tmdbId": 1050981,
    "title": "Being Heumann",
@@ -1616,6 +1616,25 @@
    ]
   }
  },
+ "further-mis-adventures-of-cliff-booth|": {
+  "at": "2026-12-09",
+  "q": "The Further Mis-adventures of Cliff Booth",
+  "sig": "|||",
+  "data": {
+   "tmdbId": 1457866,
+   "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+   "year": 2026,
+   "poster": "https://image.tmdb.org/t/p/w342/thX8Rs7nfgmPHfCgjoFuRovy49l.jpg",
+   "director": "David Fincher",
+   "runtime": 141,
+   "overview": "Eight years after the events of Once Upon a Time in... Hollywood, Cliff Booth returns to a changing Los Angeles. Now working as a fixer in the shadows of the Hollywood studio system, Cliff finds himself entangled in a dangerous web of secrets, crimes and betrayals that will test everything he knows about loyalty and survival.",
+   "genres": [
+    "Thriller",
+    "Crime",
+    "Comedy"
+   ]
+  }
+ },
  "garden|1990": {
   "at": "2026-11-11",
   "q": "The Garden",
@@ -2206,7 +2225,7 @@
   }
  },
  "hundreds-of-beavers-a-northwoods-christmas|2022": {
-  "at": "2026-12-04",
+  "at": "2026-12-09",
   "q": "Hundreds of Beavers: A Northwoods Christmas",
   "sig": "2022|Mike Cheslik||",
   "data": null
@@ -2724,6 +2743,24 @@
    "overview": "Socialite Letty Lynton is returning to New York, abandoning one-time lover Emile Renaul in South America, when she strikes up a shipboard romance with Jerry Darrow. Renault is waiting for her in New York and will not leave her alone, so she poisons him. When detectives take her to the D.A.'s office, Jerry cooks up an alibi.",
    "genres": [
     "Drama"
+   ]
+  }
+ },
+ "little-thief|": {
+  "at": "2026-12-09",
+  "q": "Little Thief",
+  "sig": "||tt39369310|",
+  "data": {
+   "tmdbId": 1620912,
+   "title": "Little Thief",
+   "year": 2026,
+   "poster": "https://image.tmdb.org/t/p/w342/lQJjlLTgyNHK2dmKjly2GqfYBzj.jpg",
+   "director": "Ondřej Hudeček",
+   "runtime": 118,
+   "overview": "Lupyn returns from prison during the pandemic and plans another job. A local mob boss and a corrupt police lieutenant try to uncover who is disrupting their territory and profit from the situation.",
+   "genres": [
+    "Crime",
+    "Comedy"
    ]
   }
  },
