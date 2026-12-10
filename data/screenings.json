@@ -1,21 +1,8 @@
 {
- "lastUpdated": "2026-12-10T03:05:02.642Z",
+ "lastUpdated": "2026-12-10T22:48:05.182Z",
  "films": {
   "5-secret-movie-12-14-26": {
    "title": "$5 Secret Movie 12/14/26"
-  },
-  "adult-supervision-2026": {
-   "title": "Adult Supervision",
-   "year": 2026,
-   "director": "Alex Schulman",
-   "runtime": 108,
-   "poster": "https://image.tmdb.org/t/p/w342/rBR8DmaMqRcxv6Ewgg6rwczV8EY.jpg",
-   "overview": "Three fathers accompany their teenage daughters on a school trip to a remote island. What begins as a peaceful getaway soon turns into a series of unexpected problems. Each father has a different approach to parenting, influenced by his own past experiences, and their conflicting views create tension among them. As the situation becomes increasingly difficult to control, memories of their past…",
-   "genres": [
-    "Drama",
-    "Thriller"
-   ],
-   "tmdbId": 1461432
   },
   "all-of-a-sudden-2026": {
    "title": "All of a Sudden",
@@ -43,19 +30,6 @@
    ],
    "tmdbId": 9087,
    "rep": true
-  },
-  "aontas-2025": {
-   "title": "Aontas",
-   "year": 2025,
-   "director": "Damian McCann",
-   "runtime": 92,
-   "poster": "https://image.tmdb.org/t/p/w342/qmP75nlRXg5tyUG0Uf1FXQT4FRM.jpg",
-   "overview": "Three unlikely women rob a rural Irish Credit Union. A backwards chronology unravels what went wrong.",
-   "genres": [
-    "Thriller",
-    "Crime"
-   ],
-   "tmdbId": 1423035
   },
   "apartment-1960": {
    "title": "The Apartment",
@@ -170,20 +144,6 @@
     "Mystery"
    ],
    "tmdbId": 1251608
-  },
-  "broken-vein-2025": {
-   "title": "Broken Vein",
-   "year": 2025,
-   "director": "Yannis Economides",
-   "runtime": 127,
-   "poster": "https://image.tmdb.org/t/p/w342/kCQ0lU1xShRaajnTncPIYi0qOr1.jpg",
-   "overview": "Thomas Alexopoulos is a businessman drowning in debt, watching the walls close in around him. Cornered by a threatening loan shark and with only a few days left to save his home, he sets a seemingly flawless plan in motion.",
-   "genres": [
-    "Drama",
-    "Crime",
-    "Thriller"
-   ],
-   "tmdbId": 1324836
   },
   "burgundy-2026": {
    "title": "Burgundy",
@@ -305,13 +265,6 @@
    ],
    "tmdbId": 46919,
    "rep": true
-  },
-  "de-gaulle-part-two-liberte-2026": {
-   "title": "De Gaulle - Part Two: Liberté",
-   "year": 2026,
-   "director": "Antonin Baudry",
-   "runtime": 159,
-   "poster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005789?referenceScheme=HeadOffice&allowPlaceHolder=true"
   },
   "deep-red-1975": {
    "title": "Deep Red",
@@ -521,19 +474,6 @@
    "tmdbId": 360920,
    "rep": true
   },
-  "ground-floor-2026": {
-   "title": "Ground Floor",
-   "year": 2026,
-   "director": "Gábor Reisz",
-   "runtime": 108,
-   "poster": "https://image.tmdb.org/t/p/w342/8cfq6dabwO5BKL8TToMbRGAlQ96.jpg",
-   "overview": "On the eve of departure for the summer holiday with his wife Vera, Kristóf unexpectedly discovers black mold on the wall behind their closet. Overwhelmed with the situation and convinced it is caused by a water leak somewhere in the building, he begins knocking on his neighbours' doors in search of its origin. What seems like a simple maintenance issue soon spirals into a tragicomic housing…",
-   "genres": [
-    "Comedy",
-    "Drama"
-   ],
-   "tmdbId": 1735997
-  },
   "growth-of-the-soil-2026": {
    "title": "Growth of the Soil",
    "year": 2026,
@@ -586,20 +526,6 @@
     "History"
    ],
    "tmdbId": 1447885
-  },
-  "holdovers-2023": {
-   "title": "The Holdovers",
-   "year": 2023,
-   "director": "Alexander Payne",
-   "runtime": 133,
-   "poster": "https://image.tmdb.org/t/p/w342/VHSzNBTwxV8vh7wylo7O9CLdac.jpg",
-   "overview": "A curmudgeonly instructor at a New England prep school is forced to remain on campus during Christmas break to babysit the handful of students with nowhere to go. Eventually, he forms an unlikely bond with one of them — a damaged, brainy troublemaker — and with the school’s head cook, who has just lost a son in Vietnam.",
-   "genres": [
-    "Drama",
-    "Comedy"
-   ],
-   "tmdbId": 840430,
-   "rep": true
   },
   "home-alone-1990": {
    "title": "Home Alone",
@@ -703,9 +629,6 @@
    ],
    "tmdbId": 8321,
    "rep": true
-  },
-  "in-waves": {
-   "title": "In Waves"
   },
   "infiltrators-2012": {
    "title": "Infiltrators",
@@ -1251,21 +1174,6 @@
    "tmdbId": 308084,
    "rep": true
   },
-  "tokyo-godfathers-2003": {
-   "title": "Tokyo Godfathers",
-   "year": 2003,
-   "director": "Satoshi Kon",
-   "runtime": 92,
-   "poster": "https://image.tmdb.org/t/p/w342/sPC66btzQlzuRdPKiSDYZ5Hvxgc.jpg",
-   "overview": "On Christmas Eve, three homeless people living on the streets of Tokyo discover a newborn baby among the trash and set out to find its parents.",
-   "genres": [
-    "Animation",
-    "Drama",
-    "Comedy"
-   ],
-   "tmdbId": 13398,
-   "rep": true
-  },
   "too-many-beasts-2026": {
    "title": "Too Many Beasts",
    "year": 2026,
@@ -1389,9 +1297,9 @@
   "you-can-see-everything-2026": {
    "title": "You Can See Everything",
    "year": 2026,
-   "director": "Nathan Fielder and Lance Oppenheim",
-   "runtime": 174,
-   "poster": "https://image.tmdb.org/t/p/w342/mVh3qkw2NUFxWWyF0G1hg2Wh0K5.jpg",
+   "director": "Nathan Fielder, Lance Oppenheim",
+   "runtime": 175,
+   "poster": "https://image.tmdb.org/t/p/w342/1CfIdJEAm3m1bgZ0jgjmZRxiCi5.jpg",
    "overview": "Thirty-four days before she's sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss.",
    "genres": [
     "Documentary"
@@ -1412,297 +1320,6 @@
   }
  },
  "screenings": [
-  {
-   "film": "broken-vein-2025",
-   "title": "Broken Vein",
-   "venueId": "afi",
-   "venue": "AFI Silver Theatre",
-   "date": "2026-12-09",
-   "time": "21:15",
-   "ticketLink": "https://silver.afi.com/movies/detail/0100005802",
-   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005802?referenceScheme=HeadOffice&allowPlaceHolder=true",
-   "note": "2027 Oscar® Selection, Greece"
-  },
-  {
-   "film": "adult-supervision-2026",
-   "title": "Adult Supervision",
-   "venueId": "afi",
-   "venue": "AFI Silver Theatre",
-   "date": "2026-12-09",
-   "time": "21:20",
-   "ticketLink": "https://silver.afi.com/movies/detail/0100005821",
-   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005821?referenceScheme=HeadOffice&allowPlaceHolder=true"
-  },
-  {
-   "film": "wild-horse-nine-2026",
-   "title": "Wild Horse Nine",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2026-12-10",
-   "time": "11:00",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=672709~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/wild-horse-nine"
-  },
-  {
-   "film": "elsinore-2026",
-   "title": "Elsinore",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2026-12-10",
-   "time": "11:30",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=672698~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/elsinore"
-  },
-  {
-   "film": "fatherland-2026",
-   "title": "Fatherland",
-   "venueId": "afi",
-   "venue": "AFI Silver Theatre",
-   "date": "2026-12-10",
-   "time": "11:40",
-   "ticketLink": "https://silver.afi.com/movies/detail/0100005712",
-   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005712?referenceScheme=HeadOffice&allowPlaceHolder=true",
-   "note": "2027 Oscar® Selection, Poland"
-  },
-  {
-   "film": "ray-gunn-2026",
-   "title": "Ray Gunn",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
-   "date": "2026-12-10",
-   "time": "12:00",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/ray-gunn",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/30156-oj.jpg"
-  },
-  {
-   "film": "club-kid-2026",
-   "title": "Club Kid",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
-   "date": "2026-12-10",
-   "time": "12:15",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/club-kid",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/29379-oj.jpg"
-  },
-  {
-   "film": "la-bola-negra-2026",
-   "title": "La Bola Negra",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
-   "date": "2026-12-10",
-   "time": "12:30",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/la-bola-negra",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/28390-oj.jpg",
-   "note": "English subtitles"
-  },
-  {
-   "film": "minotaur-2026",
-   "title": "Minotaur",
-   "venueId": "afi",
-   "venue": "AFI Silver Theatre",
-   "date": "2026-12-10",
-   "time": "12:30",
-   "ticketLink": "https://silver.afi.com/movies/detail/0100005794",
-   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005794?referenceScheme=HeadOffice&allowPlaceHolder=true",
-   "series": "New Releases",
-   "note": "Special Presentation | 2027 Oscar® Selection, France"
-  },
-  {
-   "film": "de-gaulle-part-two-liberte-2026",
-   "title": "De Gaulle - Part Two: Liberté",
-   "venueId": "afi",
-   "venue": "AFI Silver Theatre",
-   "date": "2026-12-10",
-   "time": "13:30",
-   "ticketLink": "https://silver.afi.com/movies/detail/0100005789"
-  },
-  {
-   "film": "american-president-1995",
-   "title": "The American President",
-   "venueId": "4eye",
-   "venue": "4EYE Film Center",
-   "date": "2026-12-10",
-   "time": "13:30",
-   "ticketLink": "https://4eyefilmcenter.org/now-playing/#day-2026-12-10",
-   "venuePoster": "https://4eyefilmcenter.org/wp-content/uploads/event-posters/88b9b354761dc1a30a1095a0577a2f0c-small.jpg"
-  },
-  {
-   "film": "wild-horse-nine-2026",
-   "title": "Wild Horse Nine",
-   "venueId": "afi",
-   "venue": "AFI Silver Theatre",
-   "date": "2026-12-10",
-   "time": "13:30",
-   "ticketLink": "https://silver.afi.com/movies/detail/0100005767",
-   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005767?referenceScheme=HeadOffice&allowPlaceHolder=true"
-  },
-  {
-   "film": "wild-horse-nine-2026",
-   "title": "Wild Horse Nine",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2026-12-10",
-   "time": "13:35",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=672712~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/wild-horse-nine"
-  },
-  {
-   "film": "elsinore-2026",
-   "title": "Elsinore",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2026-12-10",
-   "time": "14:00",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=672701~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/elsinore"
-  },
-  {
-   "film": "ray-gunn-2026",
-   "title": "Ray Gunn",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
-   "date": "2026-12-10",
-   "time": "14:35",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/ray-gunn",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/30156-oj.jpg"
-  },
-  {
-   "film": "ray-gunn-2026",
-   "title": "Ray Gunn",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-10",
-   "time": "15:00",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "you-can-see-everything-2026",
-   "title": "You Can See Everything",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
-   "date": "2026-12-10",
-   "time": "15:00",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/you-can-see-everything",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/28649-oj.jpg"
-  },
-  {
-   "film": "minotaur-2026",
-   "title": "Minotaur",
-   "venueId": "afi",
-   "venue": "AFI Silver Theatre",
-   "date": "2026-12-10",
-   "time": "15:20",
-   "ticketLink": "https://silver.afi.com/movies/detail/0100005794",
-   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005794?referenceScheme=HeadOffice&allowPlaceHolder=true",
-   "series": "New Releases",
-   "note": "Special Presentation | 2027 Oscar® Selection, France"
-  },
-  {
-   "film": "in-waves",
-   "title": "In Waves",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-10",
-   "time": "15:30",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "la-bola-negra-2026",
-   "title": "La Bola Negra",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-10",
-   "time": "15:50",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "la-bola-negra-2026",
-   "title": "La Bola Negra",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
-   "date": "2026-12-10",
-   "time": "16:00",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/la-bola-negra",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/28390-oj.jpg",
-   "note": "English subtitles"
-  },
-  {
-   "film": "hunger-games-sunrise-on-the-reaping-2026",
-   "title": "The Hunger Games: Sunrise on the Reaping",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-10",
-   "time": "16:00",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "club-kid-2026",
-   "title": "Club Kid",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-10",
-   "time": "16:10",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "ground-floor-2026",
-   "title": "Ground Floor",
-   "venueId": "afi",
-   "venue": "AFI Silver Theatre",
-   "date": "2026-12-10",
-   "time": "16:10",
-   "ticketLink": "https://silver.afi.com/movies/detail/0100005803",
-   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005803?referenceScheme=HeadOffice&allowPlaceHolder=true"
-  },
-  {
-   "film": "wild-horse-nine-2026",
-   "title": "Wild Horse Nine",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2026-12-10",
-   "time": "16:15",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=672715~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/wild-horse-nine"
-  },
-  {
-   "film": "wild-horse-nine-2026",
-   "title": "Wild Horse Nine",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-10",
-   "time": "16:30",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "aontas-2025",
-   "title": "Aontas",
-   "venueId": "afi",
-   "venue": "AFI Silver Theatre",
-   "date": "2026-12-10",
-   "time": "16:45",
-   "ticketLink": "https://silver.afi.com/movies/detail/0100005427",
-   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005427?referenceScheme=HeadOffice&allowPlaceHolder=true"
-  },
-  {
-   "film": "elsinore-2026",
-   "title": "Elsinore",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2026-12-10",
-   "time": "16:45",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=672704~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/elsinore"
-  },
-  {
-   "film": "ray-gunn-2026",
-   "title": "Ray Gunn",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
-   "date": "2026-12-10",
-   "time": "17:10",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/ray-gunn",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/30156-oj.jpg"
-  },
   {
    "film": "ray-gunn-2026",
    "title": "Ray Gunn",
@@ -1756,15 +1373,14 @@
    "note": "Special Presentation | 2027 Oscar® Selection, Germany"
   },
   {
-   "film": "tokyo-godfathers-2003",
-   "title": "Tokyo Godfathers",
-   "venueId": "suns",
-   "venue": "Suns Cinema",
+   "film": "american-president-1995",
+   "title": "The American President",
+   "venueId": "4eye",
+   "venue": "4EYE Film Center",
    "date": "2026-12-10",
    "time": "19:00",
-   "ticketLink": "https://sunscinema.com/movies/tokyo-godfathers/",
-   "venuePoster": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/197/2024/11/25121525/sPC66btzQlzuRdPKiSDYZ5Hvxgc-scaled.jpg",
-   "soldOut": true
+   "ticketLink": "https://patron.4eyefilmcenter.org/ticketing/4eye/d77b358f-95a6-4dec-a3b5-3397ee4bc8ab",
+   "venuePoster": "https://4eyefilmcenter.org/wp-content/uploads/event-posters/88b9b354761dc1a30a1095a0577a2f0c-small.jpg"
   },
   {
    "film": "wild-horse-nine-2026",
@@ -1872,17 +1488,6 @@
    "ticketLink": "https://silver.afi.com/movies/detail/0100005817",
    "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005817?referenceScheme=HeadOffice&allowPlaceHolder=true",
    "note": "2027 Oscar® Selection, Slovenia"
-  },
-  {
-   "film": "holdovers-2023",
-   "title": "The Holdovers",
-   "venueId": "suns",
-   "venue": "Suns Cinema",
-   "date": "2026-12-10",
-   "time": "21:20",
-   "ticketLink": "https://sunscinema.com/movies/the-holdovers/",
-   "venuePoster": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/197/2026/11/27115652/VHSzNBTwxV8vh7wylo7O9CLdac-scaled.jpg",
-   "soldOut": true
   },
   {
    "film": "ivan-and-hadoum-2026",
@@ -7710,9 +7315,9 @@
    "venue": "Suns Cinema",
    "date": "2026-12-29",
    "time": "21:30",
-   "ticketLink": "https://sunscinema.com/purchase/444209/",
-   "infoLink": "https://sunscinema.com/movies/the-apartment/",
-   "venuePoster": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/197/2021/06/27214907/rwYVl3kjD70nAyhlYXjl27bwFRx.jpg"
+   "ticketLink": "https://sunscinema.com/movies/the-apartment/",
+   "venuePoster": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/197/2021/06/27214907/rwYVl3kjD70nAyhlYXjl27bwFRx.jpg",
+   "soldOut": true
   },
   {
    "film": "avengers-doomsday-2026",
