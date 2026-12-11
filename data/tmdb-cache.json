@@ -862,7 +862,7 @@
   }
  },
  "cine-concert-berlin-symphony-of-a-great-city|": {
-  "at": "2026-12-06",
+  "at": "2026-12-11",
   "q": "Cine-concert: Berlin, Symphony of a Great City",
   "sig": "|||",
   "data": null
@@ -1936,7 +1936,7 @@
   }
  },
  "guy-maddins-careful|": {
-  "at": "2026-12-06",
+  "at": "2026-12-11",
   "q": "Guy Maddin's Careful",
   "sig": "|||",
   "data": null
@@ -2048,6 +2048,24 @@
    "genres": [
     "Drama",
     "Romance"
+   ]
+  }
+ },
+ "holdovers|": {
+  "at": "2026-12-11",
+  "q": "The Holdovers",
+  "sig": "|||",
+  "data": {
+   "tmdbId": 840430,
+   "title": "The Holdovers",
+   "year": 2023,
+   "poster": "https://image.tmdb.org/t/p/w342/VHSzNBTwxV8vh7wylo7O9CLdac.jpg",
+   "director": "Alexander Payne",
+   "runtime": 133,
+   "overview": "A curmudgeonly instructor at a New England prep school is forced to remain on campus during Christmas break to babysit the handful of students with nowhere to go. Eventually, he forms an unlikely bond with one of them — a damaged, brainy troublemaker — and with the school’s head cook, who has just lost a son in Vietnam.",
+   "genres": [
+    "Drama",
+    "Comedy"
    ]
   }
  },
@@ -3745,7 +3763,7 @@
   }
  },
  "peter-hutton-behind-the-camera-no-picnic|": {
-  "at": "2026-12-06",
+  "at": "2026-12-11",
   "q": "Peter Hutton Behind the Camera: No Picnic",
   "sig": "|||",
   "data": null

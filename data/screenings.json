@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-10T22:48:05.182Z",
+ "lastUpdated": "2026-12-11T15:09:24.483Z",
  "films": {
   "5-secret-movie-12-14-26": {
    "title": "$5 Secret Movie 12/14/26"
@@ -15,21 +15,6 @@
     "Drama"
    ],
    "tmdbId": 1476614
-  },
-  "american-president-1995": {
-   "title": "The American President",
-   "year": 1995,
-   "director": "Rob Reiner",
-   "runtime": 113,
-   "poster": "https://image.tmdb.org/t/p/w342/hudVVQa0jCspRPYGLJwUVsteKsk.jpg",
-   "overview": "Widowed U.S. president Andrew Shepherd, one of the world's most powerful men, can have anything he wants -- and what he covets most is Sydney Ellen Wade, a Washington lobbyist. But Shepherd's attempts at courting her spark wild rumors and decimate his approval ratings.",
-   "genres": [
-    "Drama",
-    "Romance",
-    "Comedy"
-   ],
-   "tmdbId": 9087,
-   "rep": true
   },
   "apartment-1960": {
    "title": "The Apartment",
@@ -364,18 +349,6 @@
    ],
    "tmdbId": 1599230
   },
-  "everytime-2026": {
-   "title": "Everytime",
-   "year": 2026,
-   "director": "Sandra Wollner",
-   "runtime": 124,
-   "poster": "https://image.tmdb.org/t/p/w342/lbZ7ltgw8xiKfCEXme8GO5HcV9z.jpg",
-   "overview": "A tragedy brings a mother, daughter, and teenage boy together. Struggling with blame and forgiveness, the unlikely trio take a trip to Tenerife for a family holiday that never happened. Under the glow of the sun, past and present quietly start to overlap.",
-   "genres": [
-    "Drama"
-   ],
-   "tmdbId": 1655419
-  },
   "fanny-and-alexander-theatrical-version-1982": {
    "title": "Fanny and Alexander: Theatrical Version",
    "year": 1982,
@@ -383,18 +356,6 @@
    "runtime": 188,
    "poster": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/197/2026/11/27130332/hINIehr41DPZ4jB0aKoymGJML4.jpg",
    "rep": true
-  },
-  "fantasy-2025": {
-   "title": "Fantasy",
-   "year": 2025,
-   "director": "Kukla",
-   "runtime": 98,
-   "poster": "https://image.tmdb.org/t/p/w342/7FNU7f4sShaoYJrYL3GtY622Xim.jpg",
-   "overview": "Mihrije, Sina, and Jasna are best friends in their early twenties who live in Slovenia. They are tomboys and refuse to conform to the conservative system they live in. Their world turns upside down when they meet Fantasy, a transgender woman. Together, they embark on a journey that explores the complexities of gender, desire, and self-discovery.",
-   "genres": [
-    "Drama"
-   ],
-   "tmdbId": 1318829
   },
   "fatherland-2026": {
    "title": "Fatherland",
@@ -474,18 +435,6 @@
    "tmdbId": 360920,
    "rep": true
   },
-  "growth-of-the-soil-2026": {
-   "title": "Growth of the Soil",
-   "year": 2026,
-   "director": "Hans Petter Moland",
-   "runtime": 159,
-   "poster": "https://image.tmdb.org/t/p/w342/5Gcdlpf1a3KMe0ANL1ZT8mKDOqj.jpg",
-   "overview": "It is late autumn. Isak fights to survive in the wilderness. One day, Inger appears over the mountain. Out of a meeting in need, love grows. In merciless nature, Isak and Inger fight to create a life together. With love as their driving force, they build the farm Sellanraa from nothing. When a dark secret comes to the surface, love is put to the test.",
-   "genres": [
-    "Drama"
-   ],
-   "tmdbId": 1729732
-  },
   "guest-2026": {
    "title": "The Guest",
    "year": 2026,
@@ -526,6 +475,20 @@
     "History"
    ],
    "tmdbId": 1447885
+  },
+  "holdovers-2023": {
+   "title": "The Holdovers",
+   "year": 2023,
+   "director": "Alexander Payne",
+   "runtime": 133,
+   "poster": "https://image.tmdb.org/t/p/w342/VHSzNBTwxV8vh7wylo7O9CLdac.jpg",
+   "overview": "A curmudgeonly instructor at a New England prep school is forced to remain on campus during Christmas break to babysit the handful of students with nowhere to go. Eventually, he forms an unlikely bond with one of them — a damaged, brainy troublemaker — and with the school’s head cook, who has just lost a son in Vietnam.",
+   "genres": [
+    "Drama",
+    "Comedy"
+   ],
+   "tmdbId": 840430,
+   "rep": true
   },
   "home-alone-1990": {
    "title": "Home Alone",
@@ -684,19 +647,6 @@
    ],
    "tmdbId": 1585,
    "rep": true
-  },
-  "ivan-and-hadoum-2026": {
-   "title": "Iván & Hadoum",
-   "year": 2026,
-   "director": "Ian de la Rosa",
-   "runtime": 100,
-   "poster": "https://image.tmdb.org/t/p/w342/9E0fCDOQxlo28jb0UZCxlilwfhk.jpg",
-   "overview": "Iván (33), a trans man, and Hadoum (30), a Spanish-Moroccan woman, fall in love at the industrial greenhouse they work in. While facing the opposition from their families and co-workers, Iván realizes he doesn’t need to be the man he is expected to be.",
-   "genres": [
-    "Drama",
-    "Romance"
-   ],
-   "tmdbId": 1514847
   },
   "la-bola-negra-2026": {
    "title": "La Bola Negra",
@@ -1320,185 +1270,6 @@
   }
  },
  "screenings": [
-  {
-   "film": "ray-gunn-2026",
-   "title": "Ray Gunn",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-10",
-   "time": "17:20",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "minotaur-2026",
-   "title": "Minotaur",
-   "venueId": "afi",
-   "venue": "AFI Silver Theatre",
-   "date": "2026-12-10",
-   "time": "18:20",
-   "ticketLink": "https://silver.afi.com/movies/detail/0100005794",
-   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005794?referenceScheme=HeadOffice&allowPlaceHolder=true",
-   "series": "New Releases",
-   "note": "Special Presentation | 2027 Oscar® Selection, France"
-  },
-  {
-   "film": "growth-of-the-soil-2026",
-   "title": "Growth of the Soil",
-   "venueId": "afi",
-   "venue": "AFI Silver Theatre",
-   "date": "2026-12-10",
-   "time": "18:30",
-   "ticketLink": "https://silver.afi.com/movies/detail/0100005823",
-   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005823?referenceScheme=HeadOffice&allowPlaceHolder=true",
-   "note": "2027 Oscar® Selection, Norway"
-  },
-  {
-   "film": "la-bola-negra-2026",
-   "title": "La Bola Negra",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-10",
-   "time": "18:30",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "everytime-2026",
-   "title": "Everytime",
-   "venueId": "afi",
-   "venue": "AFI Silver Theatre",
-   "date": "2026-12-10",
-   "time": "18:45",
-   "ticketLink": "https://silver.afi.com/movies/detail/0100005797",
-   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005797?referenceScheme=HeadOffice&allowPlaceHolder=true",
-   "note": "Special Presentation | 2027 Oscar® Selection, Germany"
-  },
-  {
-   "film": "american-president-1995",
-   "title": "The American President",
-   "venueId": "4eye",
-   "venue": "4EYE Film Center",
-   "date": "2026-12-10",
-   "time": "19:00",
-   "ticketLink": "https://patron.4eyefilmcenter.org/ticketing/4eye/d77b358f-95a6-4dec-a3b5-3397ee4bc8ab",
-   "venuePoster": "https://4eyefilmcenter.org/wp-content/uploads/event-posters/88b9b354761dc1a30a1095a0577a2f0c-small.jpg"
-  },
-  {
-   "film": "wild-horse-nine-2026",
-   "title": "Wild Horse Nine",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2026-12-10",
-   "time": "19:00",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=672717~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/wild-horse-nine"
-  },
-  {
-   "film": "you-can-see-everything-2026",
-   "title": "You Can See Everything",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-10",
-   "time": "19:00",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "hunger-games-sunrise-on-the-reaping-2026",
-   "title": "The Hunger Games: Sunrise on the Reaping",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-10",
-   "time": "19:10",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "la-bola-negra-2026",
-   "title": "La Bola Negra",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
-   "date": "2026-12-10",
-   "time": "19:15",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/la-bola-negra",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/28390-oj.jpg",
-   "note": "English subtitles"
-  },
-  {
-   "film": "club-kid-2026",
-   "title": "Club Kid",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-10",
-   "time": "19:20",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "elsinore-2026",
-   "title": "Elsinore",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2026-12-10",
-   "time": "19:30",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=672706~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/elsinore"
-  },
-  {
-   "film": "wild-horse-nine-2026",
-   "title": "Wild Horse Nine",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-10",
-   "time": "19:30",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "ink-2026",
-   "title": "Ink",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
-   "date": "2026-12-10",
-   "time": "19:50",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/ink",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/30161-oj.jpg"
-  },
-  {
-   "film": "ray-gunn-2026",
-   "title": "Ray Gunn",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-10",
-   "time": "19:50",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "wild-horse-nine-2026",
-   "title": "Wild Horse Nine",
-   "venueId": "afi",
-   "venue": "AFI Silver Theatre",
-   "date": "2026-12-10",
-   "time": "21:10",
-   "ticketLink": "https://silver.afi.com/movies/detail/0100005767",
-   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005767?referenceScheme=HeadOffice&allowPlaceHolder=true"
-  },
-  {
-   "film": "fantasy-2025",
-   "title": "Fantasy",
-   "venueId": "afi",
-   "venue": "AFI Silver Theatre",
-   "date": "2026-12-10",
-   "time": "21:20",
-   "ticketLink": "https://silver.afi.com/movies/detail/0100005817",
-   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005817?referenceScheme=HeadOffice&allowPlaceHolder=true",
-   "note": "2027 Oscar® Selection, Slovenia"
-  },
-  {
-   "film": "ivan-and-hadoum-2026",
-   "title": "Iván & Hadoum",
-   "venueId": "afi",
-   "venue": "AFI Silver Theatre",
-   "date": "2026-12-10",
-   "time": "21:35",
-   "ticketLink": "https://silver.afi.com/movies/detail/0100005819",
-   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005819?referenceScheme=HeadOffice&allowPlaceHolder=true"
-  },
   {
    "film": "wild-horse-nine-2026",
    "title": "Wild Horse Nine",
@@ -3108,7 +2879,8 @@
    "date": "2026-12-13",
    "time": "19:00",
    "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/ink",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/30161-oj.jpg"
+   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/30161-oj.jpg",
+   "note": "Open Captions"
   },
   {
    "film": "wild-horse-nine-2026",
@@ -3825,7 +3597,8 @@
    "date": "2026-12-15",
    "time": "16:15",
    "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/ink",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/30161-oj.jpg"
+   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/30161-oj.jpg",
+   "note": "Open Captions"
   },
   {
    "film": "wild-horse-nine-2026",
@@ -4043,8 +3816,8 @@
    "venue": "Suns Cinema",
    "date": "2026-12-15",
    "time": "21:40",
-   "ticketLink": "https://sunscinema.com/purchase/444171/",
-   "infoLink": "https://sunscinema.com/movies/tangerine/"
+   "ticketLink": "https://sunscinema.com/movies/tangerine/",
+   "soldOut": true
   },
   {
    "film": "wild-horse-nine-2026",
@@ -4128,7 +3901,8 @@
    "date": "2026-12-16",
    "time": "13:15",
    "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/ink",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/30161-oj.jpg"
+   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/30161-oj.jpg",
+   "note": "Open Captions"
   },
   {
    "film": "wild-horse-nine-2026",
@@ -4555,6 +4329,16 @@
    "time": "13:15",
    "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/ink",
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/30161-oj.jpg"
+  },
+  {
+   "film": "holdovers-2023",
+   "title": "The Holdovers",
+   "venueId": "4eye",
+   "venue": "4EYE Film Center",
+   "date": "2026-12-17",
+   "time": "13:30",
+   "ticketLink": "https://4eyefilmcenter.org/now-playing/#day-2026-12-17",
+   "venuePoster": "https://4eyefilmcenter.org/wp-content/uploads/event-posters/e39cedb1114c0d06f7f2d10c308e4267-small.jpg"
   },
   {
    "film": "wild-horse-nine-2026",
