@@ -1,48 +1,47 @@
 {
- "generatedAt": "2026-12-11T15:09:24.483Z",
+ "generatedAt": "2026-12-12T09:37:26.999Z",
  "venues": {
-  "suns": {
-   "status": "ok",
-   "count": 25,
-   "lastSuccess": "2026-12-11T15:08:51.581Z",
-   "seconds": 0.6
-  },
   "4eye": {
    "status": "ok",
    "count": 5,
-   "lastSuccess": "2026-12-11T15:08:51.944Z",
-   "seconds": 0.9
+   "lastSuccess": "2026-12-12T09:36:49.077Z",
+   "seconds": 0.6
+  },
+  "suns": {
+   "status": "ok",
+   "count": 24,
+   "lastSuccess": "2026-12-12T09:36:49.150Z",
+   "seconds": 0.6
   },
   "miracle": {
    "status": "ok",
    "count": 10,
-   "lastSuccess": "2026-12-11T15:08:53.483Z",
-   "seconds": 2.5
-  },
-  "loc": {
-   "status": "empty",
-   "count": 0,
-   "lastSuccess": "2026-12-11T15:08:53.491Z",
-   "seconds": 2.4,
-   "message": "no upcoming screenings listed"
+   "lastSuccess": "2026-12-12T09:36:52.196Z",
+   "seconds": 3.7
   },
   "afi": {
    "status": "ok",
-   "count": 158,
-   "lastSuccess": "2026-12-11T15:08:56.051Z",
-   "seconds": 5.2
+   "count": 163,
+   "lastSuccess": "2026-12-12T09:36:55.253Z",
+   "seconds": 6.8
+  },
+  "loc": {
+   "status": "error",
+   "count": 0,
+   "lastSuccess": "2026-12-11T15:08:53.491Z",
+   "message": "Request failed with status code 403"
   },
   "angelika": {
    "status": "ok",
-   "count": 232,
-   "lastSuccess": "2026-12-11T15:09:11.760Z",
-   "seconds": 20.7
+   "count": 221,
+   "lastSuccess": "2026-12-12T09:37:06.844Z",
+   "seconds": 18.3
   },
-  "avalon": {
+  "landmark": {
    "status": "ok",
-   "count": 66,
-   "lastSuccess": "2026-12-11T15:09:14.861Z",
-   "seconds": 23.8
+   "count": 129,
+   "lastSuccess": "2026-12-12T09:37:19.863Z",
+   "seconds": 31.3
   },
   "nga": {
    "status": "blocked",
@@ -51,11 +50,11 @@
    "message": "nga.gov kept showing its browser check instead of the calendar",
    "keptStale": true
   },
-  "landmark": {
+  "avalon": {
    "status": "ok",
-   "count": 149,
-   "lastSuccess": "2026-12-11T15:09:23.916Z",
-   "seconds": 32.8
+   "count": 58,
+   "lastSuccess": "2026-12-12T09:37:26.713Z",
+   "seconds": 38.2
   }
  }
 }
