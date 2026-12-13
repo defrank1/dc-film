@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-12T09:37:26.999Z",
+ "lastUpdated": "2026-12-13T04:29:21.271Z",
  "films": {
   "5-secret-movie-12-14-26": {
    "title": "$5 Secret Movie 12/14/26"
@@ -708,20 +708,6 @@
    ],
    "tmdbId": 1426957
   },
-  "lost-wolves-of-yellowstone-2024": {
-   "title": "Lost Wolves of Yellowstone",
-   "year": 2024,
-   "director": "Thomas Winston",
-   "runtime": 90,
-   "poster": "https://image.tmdb.org/t/p/w342/lM983GPSFdNF9FUP2q3cDj23cvj.jpg",
-   "still": "https://www.theavalon.org/wp-content/uploads/2026/10/LWOYfeaturedWEB-300x169.jpg",
-   "overview": "Once on the brink of extinction in the American West, the gray wolf’s comeback is astonishing, an incredible true story with many heroes, and one crucial heroine.",
-   "genres": [
-    "Documentary"
-   ],
-   "tmdbId": 1356077,
-   "rep": true
-  },
   "low-lies-the-land-2026": {
    "title": "Low Lies the Land",
    "year": 2026,
@@ -747,20 +733,6 @@
     "Drama"
    ],
    "tmdbId": 1318864
-  },
-  "menu-2022": {
-   "title": "The Menu",
-   "year": 2022,
-   "director": "Mark Mylod",
-   "runtime": 107,
-   "poster": "https://image.tmdb.org/t/p/w342/fPtUgMcLIboqlTlPrq0bQpKK8eq.jpg",
-   "overview": "A young couple travels to a remote island to eat at an exclusive restaurant where the chef has prepared a lavish menu, with some shocking surprises.",
-   "genres": [
-    "Comedy",
-    "Horror"
-   ],
-   "tmdbId": 593643,
-   "rep": true
   },
   "metropolitan-1990": {
    "title": "Metropolitan",
@@ -926,6 +898,21 @@
   "peter-hutton-behind-the-camera-no-picnic": {
    "title": "Peter Hutton Behind the Camera: No Picnic"
   },
+  "polar-express-2004": {
+   "title": "The Polar Express",
+   "year": 2004,
+   "director": "Robert Zemeckis",
+   "runtime": 100,
+   "poster": "https://image.tmdb.org/t/p/w342/eOoCzH0MqeGr2taUZO4SwG416PF.jpg",
+   "overview": "When a doubting young boy takes an extraordinary train ride to the North Pole, he embarks on a journey of self-discovery that shows him that the wonder of life never fades for those who believe.",
+   "genres": [
+    "Adventure",
+    "Animation",
+    "Family"
+   ],
+   "tmdbId": 5255,
+   "rep": true
+  },
   "polar-express-pajama-party": {
    "title": "The Polar Express Pajama Party",
    "poster": "https://themiracletheatre.com/wp-content/uploads/2026/11/the-polar-express-13.jpg"
@@ -943,21 +930,6 @@
     "Drama"
    ],
    "tmdbId": 21539,
-   "rep": true
-  },
-  "princess-bride-1987": {
-   "title": "The Princess Bride",
-   "year": 1987,
-   "director": "Rob Reiner",
-   "runtime": 99,
-   "poster": "https://image.tmdb.org/t/p/w342/2FC9L9MrjBoGHYjYZjdWQdopVYb.jpg",
-   "overview": "In this enchantingly cracked fairy tale, the beautiful Princess Buttercup and the dashing Westley must overcome staggering odds to find happiness amid six-fingered swordsmen, murderous princes, Sicilians and rodents of unusual size. But even death can't stop these true lovebirds from triumphing.",
-   "genres": [
-    "Fantasy",
-    "Comedy",
-    "Romance"
-   ],
-   "tmdbId": 2493,
    "rep": true
   },
   "prosecution-2026": {
@@ -1272,47 +1244,6 @@
    "note": "Free"
   },
   {
-   "film": "lost-wolves-of-yellowstone-2024",
-   "title": "Lost Wolves of Yellowstone",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2026-12-12",
-   "time": "10:30",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=673056~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/lost-wolves-of-yellowstone-2"
-  },
-  {
-   "film": "princess-bride-1987",
-   "title": "The Princess Bride",
-   "venueId": "4eye",
-   "venue": "4EYE Film Center",
-   "date": "2026-12-12",
-   "time": "10:30",
-   "ticketLink": "https://4eyefilmcenter.org/events/the-princess-bride/",
-   "venuePoster": "https://4eyefilmcenter.org/wp-content/uploads/event-posters/41bc854c50815b4afb59faf9e19a7b21-large.jpg"
-  },
-  {
-   "film": "fatherland-2026",
-   "title": "Fatherland",
-   "venueId": "afi",
-   "venue": "AFI Silver Theatre",
-   "date": "2026-12-12",
-   "time": "11:00",
-   "ticketLink": "https://silver.afi.com/movies/detail/0100005712",
-   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005712?referenceScheme=HeadOffice&allowPlaceHolder=true",
-   "note": "2027 Oscar® Selection, Poland"
-  },
-  {
-   "film": "elsinore-2026",
-   "title": "Elsinore",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2026-12-12",
-   "time": "11:15",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=673934~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/elsinore"
-  },
-  {
    "film": "films-for-children-big-kid-flicks-ages-8",
    "title": "Films for Children: Big Kid Flicks, Ages 8+",
    "venueId": "nga",
@@ -1321,152 +1252,6 @@
    "time": "11:15",
    "ticketLink": "https://www.nga.gov/calendar/films-children-big-kid-flicks-ages-8?evd=202612121615",
    "note": "Free"
-  },
-  {
-   "film": "our-erika-2026",
-   "title": "Our Erika",
-   "venueId": "afi",
-   "venue": "AFI Silver Theatre",
-   "date": "2026-12-12",
-   "time": "11:15",
-   "ticketLink": "https://silver.afi.com/movies/detail/0100005784",
-   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005784?referenceScheme=HeadOffice&allowPlaceHolder=true"
-  },
-  {
-   "film": "if-pigeons-turned-to-gold-2026",
-   "title": "If Pigeons Turned to Gold",
-   "venueId": "afi",
-   "venue": "AFI Silver Theatre",
-   "date": "2026-12-12",
-   "time": "11:20",
-   "ticketLink": "https://silver.afi.com/movies/detail/0100005782",
-   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005782?referenceScheme=HeadOffice&allowPlaceHolder=true",
-   "note": "2027 Oscar® Selection, Czech Republic"
-  },
-  {
-   "film": "minotaur-2026",
-   "title": "Minotaur",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
-   "date": "2026-12-12",
-   "time": "12:15",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/minotaur",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/28910-oj.jpg",
-   "note": "English subtitles"
-  },
-  {
-   "film": "further-mis-adventures-of-cliff-booth-2026",
-   "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-12",
-   "time": "12:30",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "hunger-games-sunrise-on-the-reaping-2026",
-   "title": "The Hunger Games: Sunrise on the Reaping",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-12",
-   "time": "12:40",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "ray-gunn-2026",
-   "title": "Ray Gunn",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
-   "date": "2026-12-12",
-   "time": "12:45",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/ray-gunn",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/30156-oj.jpg"
-  },
-  {
-   "film": "wild-horse-nine-2026",
-   "title": "Wild Horse Nine",
-   "venueId": "afi",
-   "venue": "AFI Silver Theatre",
-   "date": "2026-12-12",
-   "time": "12:50",
-   "ticketLink": "https://silver.afi.com/movies/detail/0100005767",
-   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005767?referenceScheme=HeadOffice&allowPlaceHolder=true"
-  },
-  {
-   "film": "you-can-see-everything-2026",
-   "title": "You Can See Everything",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-12",
-   "time": "12:50",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "ink-2026",
-   "title": "Ink",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
-   "date": "2026-12-12",
-   "time": "13:00",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/ink",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/30161-oj.jpg"
-  },
-  {
-   "film": "ray-gunn-2026",
-   "title": "Ray Gunn",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-12",
-   "time": "13:00",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "club-kid-2026",
-   "title": "Club Kid",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-12",
-   "time": "13:25",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "wild-horse-nine-2026",
-   "title": "Wild Horse Nine",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2026-12-12",
-   "time": "13:35",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=674070~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/wild-horse-nine"
-  },
-  {
-   "film": "wild-horse-nine-2026",
-   "title": "Wild Horse Nine",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-12",
-   "time": "13:40",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "yellow-letters-2026",
-   "title": "Yellow Letters",
-   "venueId": "afi",
-   "venue": "AFI Silver Theatre",
-   "date": "2026-12-12",
-   "time": "13:45",
-   "ticketLink": "https://silver.afi.com/movies/detail/0100005801",
-   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005801?referenceScheme=HeadOffice&allowPlaceHolder=true"
-  },
-  {
-   "film": "ill-be-gone-in-june-2026",
-   "title": "I'll Be Gone in June",
-   "venueId": "afi",
-   "venue": "AFI Silver Theatre",
-   "date": "2026-12-12",
-   "time": "13:50",
-   "ticketLink": "https://silver.afi.com/movies/detail/0100005798",
-   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005798?referenceScheme=HeadOffice&allowPlaceHolder=true"
   },
   {
    "film": "daisies-1966",
@@ -1480,155 +1265,6 @@
    "note": "Free · Registration required"
   },
   {
-   "film": "elsinore-2026",
-   "title": "Elsinore",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2026-12-12",
-   "time": "14:00",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=673928~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/elsinore"
-  },
-  {
-   "film": "minotaur-2026",
-   "title": "Minotaur",
-   "venueId": "afi",
-   "venue": "AFI Silver Theatre",
-   "date": "2026-12-12",
-   "time": "15:20",
-   "ticketLink": "https://silver.afi.com/movies/detail/0100005794",
-   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005794?referenceScheme=HeadOffice&allowPlaceHolder=true",
-   "series": "New Releases",
-   "note": "Special Presentation | 2027 Oscar® Selection, France"
-  },
-  {
-   "film": "la-bola-negra-2026",
-   "title": "La Bola Negra",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-12",
-   "time": "15:30",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "minotaur-2026",
-   "title": "Minotaur",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
-   "date": "2026-12-12",
-   "time": "15:30",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/minotaur",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/28910-oj.jpg",
-   "note": "English subtitles"
-  },
-  {
-   "film": "further-mis-adventures-of-cliff-booth-2026",
-   "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-12",
-   "time": "15:40",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "club-kid-2026",
-   "title": "Club Kid",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
-   "date": "2026-12-12",
-   "time": "15:45",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/club-kid",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/29379-oj.jpg"
-  },
-  {
-   "film": "you-can-see-everything-2026",
-   "title": "You Can See Everything",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-12",
-   "time": "15:50",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "ink-2026",
-   "title": "Ink",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
-   "date": "2026-12-12",
-   "time": "16:00",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/ink",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/30161-oj.jpg"
-  },
-  {
-   "film": "club-kid-2026",
-   "title": "Club Kid",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-12",
-   "time": "16:10",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "wild-horse-nine-2026",
-   "title": "Wild Horse Nine",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2026-12-12",
-   "time": "16:15",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=674071~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/wild-horse-nine"
-  },
-  {
-   "film": "coward-2026",
-   "title": "Coward",
-   "venueId": "afi",
-   "venue": "AFI Silver Theatre",
-   "date": "2026-12-12",
-   "time": "16:20",
-   "ticketLink": "https://silver.afi.com/movies/detail/0100005773",
-   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005773?referenceScheme=HeadOffice&allowPlaceHolder=true",
-   "note": "Special Presentation | 2027 Oscar® Selection, Belgium"
-  },
-  {
-   "film": "hunger-games-sunrise-on-the-reaping-2026",
-   "title": "The Hunger Games: Sunrise on the Reaping",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-12",
-   "time": "16:20",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "zejtune-2026",
-   "title": "Zejtune",
-   "venueId": "afi",
-   "venue": "AFI Silver Theatre",
-   "date": "2026-12-12",
-   "time": "16:25",
-   "ticketLink": "https://silver.afi.com/movies/detail/0100005810",
-   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005810?referenceScheme=HeadOffice&allowPlaceHolder=true",
-   "note": "2027 Oscar® Selection, Malta"
-  },
-  {
-   "film": "wild-horse-nine-2026",
-   "title": "Wild Horse Nine",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-12",
-   "time": "16:30",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "elsinore-2026",
-   "title": "Elsinore",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2026-12-12",
-   "time": "16:45",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=673930~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/elsinore"
-  },
-  {
    "film": "black-christmas-1974",
    "title": "Black Christmas",
    "venueId": "suns",
@@ -1638,255 +1274,6 @@
    "ticketLink": "https://sunscinema.com/movies/black-christmas/",
    "venuePoster": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/197/2021/11/19143613/qqO98sdPgptFgCua3Z4uZDuPcmP.jpg",
    "soldOut": true
-  },
-  {
-   "film": "minotaur-2026",
-   "title": "Minotaur",
-   "venueId": "afi",
-   "venue": "AFI Silver Theatre",
-   "date": "2026-12-12",
-   "time": "18:15",
-   "ticketLink": "https://silver.afi.com/movies/detail/0100005794",
-   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005794?referenceScheme=HeadOffice&allowPlaceHolder=true",
-   "series": "New Releases",
-   "note": "Special Presentation | 2027 Oscar® Selection, France"
-  },
-  {
-   "film": "la-bola-negra-2026",
-   "title": "La Bola Negra",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
-   "date": "2026-12-12",
-   "time": "18:30",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/la-bola-negra",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/28390-oj.jpg",
-   "note": "English subtitles"
-  },
-  {
-   "film": "further-mis-adventures-of-cliff-booth-2026",
-   "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-12",
-   "time": "18:30",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "la-bola-negra-2026",
-   "title": "La Bola Negra",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-12",
-   "time": "18:40",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "le-faux-soir-2026",
-   "title": "Le Faux Soir",
-   "venueId": "afi",
-   "venue": "AFI Silver Theatre",
-   "date": "2026-12-12",
-   "time": "18:45",
-   "ticketLink": "https://silver.afi.com/movies/detail/0100005774",
-   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005774?referenceScheme=HeadOffice&allowPlaceHolder=true"
-  },
-  {
-   "film": "minotaur-2026",
-   "title": "Minotaur",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
-   "date": "2026-12-12",
-   "time": "18:45",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/minotaur",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/28910-oj.jpg",
-   "note": "English subtitles"
-  },
-  {
-   "film": "ink-2026",
-   "title": "Ink",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
-   "date": "2026-12-12",
-   "time": "19:00",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/ink",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/30161-oj.jpg"
-  },
-  {
-   "film": "rose-2026",
-   "title": "Rose",
-   "venueId": "afi",
-   "venue": "AFI Silver Theatre",
-   "date": "2026-12-12",
-   "time": "19:00",
-   "ticketLink": "https://silver.afi.com/movies/detail/0100005772",
-   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005772?referenceScheme=HeadOffice&allowPlaceHolder=true",
-   "note": "Special Presentation | 2027 Oscar® Selection, Austria"
-  },
-  {
-   "film": "white-christmas-1954",
-   "title": "White Christmas",
-   "venueId": "miracle",
-   "venue": "Miracle Theatre",
-   "date": "2026-12-12",
-   "time": "19:00",
-   "ticketLink": "https://themiracletheatre.com/events/white-christmas-12/",
-   "venuePoster": "https://themiracletheatre.com/wp-content/uploads/2026/11/white-christmas-11.jpg"
-  },
-  {
-   "film": "wild-horse-nine-2026",
-   "title": "Wild Horse Nine",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2026-12-12",
-   "time": "19:00",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=674072~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/wild-horse-nine"
-  },
-  {
-   "film": "wild-horse-nine-2026",
-   "title": "Wild Horse Nine",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-12",
-   "time": "19:00",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "club-kid-2026",
-   "title": "Club Kid",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-12",
-   "time": "19:10",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "you-can-see-everything-2026",
-   "title": "You Can See Everything",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-12",
-   "time": "19:20",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "elsinore-2026",
-   "title": "Elsinore",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2026-12-12",
-   "time": "19:30",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=673929~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/elsinore"
-  },
-  {
-   "film": "hunger-games-sunrise-on-the-reaping-2026",
-   "title": "The Hunger Games: Sunrise on the Reaping",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-12",
-   "time": "19:30",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "menu-2022",
-   "title": "The Menu",
-   "venueId": "4eye",
-   "venue": "4EYE Film Center",
-   "date": "2026-12-12",
-   "time": "20:00",
-   "ticketLink": "https://patron.4eyefilmcenter.org/ticketing/4eye/8409d4fa-60f2-453e-896d-ac2d12621194",
-   "venuePoster": "https://4eyefilmcenter.org/wp-content/uploads/event-posters/f62d6058449930a4c42efca1c86593bb-large.jpg"
-  },
-  {
-   "film": "blood-countess-2026",
-   "title": "The Blood Countess",
-   "venueId": "afi",
-   "venue": "AFI Silver Theatre",
-   "date": "2026-12-12",
-   "time": "21:00",
-   "ticketLink": "https://silver.afi.com/movies/detail/0100005770",
-   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005770?referenceScheme=HeadOffice&allowPlaceHolder=true"
-  },
-  {
-   "film": "minotaur-2026",
-   "title": "Minotaur",
-   "venueId": "afi",
-   "venue": "AFI Silver Theatre",
-   "date": "2026-12-12",
-   "time": "21:05",
-   "ticketLink": "https://silver.afi.com/movies/detail/0100005794",
-   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005794?referenceScheme=HeadOffice&allowPlaceHolder=true",
-   "series": "New Releases",
-   "note": "Special Presentation | 2027 Oscar® Selection, France"
-  },
-  {
-   "film": "women-as-lovers-2026",
-   "title": "Women as Lovers",
-   "venueId": "afi",
-   "venue": "AFI Silver Theatre",
-   "date": "2026-12-12",
-   "time": "21:30",
-   "ticketLink": "https://silver.afi.com/movies/detail/0100005809",
-   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005809?referenceScheme=HeadOffice&allowPlaceHolder=true",
-   "note": "U.S. Premiere"
-  },
-  {
-   "film": "you-can-see-everything-2026",
-   "title": "You Can See Everything",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-12",
-   "time": "21:30",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "minotaur-2026",
-   "title": "Minotaur",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
-   "date": "2026-12-12",
-   "time": "21:35",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/minotaur",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/28910-oj.jpg",
-   "note": "English subtitles"
-  },
-  {
-   "film": "wild-horse-nine-2026",
-   "title": "Wild Horse Nine",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-12",
-   "time": "21:40",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "ink-2026",
-   "title": "Ink",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
-   "date": "2026-12-12",
-   "time": "21:50",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/ink",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/30161-oj.jpg"
-  },
-  {
-   "film": "hunger-games-sunrise-on-the-reaping-2026",
-   "title": "The Hunger Games: Sunrise on the Reaping",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-12",
-   "time": "21:50",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "club-kid-2026",
-   "title": "Club Kid",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-12",
-   "time": "22:00",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
   },
   {
    "film": "white-christmas-1954",
@@ -5769,6 +5156,16 @@
    "time": "16:30",
    "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/dune-part-three",
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/27754-oj.jpg"
+  },
+  {
+   "film": "polar-express-2004",
+   "title": "The Polar Express",
+   "venueId": "miracle",
+   "venue": "Miracle Theatre",
+   "date": "2026-12-23",
+   "time": "16:30",
+   "ticketLink": "https://themiracletheatre.com/events/the-polar-express-14/",
+   "venuePoster": "https://themiracletheatre.com/wp-content/uploads/2026/11/the-polar-express-13.jpg"
   },
   {
    "film": "avengers-doomsday-2026",

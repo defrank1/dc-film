@@ -838,7 +838,7 @@
   }
  },
  "christmas-carol-aka-scrooge|1951": {
-  "at": "2026-12-08",
+  "at": "2026-12-13",
   "q": "A Christmas Carol A.k.a. Scrooge",
   "sig": "1951|Brian Desmond Hurst||",
   "data": null
@@ -1481,7 +1481,7 @@
   }
  },
  "fanny-and-alexander-theatrical-version|1982": {
-  "at": "2026-12-08",
+  "at": "2026-12-13",
   "q": "Fanny and Alexander: Theatrical Version",
   "sig": "1982|Ingmar Bergman||",
   "data": null
@@ -3902,6 +3902,25 @@
   "sig": "|||",
   "data": null
  },
+ "polar-express|": {
+  "at": "2026-12-13",
+  "q": "The Polar Express",
+  "sig": "|||",
+  "data": {
+   "tmdbId": 5255,
+   "title": "The Polar Express",
+   "year": 2004,
+   "poster": "https://image.tmdb.org/t/p/w342/eOoCzH0MqeGr2taUZO4SwG416PF.jpg",
+   "director": "Robert Zemeckis",
+   "runtime": 100,
+   "overview": "When a doubting young boy takes an extraordinary train ride to the North Pole, he embarks on a journey of self-discovery that shows him that the wonder of life never fades for those who believe.",
+   "genres": [
+    "Adventure",
+    "Animation",
+    "Family"
+   ]
+  }
+ },
  "post|": {
   "at": "2026-11-11",
   "q": "The Post",
@@ -4280,7 +4299,7 @@
   }
  },
  "rex-a-dinosaurs-story-mickeys-christmas-carol|1993": {
-  "at": "2026-12-08",
+  "at": "2026-12-13",
   "q": "Rex: A Dinosaur's Story + Mickey's Christmas Carol",
   "sig": "1993|Haruki Kadokawa||",
   "data": null
