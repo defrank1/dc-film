@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-13T04:29:21.271Z",
+ "lastUpdated": "2026-12-13T21:40:30.253Z",
  "films": {
   "5-secret-movie-12-14-26": {
    "title": "$5 Secret Movie 12/14/26"
@@ -207,9 +207,6 @@
    "tmdbId": 13669,
    "rep": true
   },
-  "cine-concert-berlin-symphony-of-a-great-city": {
-   "title": "Cine-concert: Berlin, Symphony of a Great City"
-  },
   "club-kid-2026": {
    "title": "Club Kid",
    "year": 2026,
@@ -236,20 +233,6 @@
     "War"
    ],
    "tmdbId": 1437981
-  },
-  "daisies-1966": {
-   "title": "Daisies",
-   "year": 1966,
-   "director": "Věra Chytilová",
-   "runtime": 76,
-   "poster": "https://image.tmdb.org/t/p/w342/8sxMhdn3i1Pn8OlGCBBjr9rjP1y.jpg",
-   "overview": "Two teenage girls embark on a series of destructive pranks in which they consume and destroy the world around them.",
-   "genres": [
-    "Comedy",
-    "Drama"
-   ],
-   "tmdbId": 46919,
-   "rep": true
   },
   "dial-code-santa-claus-1990": {
    "title": "Dial Code Santa Claus",
@@ -362,12 +345,6 @@
    ],
    "tmdbId": 1437696
   },
-  "films-for-children-big-kid-flicks-ages-8": {
-   "title": "Films for Children: Big Kid Flicks, Ages 8+"
-  },
-  "films-for-children-little-kid-flicks-ages-5": {
-   "title": "Films for Children: Little Kid Flicks, Ages 5+"
-  },
   "further-mis-adventures-of-cliff-booth-2026": {
    "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
    "year": 2026,
@@ -438,9 +415,6 @@
     "Drama"
    ],
    "tmdbId": 1706729
-  },
-  "guy-maddins-careful": {
-   "title": "Guy Maddin's Careful"
   },
   "hay-fever-2027": {
    "title": "Hay Fever",
@@ -845,18 +819,6 @@
    "tmdbId": 1047332,
    "rep": true
   },
-  "once-upon-a-time-in-harlem-2026": {
-   "title": "Once Upon a Time in Harlem",
-   "year": 2026,
-   "director": "David Greaves, William Greaves",
-   "runtime": 100,
-   "poster": "https://image.tmdb.org/t/p/w342/9eukk5gby8NZCwraiC7mloZmasP.jpg",
-   "overview": "A decade after his death, genre-defying filmmaker William Greaves has one last trick up his sleeve with what he considered the most important event he captured on film: a 1972 party he engineered with the living luminaries of the Harlem Renaissance.",
-   "genres": [
-    "Documentary"
-   ],
-   "tmdbId": 1596300
-  },
   "our-erika-2026": {
    "title": "Our Erika",
    "year": 2026,
@@ -894,9 +856,6 @@
     "Mystery"
    ],
    "tmdbId": 1157869
-  },
-  "peter-hutton-behind-the-camera-no-picnic": {
-   "title": "Peter Hutton Behind the Camera: No Picnic"
   },
   "polar-express-2004": {
    "title": "The Polar Express",
@@ -1008,18 +967,6 @@
    "poster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005826?referenceScheme=HeadOffice&allowPlaceHolder=true",
    "rep": true
   },
-  "robert-richardson-the-white-devil-2026": {
-   "title": "Robert Richardson: The White Devil",
-   "year": 2026,
-   "director": "Jana Hojdovà",
-   "runtime": 105,
-   "poster": "https://image.tmdb.org/t/p/w342/lZrCSXgyQ0hojglvleQxJFOT801.jpg",
-   "overview": "What started as a student exercise and master’s degree project soon evolved into a creative partnership and personal friendship between Jana Hojdová, a former cinematography student at Prague’s FAMU, and distinguished cinematographer Robert Richardson.",
-   "genres": [
-    "Documentary"
-   ],
-   "tmdbId": 1706746
-  },
   "rose-2026": {
    "title": "Rose",
    "year": 2026,
@@ -1129,7 +1076,6 @@
    "director": "Michael Curtiz",
    "runtime": 120,
    "poster": "https://image.tmdb.org/t/p/w342/A5kBQsHKbIptxJyELEpHQJROCRj.jpg",
-   "still": "https://www.theavalon.org/wp-content/uploads/2026/11/WhiteChristmasFEATUREDweb-300x174.jpg",
    "overview": "Two talented song-and-dance men team up after the war to become one of the hottest acts in show business. In time they befriend and become romantically involved with the beautiful Haynes sisters who comprise a sister act.",
    "genres": [
     "Comedy",
@@ -1137,20 +1083,6 @@
     "Romance"
    ],
    "tmdbId": 13368,
-   "rep": true
-  },
-  "who-killed-santa-claus-1941": {
-   "title": "Who Killed Santa Claus?",
-   "year": 1941,
-   "director": "Christian-Jaque",
-   "runtime": 105,
-   "poster": "https://image.tmdb.org/t/p/w342/xScDM79VloXlS53zZHiiHgl0add.jpg",
-   "overview": "A village in the French Alps is rocked by a series of crimes, including the theft of a sacred ring and the murder of a man dressed as Père Noël (Father Christmas).",
-   "genres": [
-    "Crime",
-    "Mystery"
-   ],
-   "tmdbId": 6296,
    "rep": true
   },
   "wild-horse-nine-2026": {
@@ -1234,325 +1166,6 @@
  },
  "screenings": [
   {
-   "film": "films-for-children-little-kid-flicks-ages-5",
-   "title": "Films for Children: Little Kid Flicks, Ages 5+",
-   "venueId": "nga",
-   "venue": "National Gallery of Art",
-   "date": "2026-12-12",
-   "time": "10:15",
-   "ticketLink": "https://www.nga.gov/calendar/films-children-little-kid-flicks-ages-5?evd=202612121515",
-   "note": "Free"
-  },
-  {
-   "film": "films-for-children-big-kid-flicks-ages-8",
-   "title": "Films for Children: Big Kid Flicks, Ages 8+",
-   "venueId": "nga",
-   "venue": "National Gallery of Art",
-   "date": "2026-12-12",
-   "time": "11:15",
-   "ticketLink": "https://www.nga.gov/calendar/films-children-big-kid-flicks-ages-8?evd=202612121615",
-   "note": "Free"
-  },
-  {
-   "film": "daisies-1966",
-   "title": "Daisies",
-   "venueId": "nga",
-   "venue": "National Gallery of Art",
-   "date": "2026-12-12",
-   "time": "14:00",
-   "ticketLink": "https://www.nga.gov/calendar/vaults-recent-film-restorations/daisies?evd=202612121900",
-   "series": "Vaults Recent Film Restorations",
-   "note": "Free · Registration required"
-  },
-  {
-   "film": "black-christmas-1974",
-   "title": "Black Christmas",
-   "venueId": "suns",
-   "venue": "Suns Cinema",
-   "date": "2026-12-12",
-   "time": "18:00",
-   "ticketLink": "https://sunscinema.com/movies/black-christmas/",
-   "venuePoster": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/197/2021/11/19143613/qqO98sdPgptFgCua3Z4uZDuPcmP.jpg",
-   "soldOut": true
-  },
-  {
-   "film": "white-christmas-1954",
-   "title": "White Christmas",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2026-12-13",
-   "time": "10:30",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=667890~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/white-christmas"
-  },
-  {
-   "film": "elsinore-2026",
-   "title": "Elsinore",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2026-12-13",
-   "time": "11:15",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=673935~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/elsinore"
-  },
-  {
-   "film": "god-will-not-help-2025",
-   "title": "God Will Not Help",
-   "venueId": "afi",
-   "venue": "AFI Silver Theatre",
-   "date": "2026-12-13",
-   "time": "11:30",
-   "ticketLink": "https://silver.afi.com/movies/detail/0100005779",
-   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005779?referenceScheme=HeadOffice&allowPlaceHolder=true",
-   "note": "2027 Oscar® Selection, Croatia"
-  },
-  {
-   "film": "minotaur-2026",
-   "title": "Minotaur",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
-   "date": "2026-12-13",
-   "time": "12:15",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/minotaur",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/28910-oj.jpg",
-   "note": "English subtitles"
-  },
-  {
-   "film": "further-mis-adventures-of-cliff-booth-2026",
-   "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-13",
-   "time": "12:30",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "hunger-games-sunrise-on-the-reaping-2026",
-   "title": "The Hunger Games: Sunrise on the Reaping",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-13",
-   "time": "12:40",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "you-can-see-everything-2026",
-   "title": "You Can See Everything",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-13",
-   "time": "12:50",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "ray-gunn-2026",
-   "title": "Ray Gunn",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-13",
-   "time": "13:00",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "ray-gunn-2026",
-   "title": "Ray Gunn",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
-   "date": "2026-12-13",
-   "time": "13:10",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/ray-gunn",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/30156-oj.jpg"
-  },
-  {
-   "film": "fatherland-2026",
-   "title": "Fatherland",
-   "venueId": "afi",
-   "venue": "AFI Silver Theatre",
-   "date": "2026-12-13",
-   "time": "13:15",
-   "ticketLink": "https://silver.afi.com/movies/detail/0100005712",
-   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005712?referenceScheme=HeadOffice&allowPlaceHolder=true",
-   "note": "2027 Oscar® Selection, Poland"
-  },
-  {
-   "film": "club-kid-2026",
-   "title": "Club Kid",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-13",
-   "time": "13:25",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "ink-2026",
-   "title": "Ink",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
-   "date": "2026-12-13",
-   "time": "13:30",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/ink",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/30161-oj.jpg"
-  },
-  {
-   "film": "robert-richardson-the-white-devil-2026",
-   "title": "Robert Richardson: The White Devil",
-   "venueId": "afi",
-   "venue": "AFI Silver Theatre",
-   "date": "2026-12-13",
-   "time": "13:30",
-   "ticketLink": "https://silver.afi.com/movies/detail/0100005781",
-   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005781?referenceScheme=HeadOffice&allowPlaceHolder=true"
-  },
-  {
-   "film": "wild-horse-nine-2026",
-   "title": "Wild Horse Nine",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2026-12-13",
-   "time": "13:35",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=674073~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/wild-horse-nine"
-  },
-  {
-   "film": "wild-horse-nine-2026",
-   "title": "Wild Horse Nine",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-13",
-   "time": "13:40",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "cine-concert-berlin-symphony-of-a-great-city",
-   "title": "Cine-concert: Berlin, Symphony of a Great City",
-   "venueId": "nga",
-   "venue": "National Gallery of Art",
-   "date": "2026-12-13",
-   "time": "14:00",
-   "ticketLink": "https://www.nga.gov/calendar/vaults-recent-film-restorations/cine-concert-berlin-symphony-great-city?evd=202612131900",
-   "series": "Vaults Recent Film Restorations",
-   "note": "Free · Registration required"
-  },
-  {
-   "film": "elf-2003",
-   "title": "Elf",
-   "venueId": "4eye",
-   "venue": "4EYE Film Center",
-   "date": "2026-12-13",
-   "time": "14:00",
-   "ticketLink": "https://4eyefilmcenter.org/events/elf/",
-   "venuePoster": "https://4eyefilmcenter.org/wp-content/uploads/event-posters/01ae76fa61bb5485f19162e694e18c89-large.jpg"
-  },
-  {
-   "film": "elsinore-2026",
-   "title": "Elsinore",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2026-12-13",
-   "time": "14:00",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=673931~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/elsinore"
-  },
-  {
-   "film": "nina-roza-2026",
-   "title": "Nina Roza",
-   "venueId": "afi",
-   "venue": "AFI Silver Theatre",
-   "date": "2026-12-13",
-   "time": "14:15",
-   "ticketLink": "https://silver.afi.com/movies/detail/0100005778",
-   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005778?referenceScheme=HeadOffice&allowPlaceHolder=true"
-  },
-  {
-   "film": "minotaur-2026",
-   "title": "Minotaur",
-   "venueId": "afi",
-   "venue": "AFI Silver Theatre",
-   "date": "2026-12-13",
-   "time": "15:10",
-   "ticketLink": "https://silver.afi.com/movies/detail/0100005794",
-   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005794?referenceScheme=HeadOffice&allowPlaceHolder=true",
-   "series": "New Releases",
-   "note": "Special Presentation | 2027 Oscar® Selection, France"
-  },
-  {
-   "film": "minotaur-2026",
-   "title": "Minotaur",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
-   "date": "2026-12-13",
-   "time": "15:20",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/minotaur",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/28910-oj.jpg",
-   "note": "English subtitles"
-  },
-  {
-   "film": "la-bola-negra-2026",
-   "title": "La Bola Negra",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-13",
-   "time": "15:30",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "further-mis-adventures-of-cliff-booth-2026",
-   "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-13",
-   "time": "15:40",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "low-lies-the-land-2026",
-   "title": "Low Lies the Land",
-   "venueId": "afi",
-   "venue": "AFI Silver Theatre",
-   "date": "2026-12-13",
-   "time": "15:45",
-   "ticketLink": "https://silver.afi.com/movies/detail/0100005805",
-   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005805?referenceScheme=HeadOffice&allowPlaceHolder=true"
-  },
-  {
-   "film": "you-can-see-everything-2026",
-   "title": "You Can See Everything",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-13",
-   "time": "15:50",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "club-kid-2026",
-   "title": "Club Kid",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
-   "date": "2026-12-13",
-   "time": "15:55",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/club-kid",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/29379-oj.jpg"
-  },
-  {
-   "film": "club-kid-2026",
-   "title": "Club Kid",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-13",
-   "time": "16:10",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "ink-2026",
-   "title": "Ink",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
-   "date": "2026-12-13",
-   "time": "16:15",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/ink",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/30161-oj.jpg"
-  },
-  {
    "film": "wild-horse-nine-2026",
    "title": "Wild Horse Nine",
    "venueId": "avalon",
@@ -1599,6 +1212,16 @@
    "time": "16:45",
    "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=673932~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
    "infoLink": "https://www.theavalon.org/films/elsinore"
+  },
+  {
+   "film": "elf-2003",
+   "title": "Elf",
+   "venueId": "4eye",
+   "venue": "4EYE Film Center",
+   "date": "2026-12-13",
+   "time": "17:00",
+   "ticketLink": "https://patron.4eyefilmcenter.org/ticketing/4eye/f056e5b7-93aa-43d6-81b4-6587d3b7bbed",
+   "venuePoster": "https://4eyefilmcenter.org/wp-content/uploads/event-posters/01ae76fa61bb5485f19162e694e18c89-large.jpg"
   },
   {
    "film": "loneliest-man-in-town-2026",
@@ -3803,9 +3426,9 @@
    "venue": "Suns Cinema",
    "date": "2026-12-18",
    "time": "20:30",
-   "ticketLink": "https://sunscinema.com/purchase/444182/",
-   "infoLink": "https://sunscinema.com/movies/dial-code-santa-claus/",
-   "venuePoster": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/197/2021/11/19143425/sFbHQyEmrJeSEFDOCdSybeDYWGY.jpg"
+   "ticketLink": "https://sunscinema.com/movies/dial-code-santa-claus/",
+   "venuePoster": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/197/2021/11/19143425/sFbHQyEmrJeSEFDOCdSybeDYWGY.jpg",
+   "soldOut": true
   },
   {
    "film": "die-hard-1988",
@@ -3826,16 +3449,6 @@
    "time": "10:00",
    "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/avengers-doomsday",
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
-  },
-  {
-   "film": "films-for-children-little-kid-flicks-ages-5",
-   "title": "Films for Children: Little Kid Flicks, Ages 5+",
-   "venueId": "nga",
-   "venue": "National Gallery of Art",
-   "date": "2026-12-19",
-   "time": "10:15",
-   "ticketLink": "https://www.nga.gov/calendar/films-children-little-kid-flicks-ages-5?evd=202612191515",
-   "note": "Free"
   },
   {
    "film": "dune-part-three-2026",
@@ -3888,16 +3501,6 @@
    "note": "$5 tickets for children 12 and under"
   },
   {
-   "film": "films-for-children-big-kid-flicks-ages-8",
-   "title": "Films for Children: Big Kid Flicks, Ages 8+",
-   "venueId": "nga",
-   "venue": "National Gallery of Art",
-   "date": "2026-12-19",
-   "time": "11:15",
-   "ticketLink": "https://www.nga.gov/calendar/films-children-big-kid-flicks-ages-8?evd=202612191615",
-   "note": "Free"
-  },
-  {
    "film": "paikar-2025",
    "title": "Paikar",
    "venueId": "afi",
@@ -3946,6 +3549,16 @@
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/27754-oj.jpg"
   },
   {
+   "film": "muppet-christmas-carol-1992",
+   "title": "The Muppet Christmas Carol",
+   "venueId": "4eye",
+   "venue": "4EYE Film Center",
+   "date": "2026-12-19",
+   "time": "13:00",
+   "ticketLink": "https://4eyefilmcenter.org/events/the-muppet-christmas-carol/",
+   "venuePoster": "https://4eyefilmcenter.org/wp-content/uploads/event-posters/da2835a025a6972b636ce012a63ab0d7-large.jpg"
+  },
+  {
    "film": "avengers-doomsday-2026",
    "title": "Avengers: Doomsday",
    "venueId": "angelika",
@@ -3987,17 +3600,6 @@
    "ticketLink": "https://silver.afi.com/movies/detail/0100005655",
    "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005655?referenceScheme=HeadOffice&allowPlaceHolder=true",
    "note": "70mm"
-  },
-  {
-   "film": "peter-hutton-behind-the-camera-no-picnic",
-   "title": "Peter Hutton Behind the Camera: No Picnic",
-   "venueId": "nga",
-   "venue": "National Gallery of Art",
-   "date": "2026-12-19",
-   "time": "14:00",
-   "ticketLink": "https://www.nga.gov/calendar/vaults-recent-film-restorations/peter-hutton-behind-camera-no-picnic?evd=202612191900",
-   "series": "Vaults Recent Film Restorations",
-   "note": "Free · Registration required"
   },
   {
    "film": "avengers-doomsday-2026",
@@ -4308,17 +3910,6 @@
    "time": "14:00",
    "ticketLink": "https://themiracletheatre.com/events/elf-18/",
    "venuePoster": "https://themiracletheatre.com/wp-content/uploads/2026/11/elf-17.jpg"
-  },
-  {
-   "film": "who-killed-santa-claus-1941",
-   "title": "Who Killed Santa Claus?",
-   "venueId": "nga",
-   "venue": "National Gallery of Art",
-   "date": "2026-12-20",
-   "time": "14:00",
-   "ticketLink": "https://www.nga.gov/calendar/vaults-recent-film-restorations/who-killed-santa-claus?evd=202612201900",
-   "series": "Vaults Recent Film Restorations",
-   "note": "Free · Registration required"
   },
   {
    "film": "muppet-christmas-carol-1992",
@@ -5612,16 +5203,6 @@
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/27754-oj.jpg"
   },
   {
-   "film": "films-for-children-little-kid-flicks-ages-5",
-   "title": "Films for Children: Little Kid Flicks, Ages 5+",
-   "venueId": "nga",
-   "venue": "National Gallery of Art",
-   "date": "2026-12-26",
-   "time": "10:15",
-   "ticketLink": "https://www.nga.gov/calendar/films-children-little-kid-flicks-ages-5?evd=202612261515",
-   "note": "Free"
-  },
-  {
    "film": "hundreds-of-beavers-2024",
    "title": "Hundreds of Beavers",
    "venueId": "avalon",
@@ -5630,16 +5211,6 @@
    "time": "10:15",
    "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=671947~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
    "infoLink": "https://www.theavalon.org/films/hundreds-of-beavers"
-  },
-  {
-   "film": "films-for-children-big-kid-flicks-ages-8",
-   "title": "Films for Children: Big Kid Flicks, Ages 8+",
-   "venueId": "nga",
-   "venue": "National Gallery of Art",
-   "date": "2026-12-26",
-   "time": "11:15",
-   "ticketLink": "https://www.nga.gov/calendar/films-children-big-kid-flicks-ages-8?evd=202612261615",
-   "note": "Free"
   },
   {
    "film": "avengers-doomsday-2026",
@@ -5678,17 +5249,6 @@
    "time": "13:30",
    "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/avengers-doomsday",
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
-  },
-  {
-   "film": "guy-maddins-careful",
-   "title": "Guy Maddin's Careful",
-   "venueId": "nga",
-   "venue": "National Gallery of Art",
-   "date": "2026-12-26",
-   "time": "14:00",
-   "ticketLink": "https://www.nga.gov/calendar/vaults-recent-film-restorations/guy-maddins-careful?evd=202612261900",
-   "series": "Vaults Recent Film Restorations",
-   "note": "Free · Registration required"
   },
   {
    "film": "avengers-doomsday-2026",
@@ -5845,17 +5405,6 @@
    "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/avengers-doomsday",
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg",
    "note": "Open Captions"
-  },
-  {
-   "film": "once-upon-a-time-in-harlem-2026",
-   "title": "Once Upon a Time in Harlem",
-   "venueId": "nga",
-   "venue": "National Gallery of Art",
-   "date": "2026-12-27",
-   "time": "14:00",
-   "ticketLink": "https://www.nga.gov/calendar/vaults-recent-film-restorations/once-upon-time-harlem?evd=202612271900",
-   "series": "Vaults Recent Film Restorations",
-   "note": "Free · Registration required"
   },
   {
    "film": "avengers-doomsday-2026",
