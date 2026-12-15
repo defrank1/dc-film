@@ -1123,6 +1123,25 @@
   "sig": "2026|Antonin Baudry||",
   "data": null
  },
+ "debut|": {
+  "at": "2026-12-15",
+  "q": "The Debut",
+  "sig": "||tt34718200|",
+  "data": {
+   "tmdbId": 1391239,
+   "title": "The Debut",
+   "year": 2026,
+   "poster": "https://image.tmdb.org/t/p/w342/qk8qWJxM9hZSbSjSoEz0LAzcoPb.jpg",
+   "director": "Jesse Eisenberg",
+   "runtime": 105,
+   "overview": "When Mona Friedman is cast in a bit part at a small community theater, she transforms from a shy, unassuming housewife into a zealous method actor willing to do anything to protect the artistic integrity of her marginal role—even if it means waging war against the show’s domineering director.",
+   "genres": [
+    "Music",
+    "Comedy",
+    "Drama"
+   ]
+  }
+ },
  "deep-red|1975": {
   "at": "2026-11-28",
   "q": "Deep Red",
@@ -1384,9 +1403,9 @@
   }
  },
  "elsinore|2026": {
-  "at": "2026-11-20",
+  "at": "2026-12-15",
   "q": "Elsinore",
-  "sig": "2026|||",
+  "sig": "2026|Simon Stone|tt37363222|",
   "data": {
    "tmdbId": 1599230,
    "title": "Elsinore",
@@ -1394,7 +1413,7 @@
    "poster": "https://image.tmdb.org/t/p/w342/kohUtEueIVyDXC30MaOdi36aAwn.jpg",
    "director": "Simon Stone",
    "runtime": 111,
-   "overview": "The deeply emotional and inspirational true story of Ian Charleson, a gifted actor whose greatest challenge becomes his greatest triumph. Facing his own mortality with unflinching honesty, wit, and grace, Charleson delivers a courageous performance that becomes a source of healing and inspiration for those around him.",
+   "overview": "The true story of a gifted actor who faces his own mortality with courage, wit and grace, turning his greatest personal challenge into a source of strength and inspiration for those around him.",
    "genres": [
     "Drama"
    ]
@@ -3897,7 +3916,7 @@
   }
  },
  "polar-express-pajama-party|": {
-  "at": "2026-12-10",
+  "at": "2026-12-15",
   "q": "The Polar Express Pajama Party",
   "sig": "|||",
   "data": null
@@ -4007,6 +4026,25 @@
     "Family",
     "Fantasy",
     "Drama"
+   ]
+  }
+ },
+ "prestige|2006": {
+  "at": "2026-12-15",
+  "q": "The Prestige",
+  "sig": "2006|Christopher Nolan||",
+  "data": {
+   "tmdbId": 1124,
+   "title": "The Prestige",
+   "year": 2006,
+   "poster": "https://image.tmdb.org/t/p/w342/Ag2B2KHKQPukjH7WutmgnnSNurZ.jpg",
+   "director": "Christopher Nolan",
+   "runtime": 131,
+   "overview": "A mysterious story of two magicians whose intense rivalry leads them on a life-long battle for supremacy -- full of obsession, deceit and jealousy with dangerous and deadly consequences.",
+   "genres": [
+    "Drama",
+    "Mystery",
+    "Science Fiction"
    ]
   }
  },
@@ -5026,6 +5064,24 @@
    ]
   }
  },
+ "tender-loving-care|": {
+  "at": "2026-12-15",
+  "q": "Tender Loving Care",
+  "sig": "||tt35638092|",
+  "data": {
+   "tmdbId": 1370191,
+   "title": "Tender Loving Care",
+   "year": 2026,
+   "poster": "https://image.tmdb.org/t/p/w342/ritUkpIiQU1IofeQdG4RFMrSu9J.jpg",
+   "director": "Mike Leigh",
+   "runtime": 108,
+   "overview": "A government child protection worker moves back in with her upbeat best friend, a social services officer struggling with daily hostility, while her aging parents worry about her happiness amid their own family crisis.",
+   "genres": [
+    "Drama",
+    "Comedy"
+   ]
+  }
+ },
  "thank-you-for-banking-with-us|2025": {
   "at": "2026-11-28",
   "q": "Thank You for Banking with Us",
@@ -5327,6 +5383,23 @@
    "genres": [
     "Science Fiction",
     "Drama"
+   ]
+  }
+ },
+ "werwulf|2026": {
+  "at": "2026-12-15",
+  "q": "Werwulf",
+  "sig": "2026|Robert Eggers||",
+  "data": {
+   "tmdbId": 1421903,
+   "title": "Werwulf",
+   "year": 2026,
+   "poster": "https://image.tmdb.org/t/p/w342/imnkSt4PSQpxIuyiRpJCiLk3SZz.jpg",
+   "director": "Robert Eggers",
+   "runtime": 120,
+   "overview": "A harrowing tale of devotion, damnation and the devil within.",
+   "genres": [
+    "Horror"
    ]
   }
  },

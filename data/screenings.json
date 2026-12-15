@@ -1,9 +1,6 @@
 {
- "lastUpdated": "2026-12-14T14:09:28.273Z",
+ "lastUpdated": "2026-12-15T13:58:04.509Z",
  "films": {
-  "5-secret-movie-12-14-26": {
-   "title": "$5 Secret Movie 12/14/26"
-  },
   "all-of-a-sudden-2026": {
    "title": "All of a Sudden",
    "year": 2026,
@@ -116,20 +113,6 @@
    "tmdbId": 32008,
    "rep": true
   },
-  "blood-countess-2026": {
-   "title": "The Blood Countess",
-   "year": 2026,
-   "director": "Ulrike Ottinger",
-   "runtime": 119,
-   "poster": "https://image.tmdb.org/t/p/w342/jKIAwCSDTv9i4J6KrAY1YpEvrGH.jpg",
-   "overview": "The Blood Countess and her maid embark on a quest for the red elixir of life and a book that threatens the vampire realm. Hot on their heels are a police inspector, two vampirologists, a vegetarian nephew and his therapist.",
-   "genres": [
-    "Comedy",
-    "Horror",
-    "Mystery"
-   ],
-   "tmdbId": 1251608
-  },
   "burgundy-2026": {
    "title": "Burgundy",
    "year": 2026,
@@ -220,19 +203,20 @@
    ],
    "tmdbId": 1585239
   },
-  "coward-2026": {
-   "title": "Coward",
+  "debut-2026": {
+   "title": "The Debut",
    "year": 2026,
-   "director": "Lukas Dhont",
-   "runtime": 127,
-   "poster": "https://image.tmdb.org/t/p/w342/l05jDisMYVVpyAH3zgx1bUqPocZ.jpg",
-   "overview": "Surrounded by brutality but bound by a tender intimacy, two World War I soldiers find a fragile sanctuary of love and art amid the shadows of the Belgian trenches.",
+   "director": "Jesse Eisenberg",
+   "runtime": 105,
+   "poster": "https://image.tmdb.org/t/p/w342/qk8qWJxM9hZSbSjSoEz0LAzcoPb.jpg",
+   "still": "https://www.theavalon.org/wp-content/uploads/2026/11/THEDEBUTfeaturedWEB-300x166.jpg",
+   "overview": "When Mona Friedman is cast in a bit part at a small community theater, she transforms from a shy, unassuming housewife into a zealous method actor willing to do anything to protect the artistic integrity of her marginal role—even if it means waging war against the show’s domineering director.",
    "genres": [
-    "Drama",
-    "Romance",
-    "War"
+    "Music",
+    "Comedy",
+    "Drama"
    ],
-   "tmdbId": 1437981
+   "tmdbId": 1391239
   },
   "dial-code-santa-claus-1990": {
    "title": "Dial Code Santa Claus",
@@ -283,19 +267,6 @@
    "runtime": 150,
    "poster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005835?referenceScheme=HeadOffice&allowPlaceHolder=true"
   },
-  "echo-chamber-2026": {
-   "title": "The Echo Chamber",
-   "year": 2026,
-   "director": "Andrea Pallaoro",
-   "runtime": 123,
-   "poster": "https://image.tmdb.org/t/p/w342/a2hxeonmr6A5SGD6qwIr18I9mGZ.jpg",
-   "overview": "Leo and Ava chase each other—coming close, drifting apart, and searching for their way back. They cannot let go, nor break free. Through the rooms, Ava’s voice echoes across time, carrying to the surface what endures—and what can no longer be held back.",
-   "genres": [
-    "Drama",
-    "Romance"
-   ],
-   "tmdbId": 1576934
-  },
   "elf-2003": {
    "title": "Elf",
    "year": 2003,
@@ -318,7 +289,7 @@
    "runtime": 111,
    "poster": "https://image.tmdb.org/t/p/w342/kohUtEueIVyDXC30MaOdi36aAwn.jpg",
    "still": "https://www.theavalon.org/wp-content/uploads/2026/10/ELSINOREfeaturedWEB-300x179.jpg",
-   "overview": "The deeply emotional and inspirational true story of Ian Charleson, a gifted actor whose greatest challenge becomes his greatest triumph. Facing his own mortality with unflinching honesty, wit, and grace, Charleson delivers a courageous performance that becomes a source of healing and inspiration for those around him.",
+   "overview": "The true story of a gifted actor who faces his own mortality with courage, wit and grace, turning his greatest personal challenge into a source of strength and inspiration for those around him.",
    "genres": [
     "Drama"
    ],
@@ -373,20 +344,6 @@
    ],
    "tmdbId": 9430,
    "rep": true
-  },
-  "god-will-not-help-2025": {
-   "title": "God Will Not Help",
-   "year": 2025,
-   "director": "Hana Jušić",
-   "runtime": 137,
-   "poster": "https://image.tmdb.org/t/p/w342/vZwHEUsAccqVtlriwg5a0e0zny7.jpg",
-   "overview": "A Chilean woman, Teresa, comes into a firmly structured and isolated mountain community of Croatian shepherds in the early 20th century, claiming to be the widow of their émigré brother. Her arrival changes the dynamics between the members of the community and brings unrest, but also inspiration for other women.",
-   "genres": [
-    "Drama",
-    "Thriller",
-    "Romance"
-   ],
-   "tmdbId": 1457734
   },
   "grinch-2018": {
    "title": "The Grinch",
@@ -682,18 +639,6 @@
    ],
    "tmdbId": 1426957
   },
-  "low-lies-the-land-2026": {
-   "title": "Low Lies the Land",
-   "year": 2026,
-   "director": "Emanuele Gerosa",
-   "runtime": 92,
-   "poster": "https://image.tmdb.org/t/p/w342/bOcCgozIJyO6Hi71R6dLCTDQyPs.jpg",
-   "overview": "Set in the breathtaking landscapes of Piemonte in Northern Italy, the lives of three winemaking families face an uncertain future.",
-   "genres": [
-    "Documentary"
-   ],
-   "tmdbId": 1747726
-  },
   "man-of-his-time-2026": {
    "title": "A Man of His Time",
    "year": 2026,
@@ -737,19 +682,6 @@
    ],
    "tmdbId": 848700
   },
-  "monty-pythons-the-life-of-brian-1979": {
-   "title": "Monty Python's the Life of Brian",
-   "year": 1979,
-   "director": "Terry Jones",
-   "runtime": 94,
-   "poster": "https://image.tmdb.org/t/p/w342/lSSA64WF0M0BXnjwr2quMh6shCl.jpg",
-   "overview": "Brian Cohen is an average young Jewish man, but through a series of ridiculous events, he gains a reputation as the Messiah. When he's not dodging his followers or being scolded by his shrill mother, the hapless Brian has to contend with the pompous Pontius Pilate and acronym-obsessed members of a separatist movement. Rife with Monty Python's signature absurdity, the tale finds Brian's life…",
-   "genres": [
-    "Comedy"
-   ],
-   "tmdbId": 583,
-   "rep": true
-  },
   "muppet-christmas-carol-1992": {
    "title": "The Muppet Christmas Carol",
    "year": 1992,
@@ -792,18 +724,6 @@
    ],
    "tmdbId": 9479,
    "rep": true
-  },
-  "nina-roza-2026": {
-   "title": "Nina Roza",
-   "year": 2026,
-   "director": "Geneviève Dulude-De Celles",
-   "runtime": 103,
-   "poster": "https://image.tmdb.org/t/p/w342/46qX7uLcu0XcQajVxizR2RYC45H.jpg",
-   "overview": "A viral video of an 8-year-old Bulgarian artist catches the eye of a major art collector, and Mihail is sent there, 30 years after leaving his home country, to assess the value of the girl's work and confront ghosts from his past.",
-   "genres": [
-    "Drama"
-   ],
-   "tmdbId": 1527449
   },
   "notes-on-displacement-2022": {
    "title": "Notes on Displacement",
@@ -889,6 +809,21 @@
     "Drama"
    ],
    "tmdbId": 21539,
+   "rep": true
+  },
+  "prestige-2006": {
+   "title": "The Prestige",
+   "year": 2006,
+   "director": "Christopher Nolan",
+   "runtime": 131,
+   "poster": "https://image.tmdb.org/t/p/w342/Ag2B2KHKQPukjH7WutmgnnSNurZ.jpg",
+   "overview": "A mysterious story of two magicians whose intense rivalry leads them on a life-long battle for supremacy -- full of obsession, deceit and jealousy with dangerous and deadly consequences.",
+   "genres": [
+    "Drama",
+    "Mystery",
+    "Science Fiction"
+   ],
+   "tmdbId": 1124,
    "rep": true
   },
   "prosecution-2026": {
@@ -981,19 +916,6 @@
    ],
    "tmdbId": 1176962
   },
-  "some-of-my-best-friends-are-1971": {
-   "title": "Some of My Best Friends Are...",
-   "year": 1971,
-   "director": "Mervyn Nelson",
-   "runtime": 110,
-   "poster": "https://image.tmdb.org/t/p/w342/z9HuIpKnq25cqOYyQKRbb4EughR.jpg",
-   "overview": "Regulars gather at The Blue Jay, a gay bar in Manhattan's Greenwich Village, to celebrate Christmas Eve 1971 with people they consider family.",
-   "genres": [
-    "Drama"
-   ],
-   "tmdbId": 256418,
-   "rep": true
-  },
   "squirrel-2026": {
    "title": "The Squirrel",
    "year": 2026,
@@ -1020,19 +942,19 @@
    "tmdbId": 281,
    "rep": true
   },
-  "tangerine-2015": {
-   "title": "Tangerine",
-   "year": 2015,
-   "director": "Sean Baker",
-   "runtime": 87,
-   "poster": "https://image.tmdb.org/t/p/w342/EKLR5c61XQzBTeMokFrmS3kdt8.jpg",
-   "overview": "It's Christmas Eve in Tinseltown and Sin-Dee is back on the block. Upon hearing that her pimp boyfriend hasn't been faithful during the 28 days she was locked up, the working girl and her best friend, Alexandra, embark on a mission to get to the bottom of the scandalous rumor. Their rip-roaring odyssey leads them through various subcultures of Los Angeles, including an Armenian family dealing…",
+  "tender-loving-care-2026": {
+   "title": "Tender Loving Care",
+   "year": 2026,
+   "director": "Mike Leigh",
+   "runtime": 108,
+   "poster": "https://image.tmdb.org/t/p/w342/ritUkpIiQU1IofeQdG4RFMrSu9J.jpg",
+   "still": "https://www.theavalon.org/wp-content/uploads/2026/12/TLCfeaturedWEB-300x163.jpg",
+   "overview": "A government child protection worker moves back in with her upbeat best friend, a social services officer struggling with daily hostility, while her aging parents worry about her happiness amid their own family crisis.",
    "genres": [
-    "Comedy",
-    "Drama"
+    "Drama",
+    "Comedy"
    ],
-   "tmdbId": 308084,
-   "rep": true
+   "tmdbId": 1370191
   },
   "too-many-beasts-2026": {
    "title": "Too Many Beasts",
@@ -1069,6 +991,18 @@
     "Drama"
    ],
    "tmdbId": 1490241
+  },
+  "werwulf-2026": {
+   "title": "Werwulf",
+   "year": 2026,
+   "director": "Robert Eggers",
+   "runtime": 120,
+   "poster": "https://image.tmdb.org/t/p/w342/imnkSt4PSQpxIuyiRpJCiLk3SZz.jpg",
+   "overview": "A harrowing tale of devotion, damnation and the devil within.",
+   "genres": [
+    "Horror"
+   ],
+   "tmdbId": 1421903
   },
   "white-christmas-1954": {
    "title": "White Christmas",
@@ -1165,421 +1099,6 @@
   }
  },
  "screenings": [
-  {
-   "film": "wild-horse-nine-2026",
-   "title": "Wild Horse Nine",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2026-12-14",
-   "time": "11:00",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=674076~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/wild-horse-nine"
-  },
-  {
-   "film": "elsinore-2026",
-   "title": "Elsinore",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2026-12-14",
-   "time": "11:15",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=673936~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/elsinore"
-  },
-  {
-   "film": "la-bola-negra-2026",
-   "title": "La Bola Negra",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
-   "date": "2026-12-14",
-   "time": "12:25",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/la-bola-negra",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/28390-oj.jpg",
-   "note": "English subtitles"
-  },
-  {
-   "film": "minotaur-2026",
-   "title": "Minotaur",
-   "venueId": "afi",
-   "venue": "AFI Silver Theatre",
-   "date": "2026-12-14",
-   "time": "12:30",
-   "ticketLink": "https://silver.afi.com/movies/detail/0100005794",
-   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005794?referenceScheme=HeadOffice&allowPlaceHolder=true",
-   "series": "New Releases",
-   "note": "Special Presentation | 2027 Oscar® Selection, France"
-  },
-  {
-   "film": "ray-gunn-2026",
-   "title": "Ray Gunn",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
-   "date": "2026-12-14",
-   "time": "12:45",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/ray-gunn",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/30156-oj.jpg"
-  },
-  {
-   "film": "ink-2026",
-   "title": "Ink",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
-   "date": "2026-12-14",
-   "time": "13:00",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/ink",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/30161-oj.jpg"
-  },
-  {
-   "film": "wild-horse-nine-2026",
-   "title": "Wild Horse Nine",
-   "venueId": "afi",
-   "venue": "AFI Silver Theatre",
-   "date": "2026-12-14",
-   "time": "13:15",
-   "ticketLink": "https://silver.afi.com/movies/detail/0100005767",
-   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005767?referenceScheme=HeadOffice&allowPlaceHolder=true"
-  },
-  {
-   "film": "wild-horse-nine-2026",
-   "title": "Wild Horse Nine",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2026-12-14",
-   "time": "13:35",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=674077~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/wild-horse-nine"
-  },
-  {
-   "film": "elsinore-2026",
-   "title": "Elsinore",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2026-12-14",
-   "time": "14:00",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=673937~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/elsinore"
-  },
-  {
-   "film": "fatherland-2026",
-   "title": "Fatherland",
-   "venueId": "afi",
-   "venue": "AFI Silver Theatre",
-   "date": "2026-12-14",
-   "time": "14:30",
-   "ticketLink": "https://silver.afi.com/movies/detail/0100005712",
-   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005712?referenceScheme=HeadOffice&allowPlaceHolder=true",
-   "note": "2027 Oscar® Selection, Poland"
-  },
-  {
-   "film": "minotaur-2026",
-   "title": "Minotaur",
-   "venueId": "afi",
-   "venue": "AFI Silver Theatre",
-   "date": "2026-12-14",
-   "time": "15:20",
-   "ticketLink": "https://silver.afi.com/movies/detail/0100005794",
-   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005794?referenceScheme=HeadOffice&allowPlaceHolder=true",
-   "series": "New Releases",
-   "note": "Special Presentation | 2027 Oscar® Selection, France"
-  },
-  {
-   "film": "minotaur-2026",
-   "title": "Minotaur",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
-   "date": "2026-12-14",
-   "time": "15:30",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/minotaur",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/28910-oj.jpg",
-   "note": "English subtitles"
-  },
-  {
-   "film": "ray-gunn-2026",
-   "title": "Ray Gunn",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-14",
-   "time": "15:30",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "further-mis-adventures-of-cliff-booth-2026",
-   "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-14",
-   "time": "15:40",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "god-will-not-help-2025",
-   "title": "God Will Not Help",
-   "venueId": "afi",
-   "venue": "AFI Silver Theatre",
-   "date": "2026-12-14",
-   "time": "15:45",
-   "ticketLink": "https://silver.afi.com/movies/detail/0100005779",
-   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005779?referenceScheme=HeadOffice&allowPlaceHolder=true",
-   "note": "2027 Oscar® Selection, Croatia"
-  },
-  {
-   "film": "club-kid-2026",
-   "title": "Club Kid",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
-   "date": "2026-12-14",
-   "time": "15:50",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/club-kid",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/29379-oj.jpg"
-  },
-  {
-   "film": "la-bola-negra-2026",
-   "title": "La Bola Negra",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-14",
-   "time": "15:50",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "ink-2026",
-   "title": "Ink",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
-   "date": "2026-12-14",
-   "time": "16:00",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/ink",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/30161-oj.jpg"
-  },
-  {
-   "film": "hunger-games-sunrise-on-the-reaping-2026",
-   "title": "The Hunger Games: Sunrise on the Reaping",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-14",
-   "time": "16:00",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "club-kid-2026",
-   "title": "Club Kid",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-14",
-   "time": "16:15",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "wild-horse-nine-2026",
-   "title": "Wild Horse Nine",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2026-12-14",
-   "time": "16:15",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=674078~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/wild-horse-nine"
-  },
-  {
-   "film": "nina-roza-2026",
-   "title": "Nina Roza",
-   "venueId": "afi",
-   "venue": "AFI Silver Theatre",
-   "date": "2026-12-14",
-   "time": "16:30",
-   "ticketLink": "https://silver.afi.com/movies/detail/0100005778",
-   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005778?referenceScheme=HeadOffice&allowPlaceHolder=true"
-  },
-  {
-   "film": "further-mis-adventures-of-cliff-booth-2026",
-   "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-14",
-   "time": "16:40",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "elsinore-2026",
-   "title": "Elsinore",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2026-12-14",
-   "time": "16:45",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=673938~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/elsinore"
-  },
-  {
-   "film": "minotaur-2026",
-   "title": "Minotaur",
-   "venueId": "afi",
-   "venue": "AFI Silver Theatre",
-   "date": "2026-12-14",
-   "time": "18:15",
-   "ticketLink": "https://silver.afi.com/movies/detail/0100005794",
-   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005794?referenceScheme=HeadOffice&allowPlaceHolder=true",
-   "series": "New Releases",
-   "note": "Special Presentation | 2027 Oscar® Selection, France"
-  },
-  {
-   "film": "coward-2026",
-   "title": "Coward",
-   "venueId": "afi",
-   "venue": "AFI Silver Theatre",
-   "date": "2026-12-14",
-   "time": "18:30",
-   "ticketLink": "https://silver.afi.com/movies/detail/0100005773",
-   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005773?referenceScheme=HeadOffice&allowPlaceHolder=true",
-   "note": "Special Presentation | 2027 Oscar® Selection, Belgium"
-  },
-  {
-   "film": "la-bola-negra-2026",
-   "title": "La Bola Negra",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-14",
-   "time": "18:40",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "minotaur-2026",
-   "title": "Minotaur",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
-   "date": "2026-12-14",
-   "time": "18:45",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/minotaur",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/28910-oj.jpg",
-   "note": "English subtitles"
-  },
-  {
-   "film": "echo-chamber-2026",
-   "title": "The Echo Chamber",
-   "venueId": "afi",
-   "venue": "AFI Silver Theatre",
-   "date": "2026-12-14",
-   "time": "18:45",
-   "ticketLink": "https://silver.afi.com/movies/detail/0100005804",
-   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005804?referenceScheme=HeadOffice&allowPlaceHolder=true",
-   "note": "Special Presentation"
-  },
-  {
-   "film": "5-secret-movie-12-14-26",
-   "title": "$5 Secret Movie 12/14/26",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-14",
-   "time": "19:00",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "monty-pythons-the-life-of-brian-1979",
-   "title": "Monty Python's the Life of Brian",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
-   "date": "2026-12-14",
-   "time": "19:00",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/monty-pythons-the-life-of-brian",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/27042-oj.jpg",
-   "series": "Monday Epics",
-   "note": "Monday Epics"
-  },
-  {
-   "film": "wild-horse-nine-2026",
-   "title": "Wild Horse Nine",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2026-12-14",
-   "time": "19:00",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=674079~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/wild-horse-nine"
-  },
-  {
-   "film": "ink-2026",
-   "title": "Ink",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
-   "date": "2026-12-14",
-   "time": "19:10",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/ink",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/30161-oj.jpg"
-  },
-  {
-   "film": "you-can-see-everything-2026",
-   "title": "You Can See Everything",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-14",
-   "time": "19:10",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "hunger-games-sunrise-on-the-reaping-2026",
-   "title": "The Hunger Games: Sunrise on the Reaping",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-14",
-   "time": "19:20",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "elsinore-2026",
-   "title": "Elsinore",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2026-12-14",
-   "time": "19:30",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=673939~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/elsinore"
-  },
-  {
-   "film": "wild-horse-nine-2026",
-   "title": "Wild Horse Nine",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-14",
-   "time": "19:30",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "further-mis-adventures-of-cliff-booth-2026",
-   "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-14",
-   "time": "19:40",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "minotaur-2026",
-   "title": "Minotaur",
-   "venueId": "afi",
-   "venue": "AFI Silver Theatre",
-   "date": "2026-12-14",
-   "time": "21:05",
-   "ticketLink": "https://silver.afi.com/movies/detail/0100005794",
-   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005794?referenceScheme=HeadOffice&allowPlaceHolder=true",
-   "series": "New Releases",
-   "note": "Special Presentation | 2027 Oscar® Selection, France"
-  },
-  {
-   "film": "blood-countess-2026",
-   "title": "The Blood Countess",
-   "venueId": "afi",
-   "venue": "AFI Silver Theatre",
-   "date": "2026-12-14",
-   "time": "21:10",
-   "ticketLink": "https://silver.afi.com/movies/detail/0100005770",
-   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005770?referenceScheme=HeadOffice&allowPlaceHolder=true"
-  },
-  {
-   "film": "low-lies-the-land-2026",
-   "title": "Low Lies the Land",
-   "venueId": "afi",
-   "venue": "AFI Silver Theatre",
-   "date": "2026-12-14",
-   "time": "21:40",
-   "ticketLink": "https://silver.afi.com/movies/detail/0100005805",
-   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005805?referenceScheme=HeadOffice&allowPlaceHolder=true"
-  },
   {
    "film": "wild-horse-nine-2026",
    "title": "Wild Horse Nine",
@@ -1856,17 +1375,6 @@
    "note": "English subtitles"
   },
   {
-   "film": "some-of-my-best-friends-are-1971",
-   "title": "Some of My Best Friends Are...",
-   "venueId": "suns",
-   "venue": "Suns Cinema",
-   "date": "2026-12-15",
-   "time": "19:00",
-   "ticketLink": "https://sunscinema.com/purchase/444170/",
-   "infoLink": "https://sunscinema.com/movies/some-of-my-best-friends-are/",
-   "venuePoster": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/197/2026/11/27123347/z9HuIpKnq25cqOYyQKRbb4EughR.jpg"
-  },
-  {
    "film": "best-christmas-pageant-ever-2024",
    "title": "The Best Christmas Pageant Ever",
    "venueId": "miracle",
@@ -2002,16 +1510,6 @@
    "ticketLink": "https://silver.afi.com/movies/detail/0100005806",
    "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005806?referenceScheme=HeadOffice&allowPlaceHolder=true",
    "note": "2027 Oscar® Selection, Latvia"
-  },
-  {
-   "film": "tangerine-2015",
-   "title": "Tangerine",
-   "venueId": "suns",
-   "venue": "Suns Cinema",
-   "date": "2026-12-15",
-   "time": "21:40",
-   "ticketLink": "https://sunscinema.com/movies/tangerine/",
-   "soldOut": true
   },
   {
    "film": "wild-horse-nine-2026",
@@ -2627,16 +2125,6 @@
    "ticketLink": "https://www.landmarktheatres.com/showtimes/"
   },
   {
-   "film": "ink-2026",
-   "title": "Ink",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
-   "date": "2026-12-17",
-   "time": "16:15",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/ink",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/30161-oj.jpg"
-  },
-  {
    "film": "wild-horse-nine-2026",
    "title": "Wild Horse Nine",
    "venueId": "avalon",
@@ -2884,6 +2372,16 @@
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
   },
   {
+   "film": "ink-2026",
+   "title": "Ink",
+   "venueId": "angelika",
+   "venue": "Angelika Pop-Up at Union Market",
+   "date": "2026-12-18",
+   "time": "10:20",
+   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/ink",
+   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/30161-oj.jpg"
+  },
+  {
    "film": "dune-part-three-2026",
    "title": "Dune: Part Three",
    "venueId": "angelika",
@@ -2892,6 +2390,26 @@
    "time": "10:30",
    "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/dune-part-three",
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/27754-oj.jpg"
+  },
+  {
+   "film": "wild-horse-nine-2026",
+   "title": "Wild Horse Nine",
+   "venueId": "avalon",
+   "venue": "Avalon Theatre",
+   "date": "2026-12-18",
+   "time": "11:00",
+   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=675453~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
+   "infoLink": "https://www.theavalon.org/films/wild-horse-nine"
+  },
+  {
+   "film": "elsinore-2026",
+   "title": "Elsinore",
+   "venueId": "avalon",
+   "venue": "Avalon Theatre",
+   "date": "2026-12-18",
+   "time": "11:15",
+   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=675405~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
+   "infoLink": "https://www.theavalon.org/films/elsinore"
   },
   {
    "film": "its-a-wonderful-life-1946",
@@ -2972,6 +2490,26 @@
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
   },
   {
+   "film": "wild-horse-nine-2026",
+   "title": "Wild Horse Nine",
+   "venueId": "avalon",
+   "venue": "Avalon Theatre",
+   "date": "2026-12-18",
+   "time": "13:35",
+   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=675454~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
+   "infoLink": "https://www.theavalon.org/films/wild-horse-nine"
+  },
+  {
+   "film": "elsinore-2026",
+   "title": "Elsinore",
+   "venueId": "avalon",
+   "venue": "Avalon Theatre",
+   "date": "2026-12-18",
+   "time": "14:00",
+   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=675412~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
+   "infoLink": "https://www.theavalon.org/films/elsinore"
+  },
+  {
    "film": "christmas-carol-aka-scrooge-1951",
    "title": "A Christmas Carol A.k.a. Scrooge",
    "venueId": "afi",
@@ -2989,6 +2527,16 @@
    "time": "14:20",
    "ticketLink": "https://silver.afi.com/movies/detail/0100005786",
    "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005786?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "avengers-doomsday-2026",
+   "title": "Avengers: Doomsday",
+   "venueId": "angelika",
+   "venue": "Angelika Pop-Up at Union Market",
+   "date": "2026-12-18",
+   "time": "14:30",
+   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/avengers-doomsday",
+   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
   },
   {
    "film": "avengers-doomsday-2026",
@@ -3018,6 +2566,16 @@
    "date": "2026-12-18",
    "time": "16:00",
    "ticketLink": "https://www.landmarktheatres.com/showtimes/"
+  },
+  {
+   "film": "wild-horse-nine-2026",
+   "title": "Wild Horse Nine",
+   "venueId": "avalon",
+   "venue": "Avalon Theatre",
+   "date": "2026-12-18",
+   "time": "16:15",
+   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=675455~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
+   "infoLink": "https://www.theavalon.org/films/wild-horse-nine"
   },
   {
    "film": "avengers-doomsday-2026",
@@ -3060,12 +2618,32 @@
    "venuePoster": "https://themiracletheatre.com/wp-content/uploads/2026/11/the-grinch.jpg"
   },
   {
+   "film": "elsinore-2026",
+   "title": "Elsinore",
+   "venueId": "avalon",
+   "venue": "Avalon Theatre",
+   "date": "2026-12-18",
+   "time": "16:45",
+   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=675424~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
+   "infoLink": "https://www.theavalon.org/films/elsinore"
+  },
+  {
    "film": "avengers-doomsday-2026",
    "title": "Avengers: Doomsday",
    "venueId": "angelika",
    "venue": "Angelika Pop-Up at Union Market",
    "date": "2026-12-18",
    "time": "17:00",
+   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/avengers-doomsday",
+   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
+  },
+  {
+   "film": "avengers-doomsday-2026",
+   "title": "Avengers: Doomsday",
+   "venueId": "angelika",
+   "venue": "Angelika Pop-Up at Union Market",
+   "date": "2026-12-18",
+   "time": "18:00",
    "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/avengers-doomsday",
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
   },
@@ -3131,6 +2709,16 @@
    "venuePoster": "https://4eyefilmcenter.org/wp-content/uploads/event-posters/05bf684fea48a8b5480fa5d86866dfb6-large.jpg"
   },
   {
+   "film": "wild-horse-nine-2026",
+   "title": "Wild Horse Nine",
+   "venueId": "avalon",
+   "venue": "Avalon Theatre",
+   "date": "2026-12-18",
+   "time": "19:00",
+   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=675456~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
+   "infoLink": "https://www.theavalon.org/films/wild-horse-nine"
+  },
+  {
    "film": "dune-part-three-2026",
    "title": "Dune: Part Three",
    "venueId": "landmark",
@@ -3149,6 +2737,16 @@
    "ticketLink": "https://silver.afi.com/movies/detail/0100005655",
    "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005655?referenceScheme=HeadOffice&allowPlaceHolder=true",
    "note": "70mm"
+  },
+  {
+   "film": "elsinore-2026",
+   "title": "Elsinore",
+   "venueId": "avalon",
+   "venue": "Avalon Theatre",
+   "date": "2026-12-18",
+   "time": "19:30",
+   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=675425~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
+   "infoLink": "https://www.theavalon.org/films/elsinore"
   },
   {
    "film": "avengers-doomsday-2026",
@@ -3215,10 +2813,30 @@
    "title": "Avengers: Doomsday",
    "venueId": "angelika",
    "venue": "Angelika Pop-Up at Union Market",
+   "date": "2026-12-18",
+   "time": "21:30",
+   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/avengers-doomsday",
+   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
+  },
+  {
+   "film": "avengers-doomsday-2026",
+   "title": "Avengers: Doomsday",
+   "venueId": "angelika",
+   "venue": "Angelika Pop-Up at Union Market",
    "date": "2026-12-19",
    "time": "10:00",
    "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/avengers-doomsday",
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
+  },
+  {
+   "film": "ink-2026",
+   "title": "Ink",
+   "venueId": "angelika",
+   "venue": "Angelika Pop-Up at Union Market",
+   "date": "2026-12-19",
+   "time": "10:20",
+   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/ink",
+   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/30161-oj.jpg"
   },
   {
    "film": "dune-part-three-2026",
@@ -3269,6 +2887,16 @@
    "time": "11:00",
    "ticketLink": "https://silver.afi.com/movies/detail/0100005826",
    "note": "$5 tickets for children 12 and under"
+  },
+  {
+   "film": "elsinore-2026",
+   "title": "Elsinore",
+   "venueId": "avalon",
+   "venue": "Avalon Theatre",
+   "date": "2026-12-19",
+   "time": "11:15",
+   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=675406~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
+   "infoLink": "https://www.theavalon.org/films/elsinore"
   },
   {
    "film": "paikar-2025",
@@ -3350,6 +2978,16 @@
    "note": "Special Presentation"
   },
   {
+   "film": "wild-horse-nine-2026",
+   "title": "Wild Horse Nine",
+   "venueId": "avalon",
+   "venue": "Avalon Theatre",
+   "date": "2026-12-19",
+   "time": "13:35",
+   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=675457~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
+   "infoLink": "https://www.theavalon.org/films/wild-horse-nine"
+  },
+  {
    "film": "muppet-christmas-carol-1992",
    "title": "The Muppet Christmas Carol",
    "venueId": "afi",
@@ -3370,6 +3008,26 @@
    "ticketLink": "https://silver.afi.com/movies/detail/0100005655",
    "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005655?referenceScheme=HeadOffice&allowPlaceHolder=true",
    "note": "70mm"
+  },
+  {
+   "film": "elsinore-2026",
+   "title": "Elsinore",
+   "venueId": "avalon",
+   "venue": "Avalon Theatre",
+   "date": "2026-12-19",
+   "time": "14:00",
+   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=675413~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
+   "infoLink": "https://www.theavalon.org/films/elsinore"
+  },
+  {
+   "film": "avengers-doomsday-2026",
+   "title": "Avengers: Doomsday",
+   "venueId": "angelika",
+   "venue": "Angelika Pop-Up at Union Market",
+   "date": "2026-12-19",
+   "time": "14:30",
+   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/avengers-doomsday",
+   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
   },
   {
    "film": "avengers-doomsday-2026",
@@ -3411,6 +3069,16 @@
    "ticketLink": "https://www.landmarktheatres.com/showtimes/"
   },
   {
+   "film": "wild-horse-nine-2026",
+   "title": "Wild Horse Nine",
+   "venueId": "avalon",
+   "venue": "Avalon Theatre",
+   "date": "2026-12-19",
+   "time": "16:15",
+   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=675458~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
+   "infoLink": "https://www.theavalon.org/films/wild-horse-nine"
+  },
+  {
    "film": "avengers-doomsday-2026",
    "title": "Avengers: Doomsday",
    "venueId": "landmark",
@@ -3428,6 +3096,16 @@
    "time": "16:30",
    "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/dune-part-three",
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/27754-oj.jpg"
+  },
+  {
+   "film": "elsinore-2026",
+   "title": "Elsinore",
+   "venueId": "avalon",
+   "venue": "Avalon Theatre",
+   "date": "2026-12-19",
+   "time": "16:45",
+   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=675426~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
+   "infoLink": "https://www.theavalon.org/films/elsinore"
   },
   {
    "film": "avengers-doomsday-2026",
@@ -3449,6 +3127,16 @@
    "ticketLink": "https://silver.afi.com/movies/detail/0100005655",
    "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005655?referenceScheme=HeadOffice&allowPlaceHolder=true",
    "note": "70mm"
+  },
+  {
+   "film": "avengers-doomsday-2026",
+   "title": "Avengers: Doomsday",
+   "venueId": "angelika",
+   "venue": "Angelika Pop-Up at Union Market",
+   "date": "2026-12-19",
+   "time": "18:00",
+   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/avengers-doomsday",
+   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
   },
   {
    "film": "cash-on-demand-1961",
@@ -3493,6 +3181,16 @@
    "ticketLink": "https://www.landmarktheatres.com/showtimes/"
   },
   {
+   "film": "wild-horse-nine-2026",
+   "title": "Wild Horse Nine",
+   "venueId": "avalon",
+   "venue": "Avalon Theatre",
+   "date": "2026-12-19",
+   "time": "19:00",
+   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=675459~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
+   "infoLink": "https://www.theavalon.org/films/wild-horse-nine"
+  },
+  {
    "film": "dune-part-three-2026",
    "title": "Dune: Part Three",
    "venueId": "landmark",
@@ -3500,6 +3198,16 @@
    "date": "2026-12-19",
    "time": "19:10",
    "ticketLink": "https://www.landmarktheatres.com/showtimes/"
+  },
+  {
+   "film": "elsinore-2026",
+   "title": "Elsinore",
+   "venueId": "avalon",
+   "venue": "Avalon Theatre",
+   "date": "2026-12-19",
+   "time": "19:30",
+   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=675427~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
+   "infoLink": "https://www.theavalon.org/films/elsinore"
   },
   {
    "film": "all-of-a-sudden-2026",
@@ -3563,6 +3271,16 @@
    "soldOut": true
   },
   {
+   "film": "avengers-doomsday-2026",
+   "title": "Avengers: Doomsday",
+   "venueId": "angelika",
+   "venue": "Angelika Pop-Up at Union Market",
+   "date": "2026-12-19",
+   "time": "21:30",
+   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/avengers-doomsday",
+   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
+  },
+  {
    "film": "hundreds-of-beavers-a-northwoods-christmas-2022",
    "title": "Hundreds of Beavers: A Northwoods Christmas",
    "venueId": "afi",
@@ -3583,6 +3301,16 @@
    "infoLink": "https://www.theavalon.org/films/little-women-2"
   },
   {
+   "film": "ink-2026",
+   "title": "Ink",
+   "venueId": "angelika",
+   "venue": "Angelika Pop-Up at Union Market",
+   "date": "2026-12-20",
+   "time": "11:00",
+   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/ink",
+   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/30161-oj.jpg"
+  },
+  {
    "film": "nightmare-before-christmas-1993",
    "title": "The Nightmare Before Christmas",
    "venueId": "afi",
@@ -3593,6 +3321,26 @@
    "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100002285?referenceScheme=HeadOffice&allowPlaceHolder=true",
    "series": "In Memoriam: Catherine O’Hara (1954–2026)",
    "note": "$5 tickets for children 12 and under"
+  },
+  {
+   "film": "elsinore-2026",
+   "title": "Elsinore",
+   "venueId": "avalon",
+   "venue": "Avalon Theatre",
+   "date": "2026-12-20",
+   "time": "11:15",
+   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=675407~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
+   "infoLink": "https://www.theavalon.org/films/elsinore"
+  },
+  {
+   "film": "avengers-doomsday-2026",
+   "title": "Avengers: Doomsday",
+   "venueId": "angelika",
+   "venue": "Angelika Pop-Up at Union Market",
+   "date": "2026-12-20",
+   "time": "12:00",
+   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/avengers-doomsday",
+   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
   },
   {
    "film": "avengers-doomsday-2026",
@@ -3672,6 +3420,16 @@
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
   },
   {
+   "film": "wild-horse-nine-2026",
+   "title": "Wild Horse Nine",
+   "venueId": "avalon",
+   "venue": "Avalon Theatre",
+   "date": "2026-12-20",
+   "time": "13:35",
+   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=675461~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
+   "infoLink": "https://www.theavalon.org/films/wild-horse-nine"
+  },
+  {
    "film": "elf-2003",
    "title": "Elf",
    "venueId": "miracle",
@@ -3680,6 +3438,16 @@
    "time": "14:00",
    "ticketLink": "https://themiracletheatre.com/events/elf-18/",
    "venuePoster": "https://themiracletheatre.com/wp-content/uploads/2026/11/elf-17.jpg"
+  },
+  {
+   "film": "elsinore-2026",
+   "title": "Elsinore",
+   "venueId": "avalon",
+   "venue": "Avalon Theatre",
+   "date": "2026-12-20",
+   "time": "14:00",
+   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=675414~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
+   "infoLink": "https://www.theavalon.org/films/elsinore"
   },
   {
    "film": "muppet-christmas-carol-1992",
@@ -3701,6 +3469,16 @@
    "time": "15:15",
    "ticketLink": "https://silver.afi.com/movies/detail/0100005793",
    "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005793?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "avengers-doomsday-2026",
+   "title": "Avengers: Doomsday",
+   "venueId": "angelika",
+   "venue": "Angelika Pop-Up at Union Market",
+   "date": "2026-12-20",
+   "time": "15:30",
+   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/avengers-doomsday",
+   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
   },
   {
    "film": "avengers-doomsday-2026",
@@ -3732,6 +3510,16 @@
    "note": "70mm"
   },
   {
+   "film": "wild-horse-nine-2026",
+   "title": "Wild Horse Nine",
+   "venueId": "avalon",
+   "venue": "Avalon Theatre",
+   "date": "2026-12-20",
+   "time": "16:15",
+   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=675463~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
+   "infoLink": "https://www.theavalon.org/films/wild-horse-nine"
+  },
+  {
    "film": "avengers-doomsday-2026",
    "title": "Avengers: Doomsday",
    "venueId": "landmark",
@@ -3760,6 +3548,16 @@
    "time": "16:30",
    "ticketLink": "https://themiracletheatre.com/events/white-christmas-11/",
    "venuePoster": "https://themiracletheatre.com/wp-content/uploads/2026/11/white-christmas-11.jpg"
+  },
+  {
+   "film": "elsinore-2026",
+   "title": "Elsinore",
+   "venueId": "avalon",
+   "venue": "Avalon Theatre",
+   "date": "2026-12-20",
+   "time": "16:45",
+   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=675428~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
+   "infoLink": "https://www.theavalon.org/films/elsinore"
   },
   {
    "film": "home-alone-1990",
@@ -3818,6 +3616,16 @@
   {
    "film": "avengers-doomsday-2026",
    "title": "Avengers: Doomsday",
+   "venueId": "angelika",
+   "venue": "Angelika Pop-Up at Union Market",
+   "date": "2026-12-20",
+   "time": "19:00",
+   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/avengers-doomsday",
+   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
+  },
+  {
+   "film": "avengers-doomsday-2026",
+   "title": "Avengers: Doomsday",
    "venueId": "landmark",
    "venue": "Landmark Atlantic Plumbing Cinema",
    "date": "2026-12-20",
@@ -3835,6 +3643,16 @@
    "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005800?referenceScheme=HeadOffice&allowPlaceHolder=true"
   },
   {
+   "film": "wild-horse-nine-2026",
+   "title": "Wild Horse Nine",
+   "venueId": "avalon",
+   "venue": "Avalon Theatre",
+   "date": "2026-12-20",
+   "time": "19:00",
+   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=675464~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
+   "infoLink": "https://www.theavalon.org/films/wild-horse-nine"
+  },
+  {
    "film": "dune-part-three-2026",
    "title": "Dune: Part Three",
    "venueId": "landmark",
@@ -3842,6 +3660,16 @@
    "date": "2026-12-20",
    "time": "19:10",
    "ticketLink": "https://www.landmarktheatres.com/showtimes/"
+  },
+  {
+   "film": "elsinore-2026",
+   "title": "Elsinore",
+   "venueId": "avalon",
+   "venue": "Avalon Theatre",
+   "date": "2026-12-20",
+   "time": "19:30",
+   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=675430~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
+   "infoLink": "https://www.theavalon.org/films/elsinore"
   },
   {
    "film": "avengers-doomsday-2026",
@@ -3926,6 +3754,16 @@
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
   },
   {
+   "film": "ink-2026",
+   "title": "Ink",
+   "venueId": "angelika",
+   "venue": "Angelika Pop-Up at Union Market",
+   "date": "2026-12-21",
+   "time": "10:05",
+   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/ink",
+   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/30161-oj.jpg"
+  },
+  {
    "film": "dune-part-three-2026",
    "title": "Dune: Part Three",
    "venueId": "angelika",
@@ -3934,6 +3772,26 @@
    "time": "10:15",
    "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/dune-part-three",
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/27754-oj.jpg"
+  },
+  {
+   "film": "wild-horse-nine-2026",
+   "title": "Wild Horse Nine",
+   "venueId": "avalon",
+   "venue": "Avalon Theatre",
+   "date": "2026-12-21",
+   "time": "11:00",
+   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=675465~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
+   "infoLink": "https://www.theavalon.org/films/wild-horse-nine"
+  },
+  {
+   "film": "elsinore-2026",
+   "title": "Elsinore",
+   "venueId": "avalon",
+   "venue": "Avalon Theatre",
+   "date": "2026-12-21",
+   "time": "11:15",
+   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=675408~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
+   "infoLink": "https://www.theavalon.org/films/elsinore"
   },
   {
    "film": "its-a-wonderful-life-1946",
@@ -3989,6 +3847,16 @@
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
   },
   {
+   "film": "wild-horse-nine-2026",
+   "title": "Wild Horse Nine",
+   "venueId": "avalon",
+   "venue": "Avalon Theatre",
+   "date": "2026-12-21",
+   "time": "13:35",
+   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=675478~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
+   "infoLink": "https://www.theavalon.org/films/wild-horse-nine"
+  },
+  {
    "film": "dune-part-three-2026",
    "title": "Dune: Part Three",
    "venueId": "angelika",
@@ -4009,6 +3877,16 @@
    "note": "$5 tickets for children 12 and under"
   },
   {
+   "film": "elsinore-2026",
+   "title": "Elsinore",
+   "venueId": "avalon",
+   "venue": "Avalon Theatre",
+   "date": "2026-12-21",
+   "time": "14:00",
+   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=675415~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
+   "infoLink": "https://www.theavalon.org/films/elsinore"
+  },
+  {
    "film": "all-of-a-sudden-2026",
    "title": "All of a Sudden",
    "venueId": "afi",
@@ -4017,6 +3895,16 @@
    "time": "14:15",
    "ticketLink": "https://silver.afi.com/movies/detail/0100005786",
    "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005786?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "avengers-doomsday-2026",
+   "title": "Avengers: Doomsday",
+   "venueId": "angelika",
+   "venue": "Angelika Pop-Up at Union Market",
+   "date": "2026-12-21",
+   "time": "15:45",
+   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/avengers-doomsday",
+   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
   },
   {
    "film": "dune-part-three-2026",
@@ -4030,6 +3918,16 @@
    "note": "70mm"
   },
   {
+   "film": "wild-horse-nine-2026",
+   "title": "Wild Horse Nine",
+   "venueId": "avalon",
+   "venue": "Avalon Theatre",
+   "date": "2026-12-21",
+   "time": "16:15",
+   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=675479~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
+   "infoLink": "https://www.theavalon.org/films/wild-horse-nine"
+  },
+  {
    "film": "cash-on-demand-1961",
    "title": "Cash on Demand",
    "venueId": "afi",
@@ -4039,6 +3937,16 @@
    "ticketLink": "https://silver.afi.com/movies/detail/0100003258",
    "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100003258?referenceScheme=HeadOffice&allowPlaceHolder=true",
    "note": "65th Anniversary"
+  },
+  {
+   "film": "elsinore-2026",
+   "title": "Elsinore",
+   "venueId": "avalon",
+   "venue": "Avalon Theatre",
+   "date": "2026-12-21",
+   "time": "16:45",
+   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=675431~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
+   "infoLink": "https://www.theavalon.org/films/elsinore"
   },
   {
    "film": "dune-part-three-2026",
@@ -4093,6 +4001,16 @@
    "venuePoster": "https://themiracletheatre.com/wp-content/uploads/2026/11/home-alone-10.jpg"
   },
   {
+   "film": "wild-horse-nine-2026",
+   "title": "Wild Horse Nine",
+   "venueId": "avalon",
+   "venue": "Avalon Theatre",
+   "date": "2026-12-21",
+   "time": "19:00",
+   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=675477~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
+   "infoLink": "https://www.theavalon.org/films/wild-horse-nine"
+  },
+  {
    "film": "christmas-in-connecticut-1945",
    "title": "Christmas in Connecticut",
    "venueId": "angelika",
@@ -4114,6 +4032,16 @@
    "ticketLink": "https://silver.afi.com/movies/detail/0100005655",
    "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005655?referenceScheme=HeadOffice&allowPlaceHolder=true",
    "note": "70mm"
+  },
+  {
+   "film": "elsinore-2026",
+   "title": "Elsinore",
+   "venueId": "avalon",
+   "venue": "Avalon Theatre",
+   "date": "2026-12-21",
+   "time": "19:30",
+   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=675432~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
+   "infoLink": "https://www.theavalon.org/films/elsinore"
   },
   {
    "film": "dune-part-three-2026",
@@ -4173,10 +4101,30 @@
    "title": "Avengers: Doomsday",
    "venueId": "angelika",
    "venue": "Angelika Pop-Up at Union Market",
+   "date": "2026-12-21",
+   "time": "21:30",
+   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/avengers-doomsday",
+   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
+  },
+  {
+   "film": "avengers-doomsday-2026",
+   "title": "Avengers: Doomsday",
+   "venueId": "angelika",
+   "venue": "Angelika Pop-Up at Union Market",
    "date": "2026-12-22",
    "time": "10:00",
    "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/avengers-doomsday",
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
+  },
+  {
+   "film": "ink-2026",
+   "title": "Ink",
+   "venueId": "angelika",
+   "venue": "Angelika Pop-Up at Union Market",
+   "date": "2026-12-22",
+   "time": "10:20",
+   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/ink",
+   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/30161-oj.jpg"
   },
   {
    "film": "dune-part-three-2026",
@@ -4199,6 +4147,26 @@
    "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100002285?referenceScheme=HeadOffice&allowPlaceHolder=true",
    "series": "In Memoriam: Catherine O’Hara (1954–2026)",
    "note": "$5 tickets for children 12 and under"
+  },
+  {
+   "film": "wild-horse-nine-2026",
+   "title": "Wild Horse Nine",
+   "venueId": "avalon",
+   "venue": "Avalon Theatre",
+   "date": "2026-12-22",
+   "time": "11:00",
+   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=675466~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
+   "infoLink": "https://www.theavalon.org/films/wild-horse-nine"
+  },
+  {
+   "film": "elsinore-2026",
+   "title": "Elsinore",
+   "venueId": "avalon",
+   "venue": "Avalon Theatre",
+   "date": "2026-12-22",
+   "time": "11:15",
+   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=675409~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
+   "infoLink": "https://www.theavalon.org/films/elsinore"
   },
   {
    "film": "all-of-a-sudden-2026",
@@ -4249,6 +4217,36 @@
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
   },
   {
+   "film": "wild-horse-nine-2026",
+   "title": "Wild Horse Nine",
+   "venueId": "avalon",
+   "venue": "Avalon Theatre",
+   "date": "2026-12-22",
+   "time": "13:35",
+   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=675487~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
+   "infoLink": "https://www.theavalon.org/films/wild-horse-nine"
+  },
+  {
+   "film": "elsinore-2026",
+   "title": "Elsinore",
+   "venueId": "avalon",
+   "venue": "Avalon Theatre",
+   "date": "2026-12-22",
+   "time": "14:00",
+   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=675416~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
+   "infoLink": "https://www.theavalon.org/films/elsinore"
+  },
+  {
+   "film": "avengers-doomsday-2026",
+   "title": "Avengers: Doomsday",
+   "venueId": "angelika",
+   "venue": "Angelika Pop-Up at Union Market",
+   "date": "2026-12-22",
+   "time": "14:30",
+   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/avengers-doomsday",
+   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
+  },
+  {
    "film": "muppet-christmas-carol-1992",
    "title": "The Muppet Christmas Carol",
    "venueId": "afi",
@@ -4281,6 +4279,16 @@
    "note": "70mm"
   },
   {
+   "film": "wild-horse-nine-2026",
+   "title": "Wild Horse Nine",
+   "venueId": "avalon",
+   "venue": "Avalon Theatre",
+   "date": "2026-12-22",
+   "time": "16:15",
+   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=675486~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
+   "infoLink": "https://www.theavalon.org/films/wild-horse-nine"
+  },
+  {
    "film": "dune-part-three-2026",
    "title": "Dune: Part Three",
    "venueId": "angelika",
@@ -4289,6 +4297,16 @@
    "time": "16:30",
    "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/dune-part-three",
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/27754-oj.jpg"
+  },
+  {
+   "film": "elsinore-2026",
+   "title": "Elsinore",
+   "venueId": "avalon",
+   "venue": "Avalon Theatre",
+   "date": "2026-12-22",
+   "time": "16:45",
+   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=675433~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
+   "infoLink": "https://www.theavalon.org/films/elsinore"
   },
   {
    "film": "home-alone-1990",
@@ -4312,6 +4330,16 @@
    "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/avengers-doomsday",
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg",
    "note": "Open Captions"
+  },
+  {
+   "film": "avengers-doomsday-2026",
+   "title": "Avengers: Doomsday",
+   "venueId": "angelika",
+   "venue": "Angelika Pop-Up at Union Market",
+   "date": "2026-12-22",
+   "time": "18:00",
+   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/avengers-doomsday",
+   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
   },
   {
    "film": "die-hard-1988",
@@ -4345,6 +4373,16 @@
    "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005827?referenceScheme=HeadOffice&allowPlaceHolder=true"
   },
   {
+   "film": "wild-horse-nine-2026",
+   "title": "Wild Horse Nine",
+   "venueId": "avalon",
+   "venue": "Avalon Theatre",
+   "date": "2026-12-22",
+   "time": "19:00",
+   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=675480~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
+   "infoLink": "https://www.theavalon.org/films/wild-horse-nine"
+  },
+  {
    "film": "all-of-a-sudden-2026",
    "title": "All of a Sudden",
    "venueId": "afi",
@@ -4366,6 +4404,16 @@
    "note": "70mm"
   },
   {
+   "film": "elsinore-2026",
+   "title": "Elsinore",
+   "venueId": "avalon",
+   "venue": "Avalon Theatre",
+   "date": "2026-12-22",
+   "time": "19:30",
+   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=675436~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
+   "infoLink": "https://www.theavalon.org/films/elsinore"
+  },
+  {
    "film": "dune-part-three-2026",
    "title": "Dune: Part Three",
    "venueId": "angelika",
@@ -4382,6 +4430,16 @@
    "venue": "Angelika Pop-Up at Union Market",
    "date": "2026-12-22",
    "time": "20:30",
+   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/avengers-doomsday",
+   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
+  },
+  {
+   "film": "avengers-doomsday-2026",
+   "title": "Avengers: Doomsday",
+   "venueId": "angelika",
+   "venue": "Angelika Pop-Up at Union Market",
+   "date": "2026-12-22",
+   "time": "21:15",
    "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/avengers-doomsday",
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
   },
@@ -4419,6 +4477,16 @@
    "note": "Crybaby Matinee"
   },
   {
+   "film": "ink-2026",
+   "title": "Ink",
+   "venueId": "angelika",
+   "venue": "Angelika Pop-Up at Union Market",
+   "date": "2026-12-23",
+   "time": "10:25",
+   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/ink",
+   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/30161-oj.jpg"
+  },
+  {
    "film": "dune-part-three-2026",
    "title": "Dune: Part Three",
    "venueId": "angelika",
@@ -4427,6 +4495,26 @@
    "time": "10:30",
    "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/dune-part-three",
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/27754-oj.jpg"
+  },
+  {
+   "film": "wild-horse-nine-2026",
+   "title": "Wild Horse Nine",
+   "venueId": "avalon",
+   "venue": "Avalon Theatre",
+   "date": "2026-12-23",
+   "time": "11:00",
+   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=675470~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
+   "infoLink": "https://www.theavalon.org/films/wild-horse-nine"
+  },
+  {
+   "film": "elsinore-2026",
+   "title": "Elsinore",
+   "venueId": "avalon",
+   "venue": "Avalon Theatre",
+   "date": "2026-12-23",
+   "time": "11:15",
+   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=675410~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
+   "infoLink": "https://www.theavalon.org/films/elsinore"
   },
   {
    "film": "all-of-a-sudden-2026",
@@ -4479,6 +4567,16 @@
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
   },
   {
+   "film": "wild-horse-nine-2026",
+   "title": "Wild Horse Nine",
+   "venueId": "avalon",
+   "venue": "Avalon Theatre",
+   "date": "2026-12-23",
+   "time": "13:35",
+   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=675488~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
+   "infoLink": "https://www.theavalon.org/films/wild-horse-nine"
+  },
+  {
    "film": "rex-a-dinosaurs-story-mickeys-christmas-carol-1993",
    "title": "Rex: A Dinosaur's Story + Mickey's Christmas Carol",
    "venueId": "afi",
@@ -4487,6 +4585,26 @@
    "time": "13:45",
    "ticketLink": "https://silver.afi.com/movies/detail/0100005826",
    "note": "$5 tickets for children 12 and under"
+  },
+  {
+   "film": "elsinore-2026",
+   "title": "Elsinore",
+   "venueId": "avalon",
+   "venue": "Avalon Theatre",
+   "date": "2026-12-23",
+   "time": "14:00",
+   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=675417~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
+   "infoLink": "https://www.theavalon.org/films/elsinore"
+  },
+  {
+   "film": "avengers-doomsday-2026",
+   "title": "Avengers: Doomsday",
+   "venueId": "angelika",
+   "venue": "Angelika Pop-Up at Union Market",
+   "date": "2026-12-23",
+   "time": "14:30",
+   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/avengers-doomsday",
+   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
   },
   {
    "film": "all-of-a-sudden-2026",
@@ -4508,6 +4626,16 @@
    "ticketLink": "https://silver.afi.com/movies/detail/0100005655",
    "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005655?referenceScheme=HeadOffice&allowPlaceHolder=true",
    "note": "70mm"
+  },
+  {
+   "film": "wild-horse-nine-2026",
+   "title": "Wild Horse Nine",
+   "venueId": "avalon",
+   "venue": "Avalon Theatre",
+   "date": "2026-12-23",
+   "time": "16:15",
+   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=675482~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
+   "infoLink": "https://www.theavalon.org/films/wild-horse-nine"
   },
   {
    "film": "christmas-carol-aka-scrooge-1951",
@@ -4539,12 +4667,32 @@
    "venuePoster": "https://themiracletheatre.com/wp-content/uploads/2026/11/the-polar-express-13.jpg"
   },
   {
+   "film": "elsinore-2026",
+   "title": "Elsinore",
+   "venueId": "avalon",
+   "venue": "Avalon Theatre",
+   "date": "2026-12-23",
+   "time": "16:45",
+   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=675434~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
+   "infoLink": "https://www.theavalon.org/films/elsinore"
+  },
+  {
    "film": "avengers-doomsday-2026",
    "title": "Avengers: Doomsday",
    "venueId": "angelika",
    "venue": "Angelika Pop-Up at Union Market",
    "date": "2026-12-23",
    "time": "17:00",
+   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/avengers-doomsday",
+   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
+  },
+  {
+   "film": "avengers-doomsday-2026",
+   "title": "Avengers: Doomsday",
+   "venueId": "angelika",
+   "venue": "Angelika Pop-Up at Union Market",
+   "date": "2026-12-23",
+   "time": "18:00",
    "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/avengers-doomsday",
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
   },
@@ -4571,6 +4719,16 @@
    "soldOut": true
   },
   {
+   "film": "wild-horse-nine-2026",
+   "title": "Wild Horse Nine",
+   "venueId": "avalon",
+   "venue": "Avalon Theatre",
+   "date": "2026-12-23",
+   "time": "19:00",
+   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=675483~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
+   "infoLink": "https://www.theavalon.org/films/wild-horse-nine"
+  },
+  {
    "film": "all-of-a-sudden-2026",
    "title": "All of a Sudden",
    "venueId": "afi",
@@ -4590,6 +4748,16 @@
    "ticketLink": "https://silver.afi.com/movies/detail/0100005655",
    "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005655?referenceScheme=HeadOffice&allowPlaceHolder=true",
    "note": "70mm"
+  },
+  {
+   "film": "elsinore-2026",
+   "title": "Elsinore",
+   "venueId": "avalon",
+   "venue": "Avalon Theatre",
+   "date": "2026-12-23",
+   "time": "19:30",
+   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=675435~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
+   "infoLink": "https://www.theavalon.org/films/elsinore"
   },
   {
    "film": "dune-part-three-2026",
@@ -4623,6 +4791,16 @@
    "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100000082?referenceScheme=HeadOffice&allowPlaceHolder=true"
   },
   {
+   "film": "avengers-doomsday-2026",
+   "title": "Avengers: Doomsday",
+   "venueId": "angelika",
+   "venue": "Angelika Pop-Up at Union Market",
+   "date": "2026-12-23",
+   "time": "21:15",
+   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/avengers-doomsday",
+   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
+  },
+  {
    "film": "die-hard-1988",
    "title": "Die Hard",
    "venueId": "suns",
@@ -4639,9 +4817,19 @@
    "venueId": "angelika",
    "venue": "Angelika Pop-Up at Union Market",
    "date": "2026-12-24",
-   "time": "10:00",
+   "time": "09:45",
    "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/avengers-doomsday",
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
+  },
+  {
+   "film": "ink-2026",
+   "title": "Ink",
+   "venueId": "angelika",
+   "venue": "Angelika Pop-Up at Union Market",
+   "date": "2026-12-24",
+   "time": "10:00",
+   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/ink",
+   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/30161-oj.jpg"
   },
   {
    "film": "dune-part-three-2026",
@@ -4663,6 +4851,26 @@
    "ticketLink": "https://silver.afi.com/movies/detail/0100001747",
    "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100001747?referenceScheme=HeadOffice&allowPlaceHolder=true",
    "note": "30th Anniversary | FREE Christmas Eve Community Screening on Dec. 24"
+  },
+  {
+   "film": "wild-horse-nine-2026",
+   "title": "Wild Horse Nine",
+   "venueId": "avalon",
+   "venue": "Avalon Theatre",
+   "date": "2026-12-24",
+   "time": "11:00",
+   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=675471~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
+   "infoLink": "https://www.theavalon.org/films/wild-horse-nine"
+  },
+  {
+   "film": "elsinore-2026",
+   "title": "Elsinore",
+   "venueId": "avalon",
+   "venue": "Avalon Theatre",
+   "date": "2026-12-24",
+   "time": "11:15",
+   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=675411~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
+   "infoLink": "https://www.theavalon.org/films/elsinore"
   },
   {
    "film": "all-of-a-sudden-2026",
@@ -4689,7 +4897,7 @@
    "venueId": "angelika",
    "venue": "Angelika Pop-Up at Union Market",
    "date": "2026-12-24",
-   "time": "13:00",
+   "time": "12:40",
    "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/dune-part-three",
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/27754-oj.jpg"
   },
@@ -4699,7 +4907,7 @@
    "venueId": "angelika",
    "venue": "Angelika Pop-Up at Union Market",
    "date": "2026-12-24",
-   "time": "13:30",
+   "time": "13:00",
    "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/avengers-doomsday",
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
   },
@@ -4713,6 +4921,36 @@
    "ticketLink": "https://silver.afi.com/movies/detail/0100000414",
    "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100000414?referenceScheme=HeadOffice&allowPlaceHolder=true",
    "note": "Restored Director’s Cut | $5 tickets for children 12 and under"
+  },
+  {
+   "film": "wild-horse-nine-2026",
+   "title": "Wild Horse Nine",
+   "venueId": "avalon",
+   "venue": "Avalon Theatre",
+   "date": "2026-12-24",
+   "time": "13:35",
+   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=675476~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
+   "infoLink": "https://www.theavalon.org/films/wild-horse-nine"
+  },
+  {
+   "film": "elsinore-2026",
+   "title": "Elsinore",
+   "venueId": "avalon",
+   "venue": "Avalon Theatre",
+   "date": "2026-12-24",
+   "time": "14:00",
+   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=675418~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
+   "infoLink": "https://www.theavalon.org/films/elsinore"
+  },
+  {
+   "film": "avengers-doomsday-2026",
+   "title": "Avengers: Doomsday",
+   "venueId": "angelika",
+   "venue": "Angelika Pop-Up at Union Market",
+   "date": "2026-12-24",
+   "time": "14:30",
+   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/avengers-doomsday",
+   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
   },
   {
    "film": "all-of-a-sudden-2026",
@@ -4752,7 +4990,7 @@
    "venueId": "angelika",
    "venue": "Angelika Pop-Up at Union Market",
    "date": "2026-12-24",
-   "time": "16:30",
+   "time": "16:00",
    "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/dune-part-three",
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/27754-oj.jpg"
   },
@@ -4762,7 +5000,37 @@
    "venueId": "angelika",
    "venue": "Angelika Pop-Up at Union Market",
    "date": "2026-12-24",
-   "time": "17:00",
+   "time": "16:15",
+   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/avengers-doomsday",
+   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
+  },
+  {
+   "film": "wild-horse-nine-2026",
+   "title": "Wild Horse Nine",
+   "venueId": "avalon",
+   "venue": "Avalon Theatre",
+   "date": "2026-12-24",
+   "time": "16:15",
+   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=675484~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
+   "infoLink": "https://www.theavalon.org/films/wild-horse-nine"
+  },
+  {
+   "film": "elsinore-2026",
+   "title": "Elsinore",
+   "venueId": "avalon",
+   "venue": "Avalon Theatre",
+   "date": "2026-12-24",
+   "time": "16:45",
+   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=675437~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
+   "infoLink": "https://www.theavalon.org/films/elsinore"
+  },
+  {
+   "film": "avengers-doomsday-2026",
+   "title": "Avengers: Doomsday",
+   "venueId": "angelika",
+   "venue": "Angelika Pop-Up at Union Market",
+   "date": "2026-12-24",
+   "time": "18:00",
    "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/avengers-doomsday",
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
   },
@@ -4777,6 +5045,16 @@
    "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100000082?referenceScheme=HeadOffice&allowPlaceHolder=true"
   },
   {
+   "film": "wild-horse-nine-2026",
+   "title": "Wild Horse Nine",
+   "venueId": "avalon",
+   "venue": "Avalon Theatre",
+   "date": "2026-12-24",
+   "time": "19:00",
+   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=675489~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
+   "infoLink": "https://www.theavalon.org/films/wild-horse-nine"
+  },
+  {
    "film": "all-of-a-sudden-2026",
    "title": "All of a Sudden",
    "venueId": "afi",
@@ -4785,6 +5063,27 @@
    "time": "19:15",
    "ticketLink": "https://silver.afi.com/movies/detail/0100005786",
    "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005786?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "dune-part-three-2026",
+   "title": "Dune: Part Three",
+   "venueId": "angelika",
+   "venue": "Angelika Pop-Up at Union Market",
+   "date": "2026-12-24",
+   "time": "19:15",
+   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/dune-part-three",
+   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/27754-oj.jpg",
+   "note": "Open Captions"
+  },
+  {
+   "film": "avengers-doomsday-2026",
+   "title": "Avengers: Doomsday",
+   "venueId": "angelika",
+   "venue": "Angelika Pop-Up at Union Market",
+   "date": "2026-12-24",
+   "time": "19:30",
+   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/avengers-doomsday",
+   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
   },
   {
    "film": "dune-part-three-2026",
@@ -4798,25 +5097,14 @@
    "note": "70mm"
   },
   {
-   "film": "dune-part-three-2026",
-   "title": "Dune: Part Three",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
+   "film": "elsinore-2026",
+   "title": "Elsinore",
+   "venueId": "avalon",
+   "venue": "Avalon Theatre",
    "date": "2026-12-24",
-   "time": "20:00",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/dune-part-three",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/27754-oj.jpg",
-   "note": "Open Captions"
-  },
-  {
-   "film": "avengers-doomsday-2026",
-   "title": "Avengers: Doomsday",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
-   "date": "2026-12-24",
-   "time": "20:30",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/avengers-doomsday",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
+   "time": "19:30",
+   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=675438~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
+   "infoLink": "https://www.theavalon.org/films/elsinore"
   },
   {
    "film": "hundreds-of-beavers-a-northwoods-christmas-2022",
@@ -4849,6 +5137,26 @@
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/27754-oj.jpg"
   },
   {
+   "film": "elsinore-2026",
+   "title": "Elsinore",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2026-12-25",
+   "time": "11:00",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005837",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005837?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "werwulf-2026",
+   "title": "Werwulf",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2026-12-25",
+   "time": "11:30",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005834",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005834?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
    "film": "avengers-doomsday-2026",
    "title": "Avengers: Doomsday",
    "venueId": "landmark",
@@ -4856,6 +5164,17 @@
    "date": "2026-12-25",
    "time": "12:00",
    "ticketLink": "https://www.landmarktheatres.com/showtimes/"
+  },
+  {
+   "film": "dune-part-three-2026",
+   "title": "Dune: Part Three",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2026-12-25",
+   "time": "12:30",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005655",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005655?referenceScheme=HeadOffice&allowPlaceHolder=true",
+   "note": "70mm"
   },
   {
    "film": "dune-part-three-2026",
@@ -4877,6 +5196,16 @@
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/27754-oj.jpg"
   },
   {
+   "film": "werwulf-2026",
+   "title": "Werwulf",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2026-12-25",
+   "time": "13:15",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005834",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005834?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
    "film": "avengers-doomsday-2026",
    "title": "Avengers: Doomsday",
    "venueId": "angelika",
@@ -4887,6 +5216,36 @@
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
   },
   {
+   "film": "all-of-a-sudden-2026",
+   "title": "All of a Sudden",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2026-12-25",
+   "time": "14:00",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005786",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005786?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "tender-loving-care-2026",
+   "title": "Tender Loving Care",
+   "venueId": "avalon",
+   "venue": "Avalon Theatre",
+   "date": "2026-12-25",
+   "time": "14:00",
+   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=676044~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
+   "infoLink": "https://www.theavalon.org/films/tender-loving-care"
+  },
+  {
+   "film": "debut-2026",
+   "title": "The Debut",
+   "venueId": "avalon",
+   "venue": "Avalon Theatre",
+   "date": "2026-12-25",
+   "time": "14:30",
+   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=676000~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
+   "infoLink": "https://www.theavalon.org/films/the-debut"
+  },
+  {
    "film": "avengers-doomsday-2026",
    "title": "Avengers: Doomsday",
    "venueId": "landmark",
@@ -4894,6 +5253,25 @@
    "date": "2026-12-25",
    "time": "15:30",
    "ticketLink": "https://www.landmarktheatres.com/showtimes/"
+  },
+  {
+   "film": "dune-part-three-digital-2026",
+   "title": "DUNE: PART THREE (Digital)",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2026-12-25",
+   "time": "15:30",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005835"
+  },
+  {
+   "film": "werwulf-2026",
+   "title": "Werwulf",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2026-12-25",
+   "time": "15:45",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005834",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005834?referenceScheme=HeadOffice&allowPlaceHolder=true"
   },
   {
    "film": "dune-part-three-2026",
@@ -4915,6 +5293,16 @@
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/27754-oj.jpg"
   },
   {
+   "film": "tender-loving-care-2026",
+   "title": "Tender Loving Care",
+   "venueId": "avalon",
+   "venue": "Avalon Theatre",
+   "date": "2026-12-25",
+   "time": "16:30",
+   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=676045~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
+   "infoLink": "https://www.theavalon.org/films/tender-loving-care"
+  },
+  {
    "film": "avengers-doomsday-2026",
    "title": "Avengers: Doomsday",
    "venueId": "angelika",
@@ -4923,6 +5311,45 @@
    "time": "17:00",
    "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/avengers-doomsday",
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
+  },
+  {
+   "film": "debut-2026",
+   "title": "The Debut",
+   "venueId": "avalon",
+   "venue": "Avalon Theatre",
+   "date": "2026-12-25",
+   "time": "17:00",
+   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=676002~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
+   "infoLink": "https://www.theavalon.org/films/the-debut"
+  },
+  {
+   "film": "elsinore-2026",
+   "title": "Elsinore",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2026-12-25",
+   "time": "17:45",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005837",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005837?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "werwulf-2026",
+   "title": "Werwulf",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2026-12-25",
+   "time": "18:15",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005834",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005834?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "dune-part-three-digital-2026",
+   "title": "DUNE: PART THREE (Digital)",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2026-12-25",
+   "time": "18:30",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005835"
   },
   {
    "film": "avengers-doomsday-2026",
@@ -4943,6 +5370,36 @@
    "ticketLink": "https://www.landmarktheatres.com/showtimes/"
   },
   {
+   "film": "tender-loving-care-2026",
+   "title": "Tender Loving Care",
+   "venueId": "avalon",
+   "venue": "Avalon Theatre",
+   "date": "2026-12-25",
+   "time": "19:15",
+   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=676046~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
+   "infoLink": "https://www.theavalon.org/films/tender-loving-care"
+  },
+  {
+   "film": "debut-2026",
+   "title": "The Debut",
+   "venueId": "avalon",
+   "venue": "Avalon Theatre",
+   "date": "2026-12-25",
+   "time": "19:45",
+   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=676004~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
+   "infoLink": "https://www.theavalon.org/films/the-debut"
+  },
+  {
+   "film": "all-of-a-sudden-2026",
+   "title": "All of a Sudden",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2026-12-25",
+   "time": "20:00",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005786",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005786?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
    "film": "dune-part-three-2026",
    "title": "Dune: Part Three",
    "venueId": "angelika",
@@ -4961,6 +5418,25 @@
    "time": "20:30",
    "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/avengers-doomsday",
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
+  },
+  {
+   "film": "dune-part-three-digital-2026",
+   "title": "DUNE: PART THREE (Digital)",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2026-12-25",
+   "time": "20:45",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005835"
+  },
+  {
+   "film": "werwulf-2026",
+   "title": "Werwulf",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2026-12-25",
+   "time": "21:30",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005834",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005834?referenceScheme=HeadOffice&allowPlaceHolder=true"
   },
   {
    "film": "avengers-doomsday-2026",
@@ -4993,6 +5469,47 @@
    "infoLink": "https://www.theavalon.org/films/hundreds-of-beavers"
   },
   {
+   "film": "dune-part-three-2026",
+   "title": "Dune: Part Three",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2026-12-26",
+   "time": "11:00",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005655",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005655?referenceScheme=HeadOffice&allowPlaceHolder=true",
+   "note": "70mm"
+  },
+  {
+   "film": "werwulf-2026",
+   "title": "Werwulf",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2026-12-26",
+   "time": "11:15",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005834",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005834?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "elsinore-2026",
+   "title": "Elsinore",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2026-12-26",
+   "time": "11:30",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005837",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005837?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "tender-loving-care-2026",
+   "title": "Tender Loving Care",
+   "venueId": "avalon",
+   "venue": "Avalon Theatre",
+   "date": "2026-12-26",
+   "time": "11:30",
+   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=676053~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
+   "infoLink": "https://www.theavalon.org/films/tender-loving-care"
+  },
+  {
    "film": "avengers-doomsday-2026",
    "title": "Avengers: Doomsday",
    "venueId": "landmark",
@@ -5000,6 +5517,16 @@
    "date": "2026-12-26",
    "time": "12:00",
    "ticketLink": "https://www.landmarktheatres.com/showtimes/"
+  },
+  {
+   "film": "debut-2026",
+   "title": "The Debut",
+   "venueId": "avalon",
+   "venue": "Avalon Theatre",
+   "date": "2026-12-26",
+   "time": "12:00",
+   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=676007~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
+   "infoLink": "https://www.theavalon.org/films/the-debut"
   },
   {
    "film": "dune-part-three-2026",
@@ -5031,6 +5558,57 @@
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
   },
   {
+   "film": "werwulf-2026",
+   "title": "Werwulf",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2026-12-26",
+   "time": "13:45",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005834",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005834?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "all-of-a-sudden-2026",
+   "title": "All of a Sudden",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2026-12-26",
+   "time": "13:50",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005786",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005786?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "dune-part-three-2026",
+   "title": "Dune: Part Three",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2026-12-26",
+   "time": "14:00",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005655",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005655?referenceScheme=HeadOffice&allowPlaceHolder=true",
+   "note": "70mm"
+  },
+  {
+   "film": "tender-loving-care-2026",
+   "title": "Tender Loving Care",
+   "venueId": "avalon",
+   "venue": "Avalon Theatre",
+   "date": "2026-12-26",
+   "time": "14:00",
+   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=676054~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
+   "infoLink": "https://www.theavalon.org/films/tender-loving-care"
+  },
+  {
+   "film": "debut-2026",
+   "title": "The Debut",
+   "venueId": "avalon",
+   "venue": "Avalon Theatre",
+   "date": "2026-12-26",
+   "time": "14:30",
+   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=676009~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
+   "infoLink": "https://www.theavalon.org/films/the-debut"
+  },
+  {
    "film": "avengers-doomsday-2026",
    "title": "Avengers: Doomsday",
    "venueId": "landmark",
@@ -5049,6 +5627,16 @@
    "ticketLink": "https://www.landmarktheatres.com/showtimes/"
   },
   {
+   "film": "werwulf-2026",
+   "title": "Werwulf",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2026-12-26",
+   "time": "16:15",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005834",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005834?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
    "film": "dune-part-three-2026",
    "title": "Dune: Part Three",
    "venueId": "angelika",
@@ -5057,6 +5645,16 @@
    "time": "16:30",
    "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/dune-part-three",
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/27754-oj.jpg"
+  },
+  {
+   "film": "tender-loving-care-2026",
+   "title": "Tender Loving Care",
+   "venueId": "avalon",
+   "venue": "Avalon Theatre",
+   "date": "2026-12-26",
+   "time": "16:30",
+   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=676055~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
+   "infoLink": "https://www.theavalon.org/films/tender-loving-care"
   },
   {
    "film": "avengers-doomsday-2026",
@@ -5069,6 +5667,37 @@
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
   },
   {
+   "film": "debut-2026",
+   "title": "The Debut",
+   "venueId": "avalon",
+   "venue": "Avalon Theatre",
+   "date": "2026-12-26",
+   "time": "17:00",
+   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=676011~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
+   "infoLink": "https://www.theavalon.org/films/the-debut"
+  },
+  {
+   "film": "elsinore-2026",
+   "title": "Elsinore",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2026-12-26",
+   "time": "17:40",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005837",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005837?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "dune-part-three-2026",
+   "title": "Dune: Part Three",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2026-12-26",
+   "time": "17:45",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005655",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005655?referenceScheme=HeadOffice&allowPlaceHolder=true",
+   "note": "70mm"
+  },
+  {
    "film": "fanny-and-alexander-theatrical-version-1982",
    "title": "Fanny and Alexander: Theatrical Version",
    "venueId": "suns",
@@ -5077,6 +5706,16 @@
    "time": "18:00",
    "ticketLink": "https://sunscinema.com/purchase/444228/",
    "infoLink": "https://sunscinema.com/movies/fanny-and-alexander-theatrical-version/"
+  },
+  {
+   "film": "werwulf-2026",
+   "title": "Werwulf",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2026-12-26",
+   "time": "18:45",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005834",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005834?referenceScheme=HeadOffice&allowPlaceHolder=true"
   },
   {
    "film": "avengers-doomsday-2026",
@@ -5097,6 +5736,36 @@
    "ticketLink": "https://www.landmarktheatres.com/showtimes/"
   },
   {
+   "film": "tender-loving-care-2026",
+   "title": "Tender Loving Care",
+   "venueId": "avalon",
+   "venue": "Avalon Theatre",
+   "date": "2026-12-26",
+   "time": "19:15",
+   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=676095~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
+   "infoLink": "https://www.theavalon.org/films/tender-loving-care"
+  },
+  {
+   "film": "debut-2026",
+   "title": "The Debut",
+   "venueId": "avalon",
+   "venue": "Avalon Theatre",
+   "date": "2026-12-26",
+   "time": "19:45",
+   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=676013~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
+   "infoLink": "https://www.theavalon.org/films/the-debut"
+  },
+  {
+   "film": "all-of-a-sudden-2026",
+   "title": "All of a Sudden",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2026-12-26",
+   "time": "20:00",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005786",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005786?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
    "film": "dune-part-three-2026",
    "title": "Dune: Part Three",
    "venueId": "angelika",
@@ -5115,6 +5784,27 @@
    "time": "20:30",
    "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/avengers-doomsday",
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
+  },
+  {
+   "film": "dune-part-three-2026",
+   "title": "Dune: Part Three",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2026-12-26",
+   "time": "20:45",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005655",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005655?referenceScheme=HeadOffice&allowPlaceHolder=true",
+   "note": "70mm"
+  },
+  {
+   "film": "werwulf-2026",
+   "title": "Werwulf",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2026-12-26",
+   "time": "21:15",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005834",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005834?referenceScheme=HeadOffice&allowPlaceHolder=true"
   },
   {
    "film": "rex-a-dinosaurs-story-1993",
@@ -5148,6 +5838,26 @@
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/27754-oj.jpg"
   },
   {
+   "film": "tender-loving-care-2026",
+   "title": "Tender Loving Care",
+   "venueId": "avalon",
+   "venue": "Avalon Theatre",
+   "date": "2026-12-27",
+   "time": "11:30",
+   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=676061~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
+   "infoLink": "https://www.theavalon.org/films/tender-loving-care"
+  },
+  {
+   "film": "elsinore-2026",
+   "title": "Elsinore",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2026-12-27",
+   "time": "11:50",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005837",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005837?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
    "film": "avengers-doomsday-2026",
    "title": "Avengers: Doomsday",
    "venueId": "landmark",
@@ -5155,6 +5865,16 @@
    "date": "2026-12-27",
    "time": "12:00",
    "ticketLink": "https://www.landmarktheatres.com/showtimes/"
+  },
+  {
+   "film": "debut-2026",
+   "title": "The Debut",
+   "venueId": "avalon",
+   "venue": "Avalon Theatre",
+   "date": "2026-12-27",
+   "time": "12:00",
+   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=676016~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
+   "infoLink": "https://www.theavalon.org/films/the-debut"
   },
   {
    "film": "dune-part-three-2026",
@@ -5176,6 +5896,17 @@
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/27754-oj.jpg"
   },
   {
+   "film": "dune-part-three-2026",
+   "title": "Dune: Part Three",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2026-12-27",
+   "time": "13:15",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005655",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005655?referenceScheme=HeadOffice&allowPlaceHolder=true",
+   "note": "70mm"
+  },
+  {
    "film": "avengers-doomsday-2026",
    "title": "Avengers: Doomsday",
    "venueId": "angelika",
@@ -5185,6 +5916,46 @@
    "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/avengers-doomsday",
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg",
    "note": "Open Captions"
+  },
+  {
+   "film": "werwulf-2026",
+   "title": "Werwulf",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2026-12-27",
+   "time": "13:30",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005834",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005834?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "tender-loving-care-2026",
+   "title": "Tender Loving Care",
+   "venueId": "avalon",
+   "venue": "Avalon Theatre",
+   "date": "2026-12-27",
+   "time": "14:00",
+   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=676063~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
+   "infoLink": "https://www.theavalon.org/films/tender-loving-care"
+  },
+  {
+   "film": "all-of-a-sudden-2026",
+   "title": "All of a Sudden",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2026-12-27",
+   "time": "14:15",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005786",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005786?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "debut-2026",
+   "title": "The Debut",
+   "venueId": "avalon",
+   "venue": "Avalon Theatre",
+   "date": "2026-12-27",
+   "time": "14:30",
+   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=676018~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
+   "infoLink": "https://www.theavalon.org/films/the-debut"
   },
   {
    "film": "avengers-doomsday-2026",
@@ -5205,6 +5976,27 @@
    "ticketLink": "https://www.landmarktheatres.com/showtimes/"
   },
   {
+   "film": "werwulf-2026",
+   "title": "Werwulf",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2026-12-27",
+   "time": "16:00",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005834",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005834?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "dune-part-three-2026",
+   "title": "Dune: Part Three",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2026-12-27",
+   "time": "16:15",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005655",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005655?referenceScheme=HeadOffice&allowPlaceHolder=true",
+   "note": "70mm"
+  },
+  {
    "film": "dune-part-three-2026",
    "title": "Dune: Part Three",
    "venueId": "angelika",
@@ -5213,6 +6005,16 @@
    "time": "16:30",
    "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/dune-part-three",
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/27754-oj.jpg"
+  },
+  {
+   "film": "tender-loving-care-2026",
+   "title": "Tender Loving Care",
+   "venueId": "avalon",
+   "venue": "Avalon Theatre",
+   "date": "2026-12-27",
+   "time": "16:30",
+   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=676064~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
+   "infoLink": "https://www.theavalon.org/films/tender-loving-care"
   },
   {
    "film": "avengers-doomsday-2026",
@@ -5225,6 +6027,26 @@
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
   },
   {
+   "film": "debut-2026",
+   "title": "The Debut",
+   "venueId": "avalon",
+   "venue": "Avalon Theatre",
+   "date": "2026-12-27",
+   "time": "17:00",
+   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=676020~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
+   "infoLink": "https://www.theavalon.org/films/the-debut"
+  },
+  {
+   "film": "elsinore-2026",
+   "title": "Elsinore",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2026-12-27",
+   "time": "18:00",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005837",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005837?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
    "film": "notes-on-displacement-2022",
    "title": "Notes on Displacement",
    "venueId": "suns",
@@ -5234,6 +6056,16 @@
    "ticketLink": "https://sunscinema.com/purchase/444221/",
    "infoLink": "https://sunscinema.com/movies/notes-on-displacement/",
    "venuePoster": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/197/2026/11/27125624/is08pNU4I1T3CdbMi1qYu07lVNa-scaled.jpg"
+  },
+  {
+   "film": "werwulf-2026",
+   "title": "Werwulf",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2026-12-27",
+   "time": "18:30",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005834",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005834?referenceScheme=HeadOffice&allowPlaceHolder=true"
   },
   {
    "film": "avengers-doomsday-2026",
@@ -5252,6 +6084,37 @@
    "date": "2026-12-27",
    "time": "19:10",
    "ticketLink": "https://www.landmarktheatres.com/showtimes/"
+  },
+  {
+   "film": "tender-loving-care-2026",
+   "title": "Tender Loving Care",
+   "venueId": "avalon",
+   "venue": "Avalon Theatre",
+   "date": "2026-12-27",
+   "time": "19:15",
+   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=676066~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
+   "infoLink": "https://www.theavalon.org/films/tender-loving-care"
+  },
+  {
+   "film": "debut-2026",
+   "title": "The Debut",
+   "venueId": "avalon",
+   "venue": "Avalon Theatre",
+   "date": "2026-12-27",
+   "time": "19:45",
+   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=676021~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
+   "infoLink": "https://www.theavalon.org/films/the-debut"
+  },
+  {
+   "film": "dune-part-three-2026",
+   "title": "Dune: Part Three",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2026-12-27",
+   "time": "20:00",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005655",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005655?referenceScheme=HeadOffice&allowPlaceHolder=true",
+   "note": "70mm"
   },
   {
    "film": "dune-part-three-2026",
@@ -5276,6 +6139,16 @@
    "venuePoster": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/197/2026/11/27130044/k29pC4MHaha8MkinR0FLQy1rrST.jpg"
   },
   {
+   "film": "all-of-a-sudden-2026",
+   "title": "All of a Sudden",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2026-12-27",
+   "time": "20:15",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005786",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005786?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
    "film": "avengers-doomsday-2026",
    "title": "Avengers: Doomsday",
    "venueId": "angelika",
@@ -5284,6 +6157,16 @@
    "time": "20:30",
    "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/avengers-doomsday",
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
+  },
+  {
+   "film": "werwulf-2026",
+   "title": "Werwulf",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2026-12-27",
+   "time": "21:00",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005834",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005834?referenceScheme=HeadOffice&allowPlaceHolder=true"
   },
   {
    "film": "avengers-doomsday-2026",
@@ -5304,6 +6187,55 @@
    "time": "10:15",
    "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/dune-part-three",
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/27754-oj.jpg"
+  },
+  {
+   "film": "werwulf-2026",
+   "title": "Werwulf",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2026-12-28",
+   "time": "11:15",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005834",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005834?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "tender-loving-care-2026",
+   "title": "Tender Loving Care",
+   "venueId": "avalon",
+   "venue": "Avalon Theatre",
+   "date": "2026-12-28",
+   "time": "11:30",
+   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=676067~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
+   "infoLink": "https://www.theavalon.org/films/tender-loving-care"
+  },
+  {
+   "film": "elsinore-2026",
+   "title": "Elsinore",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2026-12-28",
+   "time": "11:50",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005837",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005837?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "debut-2026",
+   "title": "The Debut",
+   "venueId": "avalon",
+   "venue": "Avalon Theatre",
+   "date": "2026-12-28",
+   "time": "12:00",
+   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=676024~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
+   "infoLink": "https://www.theavalon.org/films/the-debut"
+  },
+  {
+   "film": "dune-part-three-digital-2026",
+   "title": "DUNE: PART THREE (Digital)",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2026-12-28",
+   "time": "12:15",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005835"
   },
   {
    "film": "dune-part-three-2026",
@@ -5327,6 +6259,67 @@
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
   },
   {
+   "film": "werwulf-2026",
+   "title": "Werwulf",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2026-12-28",
+   "time": "13:45",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005834",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005834?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "tender-loving-care-2026",
+   "title": "Tender Loving Care",
+   "venueId": "avalon",
+   "venue": "Avalon Theatre",
+   "date": "2026-12-28",
+   "time": "14:00",
+   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=676068~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
+   "infoLink": "https://www.theavalon.org/films/tender-loving-care"
+  },
+  {
+   "film": "all-of-a-sudden-2026",
+   "title": "All of a Sudden",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2026-12-28",
+   "time": "14:15",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005786",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005786?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "debut-2026",
+   "title": "The Debut",
+   "venueId": "avalon",
+   "venue": "Avalon Theatre",
+   "date": "2026-12-28",
+   "time": "14:30",
+   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=676025~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
+   "infoLink": "https://www.theavalon.org/films/the-debut"
+  },
+  {
+   "film": "dune-part-three-2026",
+   "title": "Dune: Part Three",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2026-12-28",
+   "time": "15:45",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005655",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005655?referenceScheme=HeadOffice&allowPlaceHolder=true",
+   "note": "70mm"
+  },
+  {
+   "film": "werwulf-2026",
+   "title": "Werwulf",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2026-12-28",
+   "time": "16:15",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005834",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005834?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
    "film": "dune-part-three-2026",
    "title": "Dune: Part Three",
    "venueId": "angelika",
@@ -5337,6 +6330,16 @@
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/27754-oj.jpg"
   },
   {
+   "film": "tender-loving-care-2026",
+   "title": "Tender Loving Care",
+   "venueId": "avalon",
+   "venue": "Avalon Theatre",
+   "date": "2026-12-28",
+   "time": "16:30",
+   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=676070~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
+   "infoLink": "https://www.theavalon.org/films/tender-loving-care"
+  },
+  {
    "film": "avengers-doomsday-2026",
    "title": "Avengers: Doomsday",
    "venueId": "angelika",
@@ -5345,6 +6348,67 @@
    "time": "17:00",
    "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/avengers-doomsday",
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
+  },
+  {
+   "film": "debut-2026",
+   "title": "The Debut",
+   "venueId": "avalon",
+   "venue": "Avalon Theatre",
+   "date": "2026-12-28",
+   "time": "17:00",
+   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=676027~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
+   "infoLink": "https://www.theavalon.org/films/the-debut"
+  },
+  {
+   "film": "elsinore-2026",
+   "title": "Elsinore",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2026-12-28",
+   "time": "18:00",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005837",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005837?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "werwulf-2026",
+   "title": "Werwulf",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2026-12-28",
+   "time": "18:45",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005834",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005834?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "tender-loving-care-2026",
+   "title": "Tender Loving Care",
+   "venueId": "avalon",
+   "venue": "Avalon Theatre",
+   "date": "2026-12-28",
+   "time": "19:15",
+   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=676069~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
+   "infoLink": "https://www.theavalon.org/films/tender-loving-care"
+  },
+  {
+   "film": "dune-part-three-2026",
+   "title": "Dune: Part Three",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2026-12-28",
+   "time": "19:30",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005655",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005655?referenceScheme=HeadOffice&allowPlaceHolder=true",
+   "note": "70mm"
+  },
+  {
+   "film": "debut-2026",
+   "title": "The Debut",
+   "venueId": "avalon",
+   "venue": "Avalon Theatre",
+   "date": "2026-12-28",
+   "time": "19:45",
+   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=676029~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
+   "infoLink": "https://www.theavalon.org/films/the-debut"
   },
   {
    "film": "dune-part-three-2026",
@@ -5357,6 +6421,16 @@
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/27754-oj.jpg"
   },
   {
+   "film": "all-of-a-sudden-2026",
+   "title": "All of a Sudden",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2026-12-28",
+   "time": "20:15",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005786",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005786?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
    "film": "avengers-doomsday-2026",
    "title": "Avengers: Doomsday",
    "venueId": "angelika",
@@ -5365,6 +6439,16 @@
    "time": "20:30",
    "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/avengers-doomsday",
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
+  },
+  {
+   "film": "werwulf-2026",
+   "title": "Werwulf",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2026-12-28",
+   "time": "21:15",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005834",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005834?referenceScheme=HeadOffice&allowPlaceHolder=true"
   },
   {
    "film": "avengers-doomsday-2026",
@@ -5387,6 +6471,55 @@
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/27754-oj.jpg"
   },
   {
+   "film": "werwulf-2026",
+   "title": "Werwulf",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2026-12-29",
+   "time": "11:15",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005834",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005834?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "tender-loving-care-2026",
+   "title": "Tender Loving Care",
+   "venueId": "avalon",
+   "venue": "Avalon Theatre",
+   "date": "2026-12-29",
+   "time": "11:30",
+   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=676075~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
+   "infoLink": "https://www.theavalon.org/films/tender-loving-care"
+  },
+  {
+   "film": "elsinore-2026",
+   "title": "Elsinore",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2026-12-29",
+   "time": "11:50",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005837",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005837?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "debut-2026",
+   "title": "The Debut",
+   "venueId": "avalon",
+   "venue": "Avalon Theatre",
+   "date": "2026-12-29",
+   "time": "12:00",
+   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=676071~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
+   "infoLink": "https://www.theavalon.org/films/the-debut"
+  },
+  {
+   "film": "dune-part-three-digital-2026",
+   "title": "DUNE: PART THREE (Digital)",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2026-12-29",
+   "time": "12:15",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005835"
+  },
+  {
    "film": "dune-part-three-2026",
    "title": "Dune: Part Three",
    "venueId": "angelika",
@@ -5407,6 +6540,67 @@
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
   },
   {
+   "film": "werwulf-2026",
+   "title": "Werwulf",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2026-12-29",
+   "time": "13:45",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005834",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005834?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "tender-loving-care-2026",
+   "title": "Tender Loving Care",
+   "venueId": "avalon",
+   "venue": "Avalon Theatre",
+   "date": "2026-12-29",
+   "time": "14:00",
+   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=676076~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
+   "infoLink": "https://www.theavalon.org/films/tender-loving-care"
+  },
+  {
+   "film": "all-of-a-sudden-2026",
+   "title": "All of a Sudden",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2026-12-29",
+   "time": "14:15",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005786",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005786?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "debut-2026",
+   "title": "The Debut",
+   "venueId": "avalon",
+   "venue": "Avalon Theatre",
+   "date": "2026-12-29",
+   "time": "14:30",
+   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=676072~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
+   "infoLink": "https://www.theavalon.org/films/the-debut"
+  },
+  {
+   "film": "dune-part-three-2026",
+   "title": "Dune: Part Three",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2026-12-29",
+   "time": "15:45",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005655",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005655?referenceScheme=HeadOffice&allowPlaceHolder=true",
+   "note": "70mm"
+  },
+  {
+   "film": "werwulf-2026",
+   "title": "Werwulf",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2026-12-29",
+   "time": "16:15",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005834",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005834?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
    "film": "dune-part-three-2026",
    "title": "Dune: Part Three",
    "venueId": "angelika",
@@ -5418,6 +6612,16 @@
    "note": "Open Captions"
   },
   {
+   "film": "tender-loving-care-2026",
+   "title": "Tender Loving Care",
+   "venueId": "avalon",
+   "venue": "Avalon Theatre",
+   "date": "2026-12-29",
+   "time": "16:30",
+   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=676077~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
+   "infoLink": "https://www.theavalon.org/films/tender-loving-care"
+  },
+  {
    "film": "avengers-doomsday-2026",
    "title": "Avengers: Doomsday",
    "venueId": "angelika",
@@ -5426,6 +6630,36 @@
    "time": "17:00",
    "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/avengers-doomsday",
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
+  },
+  {
+   "film": "debut-2026",
+   "title": "The Debut",
+   "venueId": "avalon",
+   "venue": "Avalon Theatre",
+   "date": "2026-12-29",
+   "time": "17:00",
+   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=676073~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
+   "infoLink": "https://www.theavalon.org/films/the-debut"
+  },
+  {
+   "film": "elsinore-2026",
+   "title": "Elsinore",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2026-12-29",
+   "time": "18:00",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005837",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005837?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "werwulf-2026",
+   "title": "Werwulf",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2026-12-29",
+   "time": "18:45",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005834",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005834?referenceScheme=HeadOffice&allowPlaceHolder=true"
   },
   {
    "film": "metropolitan-1990",
@@ -5439,6 +6673,37 @@
    "soldOut": true
   },
   {
+   "film": "tender-loving-care-2026",
+   "title": "Tender Loving Care",
+   "venueId": "avalon",
+   "venue": "Avalon Theatre",
+   "date": "2026-12-29",
+   "time": "19:15",
+   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=676078~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
+   "infoLink": "https://www.theavalon.org/films/tender-loving-care"
+  },
+  {
+   "film": "dune-part-three-2026",
+   "title": "Dune: Part Three",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2026-12-29",
+   "time": "19:30",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005655",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005655?referenceScheme=HeadOffice&allowPlaceHolder=true",
+   "note": "70mm"
+  },
+  {
+   "film": "debut-2026",
+   "title": "The Debut",
+   "venueId": "avalon",
+   "venue": "Avalon Theatre",
+   "date": "2026-12-29",
+   "time": "19:45",
+   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=676074~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
+   "infoLink": "https://www.theavalon.org/films/the-debut"
+  },
+  {
    "film": "dune-part-three-2026",
    "title": "Dune: Part Three",
    "venueId": "angelika",
@@ -5449,6 +6714,16 @@
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/27754-oj.jpg"
   },
   {
+   "film": "all-of-a-sudden-2026",
+   "title": "All of a Sudden",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2026-12-29",
+   "time": "20:15",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005786",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005786?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
    "film": "avengers-doomsday-2026",
    "title": "Avengers: Doomsday",
    "venueId": "angelika",
@@ -5457,6 +6732,16 @@
    "time": "20:30",
    "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/avengers-doomsday",
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
+  },
+  {
+   "film": "werwulf-2026",
+   "title": "Werwulf",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2026-12-29",
+   "time": "21:15",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005834",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005834?referenceScheme=HeadOffice&allowPlaceHolder=true"
   },
   {
    "film": "apartment-1960",
@@ -5491,6 +6776,55 @@
    "note": "Crybaby Matinee"
   },
   {
+   "film": "werwulf-2026",
+   "title": "Werwulf",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2026-12-30",
+   "time": "11:15",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005834",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005834?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "tender-loving-care-2026",
+   "title": "Tender Loving Care",
+   "venueId": "avalon",
+   "venue": "Avalon Theatre",
+   "date": "2026-12-30",
+   "time": "11:30",
+   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=676081~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
+   "infoLink": "https://www.theavalon.org/films/tender-loving-care"
+  },
+  {
+   "film": "elsinore-2026",
+   "title": "Elsinore",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2026-12-30",
+   "time": "11:50",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005837",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005837?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "debut-2026",
+   "title": "The Debut",
+   "venueId": "avalon",
+   "venue": "Avalon Theatre",
+   "date": "2026-12-30",
+   "time": "12:00",
+   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=676079~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
+   "infoLink": "https://www.theavalon.org/films/the-debut"
+  },
+  {
+   "film": "dune-part-three-digital-2026",
+   "title": "DUNE: PART THREE (Digital)",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2026-12-30",
+   "time": "12:15",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005835"
+  },
+  {
    "film": "dune-part-three-2026",
    "title": "Dune: Part Three",
    "venueId": "angelika",
@@ -5512,6 +6846,67 @@
    "note": "Open Captions"
   },
   {
+   "film": "werwulf-2026",
+   "title": "Werwulf",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2026-12-30",
+   "time": "13:45",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005834",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005834?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "tender-loving-care-2026",
+   "title": "Tender Loving Care",
+   "venueId": "avalon",
+   "venue": "Avalon Theatre",
+   "date": "2026-12-30",
+   "time": "14:00",
+   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=676089~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
+   "infoLink": "https://www.theavalon.org/films/tender-loving-care"
+  },
+  {
+   "film": "all-of-a-sudden-2026",
+   "title": "All of a Sudden",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2026-12-30",
+   "time": "14:15",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005786",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005786?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "debut-2026",
+   "title": "The Debut",
+   "venueId": "avalon",
+   "venue": "Avalon Theatre",
+   "date": "2026-12-30",
+   "time": "14:30",
+   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=676083~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
+   "infoLink": "https://www.theavalon.org/films/the-debut"
+  },
+  {
+   "film": "dune-part-three-2026",
+   "title": "Dune: Part Three",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2026-12-30",
+   "time": "15:45",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005655",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005655?referenceScheme=HeadOffice&allowPlaceHolder=true",
+   "note": "70mm"
+  },
+  {
+   "film": "werwulf-2026",
+   "title": "Werwulf",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2026-12-30",
+   "time": "16:15",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005834",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005834?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
    "film": "dune-part-three-2026",
    "title": "Dune: Part Three",
    "venueId": "angelika",
@@ -5522,6 +6917,16 @@
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/27754-oj.jpg"
   },
   {
+   "film": "tender-loving-care-2026",
+   "title": "Tender Loving Care",
+   "venueId": "avalon",
+   "venue": "Avalon Theatre",
+   "date": "2026-12-30",
+   "time": "16:30",
+   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=676090~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
+   "infoLink": "https://www.theavalon.org/films/tender-loving-care"
+  },
+  {
    "film": "avengers-doomsday-2026",
    "title": "Avengers: Doomsday",
    "venueId": "angelika",
@@ -5530,6 +6935,36 @@
    "time": "17:00",
    "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/avengers-doomsday",
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
+  },
+  {
+   "film": "debut-2026",
+   "title": "The Debut",
+   "venueId": "avalon",
+   "venue": "Avalon Theatre",
+   "date": "2026-12-30",
+   "time": "17:00",
+   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=676084~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
+   "infoLink": "https://www.theavalon.org/films/the-debut"
+  },
+  {
+   "film": "elsinore-2026",
+   "title": "Elsinore",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2026-12-30",
+   "time": "18:00",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005837",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005837?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "werwulf-2026",
+   "title": "Werwulf",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2026-12-30",
+   "time": "18:45",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005834",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005834?referenceScheme=HeadOffice&allowPlaceHolder=true"
   },
   {
    "film": "rex-a-dinosaurs-story-1993",
@@ -5543,6 +6978,37 @@
    "venuePoster": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/197/2026/11/27130643/f7EsJ9YCIslx2pf4AGOGe8GfqgJ.jpg"
   },
   {
+   "film": "tender-loving-care-2026",
+   "title": "Tender Loving Care",
+   "venueId": "avalon",
+   "venue": "Avalon Theatre",
+   "date": "2026-12-30",
+   "time": "19:15",
+   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=676091~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
+   "infoLink": "https://www.theavalon.org/films/tender-loving-care"
+  },
+  {
+   "film": "dune-part-three-2026",
+   "title": "Dune: Part Three",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2026-12-30",
+   "time": "19:30",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005655",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005655?referenceScheme=HeadOffice&allowPlaceHolder=true",
+   "note": "70mm"
+  },
+  {
+   "film": "debut-2026",
+   "title": "The Debut",
+   "venueId": "avalon",
+   "venue": "Avalon Theatre",
+   "date": "2026-12-30",
+   "time": "19:45",
+   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=676085~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
+   "infoLink": "https://www.theavalon.org/films/the-debut"
+  },
+  {
    "film": "dune-part-three-2026",
    "title": "Dune: Part Three",
    "venueId": "angelika",
@@ -5553,6 +7019,16 @@
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/27754-oj.jpg"
   },
   {
+   "film": "all-of-a-sudden-2026",
+   "title": "All of a Sudden",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2026-12-30",
+   "time": "20:15",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005786",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005786?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
    "film": "avengers-doomsday-2026",
    "title": "Avengers: Doomsday",
    "venueId": "angelika",
@@ -5561,6 +7037,16 @@
    "time": "20:30",
    "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/avengers-doomsday",
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
+  },
+  {
+   "film": "werwulf-2026",
+   "title": "Werwulf",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2026-12-30",
+   "time": "21:15",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005834",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005834?referenceScheme=HeadOffice&allowPlaceHolder=true"
   },
   {
    "film": "strange-days-1995",
@@ -5584,6 +7070,55 @@
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
   },
   {
+   "film": "elsinore-2026",
+   "title": "Elsinore",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2026-12-31",
+   "time": "11:15",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005837",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005837?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "tender-loving-care-2026",
+   "title": "Tender Loving Care",
+   "venueId": "avalon",
+   "venue": "Avalon Theatre",
+   "date": "2026-12-31",
+   "time": "11:30",
+   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=676082~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
+   "infoLink": "https://www.theavalon.org/films/tender-loving-care"
+  },
+  {
+   "film": "werwulf-2026",
+   "title": "Werwulf",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2026-12-31",
+   "time": "11:45",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005834",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005834?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "debut-2026",
+   "title": "The Debut",
+   "venueId": "avalon",
+   "venue": "Avalon Theatre",
+   "date": "2026-12-31",
+   "time": "12:00",
+   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=676080~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
+   "infoLink": "https://www.theavalon.org/films/the-debut"
+  },
+  {
+   "film": "dune-part-three-digital-2026",
+   "title": "DUNE: PART THREE (Digital)",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2026-12-31",
+   "time": "12:15",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005835"
+  },
+  {
    "film": "avengers-doomsday-2026",
    "title": "Avengers: Doomsday",
    "venueId": "angelika",
@@ -5592,6 +7127,75 @@
    "time": "13:30",
    "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/avengers-doomsday",
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
+  },
+  {
+   "film": "werwulf-2026",
+   "title": "Werwulf",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2026-12-31",
+   "time": "13:30",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005834",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005834?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "tender-loving-care-2026",
+   "title": "Tender Loving Care",
+   "venueId": "avalon",
+   "venue": "Avalon Theatre",
+   "date": "2026-12-31",
+   "time": "14:00",
+   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=676092~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
+   "infoLink": "https://www.theavalon.org/films/tender-loving-care"
+  },
+  {
+   "film": "all-of-a-sudden-2026",
+   "title": "All of a Sudden",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2026-12-31",
+   "time": "14:15",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005786",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005786?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "debut-2026",
+   "title": "The Debut",
+   "venueId": "avalon",
+   "venue": "Avalon Theatre",
+   "date": "2026-12-31",
+   "time": "14:30",
+   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=676086~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
+   "infoLink": "https://www.theavalon.org/films/the-debut"
+  },
+  {
+   "film": "dune-part-three-digital-2026",
+   "title": "DUNE: PART THREE (Digital)",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2026-12-31",
+   "time": "15:15",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005835"
+  },
+  {
+   "film": "werwulf-2026",
+   "title": "Werwulf",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2026-12-31",
+   "time": "16:00",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005834",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005834?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "tender-loving-care-2026",
+   "title": "Tender Loving Care",
+   "venueId": "avalon",
+   "venue": "Avalon Theatre",
+   "date": "2026-12-31",
+   "time": "16:30",
+   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=676093~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
+   "infoLink": "https://www.theavalon.org/films/tender-loving-care"
   },
   {
    "film": "avengers-doomsday-2026",
@@ -5605,6 +7209,75 @@
    "note": "Open Captions"
   },
   {
+   "film": "debut-2026",
+   "title": "The Debut",
+   "venueId": "avalon",
+   "venue": "Avalon Theatre",
+   "date": "2026-12-31",
+   "time": "17:00",
+   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=676087~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
+   "infoLink": "https://www.theavalon.org/films/the-debut"
+  },
+  {
+   "film": "elsinore-2026",
+   "title": "Elsinore",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2026-12-31",
+   "time": "18:00",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005837",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005837?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "dune-part-three-digital-2026",
+   "title": "DUNE: PART THREE (Digital)",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2026-12-31",
+   "time": "18:15",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005835"
+  },
+  {
+   "film": "werwulf-2026",
+   "title": "Werwulf",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2026-12-31",
+   "time": "18:30",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005834",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005834?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "tender-loving-care-2026",
+   "title": "Tender Loving Care",
+   "venueId": "avalon",
+   "venue": "Avalon Theatre",
+   "date": "2026-12-31",
+   "time": "19:15",
+   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=676094~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
+   "infoLink": "https://www.theavalon.org/films/tender-loving-care"
+  },
+  {
+   "film": "debut-2026",
+   "title": "The Debut",
+   "venueId": "avalon",
+   "venue": "Avalon Theatre",
+   "date": "2026-12-31",
+   "time": "19:45",
+   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=676088~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
+   "infoLink": "https://www.theavalon.org/films/the-debut"
+  },
+  {
+   "film": "all-of-a-sudden-2026",
+   "title": "All of a Sudden",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2026-12-31",
+   "time": "20:15",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005786",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005786?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
    "film": "avengers-doomsday-2026",
    "title": "Avengers: Doomsday",
    "venueId": "angelika",
@@ -5613,6 +7286,25 @@
    "time": "20:30",
    "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/avengers-doomsday",
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
+  },
+  {
+   "film": "dune-part-three-digital-2026",
+   "title": "DUNE: PART THREE (Digital)",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2026-12-31",
+   "time": "21:00",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005835"
+  },
+  {
+   "film": "werwulf-2026",
+   "title": "Werwulf",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2026-12-31",
+   "time": "21:15",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005834",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005834?referenceScheme=HeadOffice&allowPlaceHolder=true"
   },
   {
    "film": "avengers-doomsday-2026",
@@ -5625,6 +7317,37 @@
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
   },
   {
+   "film": "werwulf-2026",
+   "title": "Werwulf",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-01-01",
+   "time": "11:15",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005834",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005834?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "elsinore-2026",
+   "title": "Elsinore",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-01-01",
+   "time": "11:30",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005837",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005837?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "dune-part-three-2026",
+   "title": "Dune: Part Three",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-01-01",
+   "time": "12:30",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005655",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005655?referenceScheme=HeadOffice&allowPlaceHolder=true",
+   "note": "70mm"
+  },
+  {
    "film": "avengers-doomsday-2026",
    "title": "Avengers: Doomsday",
    "venueId": "angelika",
@@ -5633,6 +7356,47 @@
    "time": "13:30",
    "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/avengers-doomsday",
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
+  },
+  {
+   "film": "werwulf-2026",
+   "title": "Werwulf",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-01-01",
+   "time": "13:45",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005834",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005834?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "all-of-a-sudden-2026",
+   "title": "All of a Sudden",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-01-01",
+   "time": "14:00",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005786",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005786?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "dune-part-three-2026",
+   "title": "Dune: Part Three",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-01-01",
+   "time": "15:45",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005655",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005655?referenceScheme=HeadOffice&allowPlaceHolder=true",
+   "note": "70mm"
+  },
+  {
+   "film": "werwulf-2026",
+   "title": "Werwulf",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-01-01",
+   "time": "16:15",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005834",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005834?referenceScheme=HeadOffice&allowPlaceHolder=true"
   },
   {
    "film": "avengers-doomsday-2026",
@@ -5645,6 +7409,47 @@
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
   },
   {
+   "film": "elsinore-2026",
+   "title": "Elsinore",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-01-01",
+   "time": "17:45",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005837",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005837?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "werwulf-2026",
+   "title": "Werwulf",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-01-01",
+   "time": "18:45",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005834",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005834?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "dune-part-three-2026",
+   "title": "Dune: Part Three",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-01-01",
+   "time": "19:30",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005655",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005655?referenceScheme=HeadOffice&allowPlaceHolder=true",
+   "note": "70mm"
+  },
+  {
+   "film": "all-of-a-sudden-2026",
+   "title": "All of a Sudden",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-01-01",
+   "time": "20:00",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005786",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005786?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
    "film": "avengers-doomsday-2026",
    "title": "Avengers: Doomsday",
    "venueId": "angelika",
@@ -5653,6 +7458,16 @@
    "time": "20:30",
    "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/avengers-doomsday",
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
+  },
+  {
+   "film": "werwulf-2026",
+   "title": "Werwulf",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-01-01",
+   "time": "21:15",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005834",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005834?referenceScheme=HeadOffice&allowPlaceHolder=true"
   },
   {
    "film": "avengers-doomsday-2026",
@@ -5675,6 +7490,37 @@
    "infoLink": "https://www.theavalon.org/films/hundreds-of-beavers"
   },
   {
+   "film": "elsinore-2026",
+   "title": "Elsinore",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-01-02",
+   "time": "11:15",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005837",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005837?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "dune-part-three-2026",
+   "title": "Dune: Part Three",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-01-02",
+   "time": "11:30",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005655",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005655?referenceScheme=HeadOffice&allowPlaceHolder=true",
+   "note": "70mm"
+  },
+  {
+   "film": "werwulf-2026",
+   "title": "Werwulf",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-01-02",
+   "time": "11:30",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005834",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005834?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
    "film": "avengers-doomsday-2026",
    "title": "Avengers: Doomsday",
    "venueId": "angelika",
@@ -5683,6 +7529,47 @@
    "time": "13:30",
    "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/avengers-doomsday",
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
+  },
+  {
+   "film": "werwulf-2026",
+   "title": "Werwulf",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-01-02",
+   "time": "13:30",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005834",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005834?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "all-of-a-sudden-2026",
+   "title": "All of a Sudden",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-01-02",
+   "time": "14:20",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005786",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005786?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "dune-part-three-2026",
+   "title": "Dune: Part Three",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-01-02",
+   "time": "14:45",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005655",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005655?referenceScheme=HeadOffice&allowPlaceHolder=true",
+   "note": "70mm"
+  },
+  {
+   "film": "werwulf-2026",
+   "title": "Werwulf",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-01-02",
+   "time": "16:00",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005834",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005834?referenceScheme=HeadOffice&allowPlaceHolder=true"
   },
   {
    "film": "avengers-doomsday-2026",
@@ -5695,6 +7582,47 @@
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
   },
   {
+   "film": "elsinore-2026",
+   "title": "Elsinore",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-01-02",
+   "time": "18:05",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005837",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005837?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "dune-part-three-2026",
+   "title": "Dune: Part Three",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-01-02",
+   "time": "18:20",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005655",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005655?referenceScheme=HeadOffice&allowPlaceHolder=true",
+   "note": "70mm"
+  },
+  {
+   "film": "werwulf-2026",
+   "title": "Werwulf",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-01-02",
+   "time": "18:30",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005834",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005834?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "all-of-a-sudden-2026",
+   "title": "All of a Sudden",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-01-02",
+   "time": "20:20",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005786",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005786?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
    "film": "avengers-doomsday-2026",
    "title": "Avengers: Doomsday",
    "venueId": "angelika",
@@ -5705,6 +7633,25 @@
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
   },
   {
+   "film": "dune-part-three-digital-2026",
+   "title": "DUNE: PART THREE (Digital)",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-01-02",
+   "time": "21:00",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005835"
+  },
+  {
+   "film": "werwulf-2026",
+   "title": "Werwulf",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-01-02",
+   "time": "21:30",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005834",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005834?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
    "film": "avengers-doomsday-2026",
    "title": "Avengers: Doomsday",
    "venueId": "angelika",
@@ -5713,6 +7660,27 @@
    "time": "10:00",
    "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/avengers-doomsday",
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
+  },
+  {
+   "film": "elsinore-2026",
+   "title": "Elsinore",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-01-03",
+   "time": "11:50",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005837",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005837?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "dune-part-three-2026",
+   "title": "Dune: Part Three",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-01-03",
+   "time": "13:15",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005655",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005655?referenceScheme=HeadOffice&allowPlaceHolder=true",
+   "note": "70mm"
   },
   {
    "film": "avengers-doomsday-2026",
@@ -5726,6 +7694,47 @@
    "note": "Open Captions"
   },
   {
+   "film": "werwulf-2026",
+   "title": "Werwulf",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-01-03",
+   "time": "13:30",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005834",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005834?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "all-of-a-sudden-2026",
+   "title": "All of a Sudden",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-01-03",
+   "time": "14:20",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005786",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005786?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "werwulf-2026",
+   "title": "Werwulf",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-01-03",
+   "time": "16:00",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005834",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005834?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "dune-part-three-2026",
+   "title": "Dune: Part Three",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-01-03",
+   "time": "16:15",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005655",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005655?referenceScheme=HeadOffice&allowPlaceHolder=true",
+   "note": "70mm"
+  },
+  {
    "film": "avengers-doomsday-2026",
    "title": "Avengers: Doomsday",
    "venueId": "angelika",
@@ -5736,6 +7745,47 @@
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
   },
   {
+   "film": "elsinore-2026",
+   "title": "Elsinore",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-01-03",
+   "time": "18:05",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005837",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005837?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "werwulf-2026",
+   "title": "Werwulf",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-01-03",
+   "time": "18:30",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005834",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005834?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "dune-part-three-2026",
+   "title": "Dune: Part Three",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-01-03",
+   "time": "20:00",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005655",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005655?referenceScheme=HeadOffice&allowPlaceHolder=true",
+   "note": "70mm"
+  },
+  {
+   "film": "all-of-a-sudden-2026",
+   "title": "All of a Sudden",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-01-03",
+   "time": "20:20",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005786",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005786?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
    "film": "avengers-doomsday-2026",
    "title": "Avengers: Doomsday",
    "venueId": "angelika",
@@ -5746,6 +7796,16 @@
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
   },
   {
+   "film": "werwulf-2026",
+   "title": "Werwulf",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-01-03",
+   "time": "21:00",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005834",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005834?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
    "film": "avengers-doomsday-2026",
    "title": "Avengers: Doomsday",
    "venueId": "angelika",
@@ -5754,6 +7814,35 @@
    "time": "10:00",
    "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/avengers-doomsday",
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
+  },
+  {
+   "film": "elsinore-2026",
+   "title": "Elsinore",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-01-04",
+   "time": "11:15",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005837",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005837?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "werwulf-2026",
+   "title": "Werwulf",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-01-04",
+   "time": "11:45",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005834",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005834?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "dune-part-three-digital-2026",
+   "title": "DUNE: PART THREE (Digital)",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-01-04",
+   "time": "12:00",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005835"
   },
   {
    "film": "avengers-doomsday-2026",
@@ -5766,6 +7855,45 @@
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
   },
   {
+   "film": "werwulf-2026",
+   "title": "Werwulf",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-01-04",
+   "time": "13:30",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005834",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005834?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "all-of-a-sudden-2026",
+   "title": "All of a Sudden",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-01-04",
+   "time": "14:15",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005786",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005786?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "dune-part-three-digital-2026",
+   "title": "DUNE: PART THREE (Digital)",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-01-04",
+   "time": "15:00",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005835"
+  },
+  {
+   "film": "werwulf-2026",
+   "title": "Werwulf",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-01-04",
+   "time": "16:00",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005834",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005834?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
    "film": "avengers-doomsday-2026",
    "title": "Avengers: Doomsday",
    "venueId": "angelika",
@@ -5774,6 +7902,47 @@
    "time": "17:00",
    "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/avengers-doomsday",
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
+  },
+  {
+   "film": "elsinore-2026",
+   "title": "Elsinore",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-01-04",
+   "time": "18:00",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005837",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005837?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "dune-part-three-2026",
+   "title": "Dune: Part Three",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-01-04",
+   "time": "18:20",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005655",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005655?referenceScheme=HeadOffice&allowPlaceHolder=true",
+   "note": "70mm"
+  },
+  {
+   "film": "werwulf-2026",
+   "title": "Werwulf",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-01-04",
+   "time": "18:30",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005834",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005834?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "all-of-a-sudden-2026",
+   "title": "All of a Sudden",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-01-04",
+   "time": "20:15",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005786",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005786?referenceScheme=HeadOffice&allowPlaceHolder=true"
   },
   {
    "film": "avengers-doomsday-2026",
@@ -5786,6 +7955,25 @@
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
   },
   {
+   "film": "dune-part-three-digital-2026",
+   "title": "DUNE: PART THREE (Digital)",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-01-04",
+   "time": "21:00",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005835"
+  },
+  {
+   "film": "werwulf-2026",
+   "title": "Werwulf",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-01-04",
+   "time": "21:20",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005834",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005834?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
    "film": "avengers-doomsday-2026",
    "title": "Avengers: Doomsday",
    "venueId": "angelika",
@@ -5794,6 +7982,35 @@
    "time": "10:00",
    "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/avengers-doomsday",
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
+  },
+  {
+   "film": "elsinore-2026",
+   "title": "Elsinore",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-01-05",
+   "time": "11:15",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005837",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005837?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "werwulf-2026",
+   "title": "Werwulf",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-01-05",
+   "time": "11:45",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005834",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005834?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "dune-part-three-digital-2026",
+   "title": "DUNE: PART THREE (Digital)",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-01-05",
+   "time": "12:00",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005835"
   },
   {
    "film": "avengers-doomsday-2026",
@@ -5806,6 +8023,45 @@
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
   },
   {
+   "film": "werwulf-2026",
+   "title": "Werwulf",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-01-05",
+   "time": "13:30",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005834",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005834?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "all-of-a-sudden-2026",
+   "title": "All of a Sudden",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-01-05",
+   "time": "14:15",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005786",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005786?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "dune-part-three-digital-2026",
+   "title": "DUNE: PART THREE (Digital)",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-01-05",
+   "time": "15:00",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005835"
+  },
+  {
+   "film": "werwulf-2026",
+   "title": "Werwulf",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-01-05",
+   "time": "16:00",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005834",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005834?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
    "film": "avengers-doomsday-2026",
    "title": "Avengers: Doomsday",
    "venueId": "angelika",
@@ -5814,6 +8070,47 @@
    "time": "17:00",
    "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/avengers-doomsday",
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
+  },
+  {
+   "film": "elsinore-2026",
+   "title": "Elsinore",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-01-05",
+   "time": "18:00",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005837",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005837?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "dune-part-three-2026",
+   "title": "Dune: Part Three",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-01-05",
+   "time": "18:20",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005655",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005655?referenceScheme=HeadOffice&allowPlaceHolder=true",
+   "note": "70mm"
+  },
+  {
+   "film": "werwulf-2026",
+   "title": "Werwulf",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-01-05",
+   "time": "18:30",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005834",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005834?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "all-of-a-sudden-2026",
+   "title": "All of a Sudden",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-01-05",
+   "time": "20:15",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005786",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005786?referenceScheme=HeadOffice&allowPlaceHolder=true"
   },
   {
    "film": "avengers-doomsday-2026",
@@ -5826,6 +8123,25 @@
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
   },
   {
+   "film": "dune-part-three-digital-2026",
+   "title": "DUNE: PART THREE (Digital)",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-01-05",
+   "time": "21:00",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005835"
+  },
+  {
+   "film": "werwulf-2026",
+   "title": "Werwulf",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-01-05",
+   "time": "21:20",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005834",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005834?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
    "film": "avengers-doomsday-2026",
    "title": "Avengers: Doomsday",
    "venueId": "angelika",
@@ -5834,6 +8150,35 @@
    "time": "10:00",
    "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/avengers-doomsday",
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
+  },
+  {
+   "film": "elsinore-2026",
+   "title": "Elsinore",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-01-06",
+   "time": "11:15",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005837",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005837?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "werwulf-2026",
+   "title": "Werwulf",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-01-06",
+   "time": "11:45",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005834",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005834?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "dune-part-three-digital-2026",
+   "title": "DUNE: PART THREE (Digital)",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-01-06",
+   "time": "12:00",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005835"
   },
   {
    "film": "avengers-doomsday-2026",
@@ -5846,6 +8191,45 @@
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
   },
   {
+   "film": "werwulf-2026",
+   "title": "Werwulf",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-01-06",
+   "time": "13:30",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005834",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005834?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "all-of-a-sudden-2026",
+   "title": "All of a Sudden",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-01-06",
+   "time": "14:15",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005786",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005786?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "dune-part-three-digital-2026",
+   "title": "DUNE: PART THREE (Digital)",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-01-06",
+   "time": "15:00",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005835"
+  },
+  {
+   "film": "werwulf-2026",
+   "title": "Werwulf",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-01-06",
+   "time": "16:00",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005834",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005834?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
    "film": "avengers-doomsday-2026",
    "title": "Avengers: Doomsday",
    "venueId": "angelika",
@@ -5854,6 +8238,37 @@
    "time": "17:00",
    "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/avengers-doomsday",
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
+  },
+  {
+   "film": "elsinore-2026",
+   "title": "Elsinore",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-01-06",
+   "time": "18:00",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005837",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005837?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "dune-part-three-2026",
+   "title": "Dune: Part Three",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-01-06",
+   "time": "18:20",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005655",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005655?referenceScheme=HeadOffice&allowPlaceHolder=true",
+   "note": "70mm"
+  },
+  {
+   "film": "werwulf-2026",
+   "title": "Werwulf",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-01-06",
+   "time": "18:30",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005834",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005834?referenceScheme=HeadOffice&allowPlaceHolder=true"
   },
   {
    "film": "being-heumann-2026",
@@ -5866,6 +8281,16 @@
    "infoLink": "https://www.theavalon.org/films/being-heumann"
   },
   {
+   "film": "all-of-a-sudden-2026",
+   "title": "All of a Sudden",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-01-06",
+   "time": "20:15",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005786",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005786?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
    "film": "avengers-doomsday-2026",
    "title": "Avengers: Doomsday",
    "venueId": "angelika",
@@ -5874,6 +8299,25 @@
    "time": "20:30",
    "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/avengers-doomsday",
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
+  },
+  {
+   "film": "dune-part-three-digital-2026",
+   "title": "DUNE: PART THREE (Digital)",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-01-06",
+   "time": "21:00",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005835"
+  },
+  {
+   "film": "werwulf-2026",
+   "title": "Werwulf",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-01-06",
+   "time": "21:20",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005834",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005834?referenceScheme=HeadOffice&allowPlaceHolder=true"
   },
   {
    "film": "avengers-doomsday-2026",
@@ -5886,6 +8330,35 @@
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
   },
   {
+   "film": "elsinore-2026",
+   "title": "Elsinore",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-01-07",
+   "time": "11:15",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005837",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005837?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "werwulf-2026",
+   "title": "Werwulf",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-01-07",
+   "time": "11:45",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005834",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005834?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "dune-part-three-digital-2026",
+   "title": "DUNE: PART THREE (Digital)",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-01-07",
+   "time": "12:00",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005835"
+  },
+  {
    "film": "avengers-doomsday-2026",
    "title": "Avengers: Doomsday",
    "venueId": "angelika",
@@ -5896,14 +8369,43 @@
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
   },
   {
-   "film": "avengers-doomsday-2026",
-   "title": "Avengers: Doomsday",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
+   "film": "werwulf-2026",
+   "title": "Werwulf",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
    "date": "2027-01-07",
-   "time": "17:00",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/avengers-doomsday",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
+   "time": "13:30",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005834",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005834?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "all-of-a-sudden-2026",
+   "title": "All of a Sudden",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-01-07",
+   "time": "14:15",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005786",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005786?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "dune-part-three-digital-2026",
+   "title": "DUNE: PART THREE (Digital)",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-01-07",
+   "time": "15:00",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005835"
+  },
+  {
+   "film": "werwulf-2026",
+   "title": "Werwulf",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-01-07",
+   "time": "16:00",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005834",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005834?referenceScheme=HeadOffice&allowPlaceHolder=true"
   },
   {
    "film": "avengers-doomsday-2026",
@@ -5911,9 +8413,79 @@
    "venueId": "angelika",
    "venue": "Angelika Pop-Up at Union Market",
    "date": "2027-01-07",
-   "time": "20:30",
+   "time": "16:45",
    "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/avengers-doomsday",
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
+  },
+  {
+   "film": "elsinore-2026",
+   "title": "Elsinore",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-01-07",
+   "time": "18:00",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005837",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005837?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "dune-part-three-2026",
+   "title": "Dune: Part Three",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-01-07",
+   "time": "18:20",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005655",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005655?referenceScheme=HeadOffice&allowPlaceHolder=true",
+   "note": "70mm"
+  },
+  {
+   "film": "werwulf-2026",
+   "title": "Werwulf",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-01-07",
+   "time": "18:30",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005834",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005834?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "avengers-doomsday-2026",
+   "title": "Avengers: Doomsday",
+   "venueId": "angelika",
+   "venue": "Angelika Pop-Up at Union Market",
+   "date": "2027-01-07",
+   "time": "20:00",
+   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/avengers-doomsday",
+   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
+  },
+  {
+   "film": "all-of-a-sudden-2026",
+   "title": "All of a Sudden",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-01-07",
+   "time": "20:15",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005786",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005786?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "dune-part-three-digital-2026",
+   "title": "DUNE: PART THREE (Digital)",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-01-07",
+   "time": "21:00",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005835"
+  },
+  {
+   "film": "werwulf-2026",
+   "title": "Werwulf",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-01-07",
+   "time": "21:20",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005834",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005834?referenceScheme=HeadOffice&allowPlaceHolder=true"
   },
   {
    "film": "avengers-doomsday-2026",
@@ -6225,6 +8797,18 @@
    "time": "10:30",
    "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=670432~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
    "infoLink": "https://www.theavalon.org/films/hay-fever"
+  },
+  {
+   "film": "prestige-2006",
+   "title": "The Prestige",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-01-28",
+   "time": "18:30",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005836",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005836?referenceScheme=HeadOffice&allowPlaceHolder=true",
+   "series": "New Releases",
+   "note": "70mm · 20th anniversary · New 70mm Print | 20th Anniversary | Advance Screening: Thurs, Jan. 28, 6:30 p.m"
   },
   {
    "film": "renoir-and-love-2027",
