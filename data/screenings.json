@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-15T13:58:04.509Z",
+ "lastUpdated": "2026-12-16T08:36:13.231Z",
  "films": {
   "all-of-a-sudden-2026": {
    "title": "All of a Sudden",
@@ -27,6 +27,20 @@
    ],
    "tmdbId": 284,
    "rep": true
+  },
+  "artificial-2026": {
+   "title": "Artificial",
+   "year": 2026,
+   "director": "Luca Guadagnino",
+   "runtime": 141,
+   "poster": "https://image.tmdb.org/t/p/w342/zxsXhi17ItiLakD3mDFgU1C6SFf.jpg",
+   "overview": "In November 2023, amidst the height of a global AI boom, OpenAI co-founder Ilya Sutskever teamed with the company board to make one of the defining decisions that has drastically reshaped the company as we know it, the firing of current CEO Sam Altman. This controversial decision would lead to immense backlash, ultimately resulting in Altman's return five days later.",
+   "genres": [
+    "History",
+    "Drama",
+    "Comedy"
+   ],
+   "tmdbId": 1492198
   },
   "avengers-doomsday-2026": {
    "title": "Avengers: Doomsday",
@@ -67,21 +81,6 @@
     "Drama"
    ],
    "tmdbId": 1074074
-  },
-  "best-christmas-pageant-ever-2024": {
-   "title": "The Best Christmas Pageant Ever",
-   "year": 2024,
-   "director": "Dallas Jenkins",
-   "runtime": 99,
-   "poster": "https://image.tmdb.org/t/p/w342/6XjvhydAlXbQodoWbIf77H0Dd9R.jpg",
-   "overview": "The Herdman kids are undeniably the worst kids in the history of the world. They lie, steal, cheat, bully and overall terrorize their small community. But this Christmas, they're taking over their local church Pageant – and they just might unwittingly teach a shocked little town the true meaning of Christmas.",
-   "genres": [
-    "Comedy",
-    "Drama",
-    "Family"
-   ],
-   "tmdbId": 1206617,
-   "rep": true
   },
   "black-christmas-1974": {
    "title": "Black Christmas",
@@ -330,21 +329,6 @@
    ],
    "tmdbId": 1457866
   },
-  "go-1999": {
-   "title": "Go",
-   "year": 1999,
-   "director": "Doug Liman",
-   "runtime": 102,
-   "poster": "https://image.tmdb.org/t/p/w342/7UzD5Dmu3jqb2ls4Lnb4SYQqbYm.jpg",
-   "overview": "A supermarket clerk decides to step in for an absent drug dealer, setting off an explosive, comedic chain of events.",
-   "genres": [
-    "Crime",
-    "Comedy",
-    "Thriller"
-   ],
-   "tmdbId": 9430,
-   "rep": true
-  },
   "grinch-2018": {
    "title": "The Grinch",
    "year": 2018,
@@ -360,18 +344,6 @@
    ],
    "tmdbId": 360920,
    "rep": true
-  },
-  "guest-2026": {
-   "title": "The Guest",
-   "year": 2026,
-   "director": "Mads Mengel",
-   "runtime": 99,
-   "poster": "https://image.tmdb.org/t/p/w342/Agpqn5YurARQJiwZlnLLO29bwQn.jpg",
-   "overview": "At a luxury seaside hotel, Karl and Emilie are preparing for their son’s naming party, when Karl’s estranged mother, Vibeke, suddenly turns up uninvited. Karl want’s her gone, but his sister, Rikke, insists there won’t be any issues. Over one tense weekend, old patterns and buried wounds surface in front of in-laws and guests — until the celebration fractures into a collision.",
-   "genres": [
-    "Drama"
-   ],
-   "tmdbId": 1706729
   },
   "hay-fever-2027": {
    "title": "Hay Fever",
@@ -739,18 +711,6 @@
    "tmdbId": 1047332,
    "rep": true
   },
-  "our-erika-2026": {
-   "title": "Our Erika",
-   "year": 2026,
-   "director": "German Golub",
-   "runtime": 125,
-   "poster": "https://image.tmdb.org/t/p/w342/9mavby8G7L6HW81JZ9hVwcDNmC2.jpg",
-   "overview": "The inspiring journey of Estonian track bicycle racer Erika Salumäe, as she navigates the pressures of fame, personal sacrifice, and national pride, redefining resilience in the pursuit of her Olympic dreams.",
-   "genres": [
-    "Drama"
-   ],
-   "tmdbId": 1316398
-  },
   "paikar-2025": {
    "title": "Paikar",
    "year": 2025,
@@ -824,33 +784,6 @@
     "Science Fiction"
    ],
    "tmdbId": 1124,
-   "rep": true
-  },
-  "prosecution-2026": {
-   "title": "Prosecution",
-   "year": 2026,
-   "director": "Faraz Shariat",
-   "runtime": 113,
-   "poster": "https://image.tmdb.org/t/p/w342/jS5ouQj3RRElDBr1NP21y5eiTK5.jpg",
-   "overview": "After surviving a racist attack, state prosecutor Seyo Kim takes her own case to court – confronting both the perpetrators and a justice system that turns a blind eye to right-wing extremism.",
-   "genres": [
-    "Thriller"
-   ],
-   "tmdbId": 1599784
-  },
-  "r-xmas-2001": {
-   "title": "'R Xmas",
-   "year": 2001,
-   "director": "Abel Ferrara",
-   "runtime": 85,
-   "poster": "https://image.tmdb.org/t/p/w342/DzoSalOppsZ5by1X2ISevQH2U4.jpg",
-   "overview": "A New York drug dealer is kidnapped, and his wife must try to come up with the money and drugs to free him from his abductors before Christmas.",
-   "genres": [
-    "Drama",
-    "Crime",
-    "Thriller"
-   ],
-   "tmdbId": 49110,
    "rep": true
   },
   "ray-gunn-2026": {
@@ -980,18 +913,6 @@
    ],
    "tmdbId": 1476466
   },
-  "ulya-2026": {
-   "title": "Ulya",
-   "year": 2026,
-   "director": "Viesturs Kairišs",
-   "runtime": 102,
-   "poster": "https://image.tmdb.org/t/p/w342/denvPIlNmETvBjmXofNDVU6l9C1.jpg",
-   "overview": "A giant girl lives in a wild rural environment. When the modern world enters this isolated Russian Old Believer milieu, the girl is taken away and dragged into the world of professional sports. The aim does not differ much from that of a circus in the Middle Ages – to entertain audiences and exploit the limits of people’s mental and physical abilities. But the girl proves to have unbelievable…",
-   "genres": [
-    "Drama"
-   ],
-   "tmdbId": 1490241
-  },
   "werwulf-2026": {
    "title": "Werwulf",
    "year": 2026,
@@ -1003,6 +924,21 @@
     "Horror"
    ],
    "tmdbId": 1421903
+  },
+  "when-harry-met-sally-1989": {
+   "title": "When Harry Met Sally...",
+   "year": 1989,
+   "director": "Rob Reiner",
+   "runtime": 96,
+   "poster": "https://image.tmdb.org/t/p/w342/rFOiFUhTMtDetqCGClC9PIgnC1P.jpg",
+   "overview": "Sex always gets in the way of friendships between men and women. At least, that's what Harry Burns believes. So when Harry meets Sally Albright and a deep friendship blossoms between them, Harry's determined not to let his attraction to Sally destroy it. But when a night of weakness ends in a morning of panic, can the pair avoid succumbing to Harry's fears by remaining friends and admitting they…",
+   "genres": [
+    "Comedy",
+    "Romance",
+    "Drama"
+   ],
+   "tmdbId": 639,
+   "rep": true
   },
   "white-christmas-1954": {
    "title": "White Christmas",
@@ -1033,33 +969,6 @@
     "Thriller"
    ],
    "tmdbId": 891621
-  },
-  "wild-wild-east-2026": {
-   "title": "Wild Wild East",
-   "year": 2026,
-   "director": "Jan Holoubek",
-   "runtime": 105,
-   "poster": "https://image.tmdb.org/t/p/w342/xaiJzTCdZpbFC4JB0sTNMFgAu1A.jpg",
-   "overview": "In occupied Poland 1943, German official Martin Wolff is sent to a remote village to investigate the disappearance of a Jewish lawyer. His arrival unsettles the fragile order between scarred villagers, corrupt collaborators, and Nazi authorities, unearthing a web of betrayal and greed tied to whispers of the lawyer’s hidden fortune. Yet as the village’s darkest truths come to light, Wolff’s…",
-   "genres": [
-    "War",
-    "Thriller",
-    "Crime"
-   ],
-   "tmdbId": 1514333
-  },
-  "women-as-lovers-2026": {
-   "title": "Women as Lovers",
-   "year": 2026,
-   "director": "Koxi",
-   "runtime": 98,
-   "poster": "https://image.tmdb.org/t/p/w342/nU95Tcc9468uqYy3pLeD1TKDubp.jpg",
-   "overview": "Although hostess Brigitte and life-loving schoolgirl Paula only meet in person once, their fates and lives are closely intertwined.",
-   "genres": [
-    "Romance",
-    "Drama"
-   ],
-   "tmdbId": 1452018
   },
   "yellow-letters-2026": {
    "title": "Yellow Letters",
@@ -1099,418 +1008,6 @@
   }
  },
  "screenings": [
-  {
-   "film": "wild-horse-nine-2026",
-   "title": "Wild Horse Nine",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2026-12-15",
-   "time": "11:00",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=674080~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/wild-horse-nine"
-  },
-  {
-   "film": "elsinore-2026",
-   "title": "Elsinore",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2026-12-15",
-   "time": "11:15",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=673940~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/elsinore"
-  },
-  {
-   "film": "fatherland-2026",
-   "title": "Fatherland",
-   "venueId": "afi",
-   "venue": "AFI Silver Theatre",
-   "date": "2026-12-15",
-   "time": "12:00",
-   "ticketLink": "https://silver.afi.com/movies/detail/0100005712",
-   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005712?referenceScheme=HeadOffice&allowPlaceHolder=true",
-   "note": "2027 Oscar® Selection, Poland"
-  },
-  {
-   "film": "minotaur-2026",
-   "title": "Minotaur",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
-   "date": "2026-12-15",
-   "time": "12:45",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/minotaur",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/28910-oj.jpg",
-   "note": "English subtitles"
-  },
-  {
-   "film": "ray-gunn-2026",
-   "title": "Ray Gunn",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
-   "date": "2026-12-15",
-   "time": "13:00",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/ray-gunn",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/30156-oj.jpg"
-  },
-  {
-   "film": "ink-2026",
-   "title": "Ink",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
-   "date": "2026-12-15",
-   "time": "13:15",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/ink",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/30161-oj.jpg"
-  },
-  {
-   "film": "wild-horse-nine-2026",
-   "title": "Wild Horse Nine",
-   "venueId": "afi",
-   "venue": "AFI Silver Theatre",
-   "date": "2026-12-15",
-   "time": "13:15",
-   "ticketLink": "https://silver.afi.com/movies/detail/0100005767",
-   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005767?referenceScheme=HeadOffice&allowPlaceHolder=true"
-  },
-  {
-   "film": "wild-horse-nine-2026",
-   "title": "Wild Horse Nine",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2026-12-15",
-   "time": "13:35",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=674081~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/wild-horse-nine"
-  },
-  {
-   "film": "elsinore-2026",
-   "title": "Elsinore",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2026-12-15",
-   "time": "14:00",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=673941~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/elsinore"
-  },
-  {
-   "film": "minotaur-2026",
-   "title": "Minotaur",
-   "venueId": "afi",
-   "venue": "AFI Silver Theatre",
-   "date": "2026-12-15",
-   "time": "14:00",
-   "ticketLink": "https://silver.afi.com/movies/detail/0100005794",
-   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005794?referenceScheme=HeadOffice&allowPlaceHolder=true",
-   "series": "New Releases",
-   "note": "Special Presentation | 2027 Oscar® Selection, France"
-  },
-  {
-   "film": "fatherland-2026",
-   "title": "Fatherland",
-   "venueId": "afi",
-   "venue": "AFI Silver Theatre",
-   "date": "2026-12-15",
-   "time": "14:15",
-   "ticketLink": "https://silver.afi.com/movies/detail/0100005712",
-   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005712?referenceScheme=HeadOffice&allowPlaceHolder=true",
-   "note": "2027 Oscar® Selection, Poland"
-  },
-  {
-   "film": "ray-gunn-2026",
-   "title": "Ray Gunn",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-15",
-   "time": "15:30",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "further-mis-adventures-of-cliff-booth-2026",
-   "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-15",
-   "time": "15:40",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "club-kid-2026",
-   "title": "Club Kid",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
-   "date": "2026-12-15",
-   "time": "15:50",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/club-kid",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/29379-oj.jpg"
-  },
-  {
-   "film": "la-bola-negra-2026",
-   "title": "La Bola Negra",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-15",
-   "time": "15:50",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "minotaur-2026",
-   "title": "Minotaur",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
-   "date": "2026-12-15",
-   "time": "16:00",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/minotaur",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/28910-oj.jpg",
-   "note": "English subtitles"
-  },
-  {
-   "film": "prosecution-2026",
-   "title": "Prosecution",
-   "venueId": "afi",
-   "venue": "AFI Silver Theatre",
-   "date": "2026-12-15",
-   "time": "16:00",
-   "ticketLink": "https://silver.afi.com/movies/detail/0100005799",
-   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005799?referenceScheme=HeadOffice&allowPlaceHolder=true"
-  },
-  {
-   "film": "hunger-games-sunrise-on-the-reaping-2026",
-   "title": "The Hunger Games: Sunrise on the Reaping",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-15",
-   "time": "16:00",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "minotaur-2026",
-   "title": "Minotaur",
-   "venueId": "afi",
-   "venue": "AFI Silver Theatre",
-   "date": "2026-12-15",
-   "time": "16:10",
-   "ticketLink": "https://silver.afi.com/movies/detail/0100005794",
-   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005794?referenceScheme=HeadOffice&allowPlaceHolder=true",
-   "series": "New Releases",
-   "note": "Special Presentation | 2027 Oscar® Selection, France"
-  },
-  {
-   "film": "club-kid-2026",
-   "title": "Club Kid",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-15",
-   "time": "16:15",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "ink-2026",
-   "title": "Ink",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
-   "date": "2026-12-15",
-   "time": "16:15",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/ink",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/30161-oj.jpg",
-   "note": "Open Captions"
-  },
-  {
-   "film": "wild-horse-nine-2026",
-   "title": "Wild Horse Nine",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2026-12-15",
-   "time": "16:15",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=674082~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/wild-horse-nine"
-  },
-  {
-   "film": "further-mis-adventures-of-cliff-booth-2026",
-   "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-15",
-   "time": "16:40",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "women-as-lovers-2026",
-   "title": "Women as Lovers",
-   "venueId": "afi",
-   "venue": "AFI Silver Theatre",
-   "date": "2026-12-15",
-   "time": "16:50",
-   "ticketLink": "https://silver.afi.com/movies/detail/0100005809",
-   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005809?referenceScheme=HeadOffice&allowPlaceHolder=true",
-   "note": "U.S. Premiere"
-  },
-  {
-   "film": "la-bola-negra-2026",
-   "title": "La Bola Negra",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-15",
-   "time": "18:40",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "la-bola-negra-2026",
-   "title": "La Bola Negra",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
-   "date": "2026-12-15",
-   "time": "18:45",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/la-bola-negra",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/28390-oj.jpg",
-   "note": "English subtitles"
-  },
-  {
-   "film": "minotaur-2026",
-   "title": "Minotaur",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
-   "date": "2026-12-15",
-   "time": "19:00",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/minotaur",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/28910-oj.jpg",
-   "note": "English subtitles"
-  },
-  {
-   "film": "best-christmas-pageant-ever-2024",
-   "title": "The Best Christmas Pageant Ever",
-   "venueId": "miracle",
-   "venue": "Miracle Theatre",
-   "date": "2026-12-15",
-   "time": "19:00",
-   "ticketLink": "https://themiracletheatre.com/events/the-best-christmas-pageant-ever-12/",
-   "venuePoster": "https://themiracletheatre.com/wp-content/uploads/2026/11/the-best-christmas-pageant-ever-11.jpg"
-  },
-  {
-   "film": "guest-2026",
-   "title": "The Guest",
-   "venueId": "afi",
-   "venue": "AFI Silver Theatre",
-   "date": "2026-12-15",
-   "time": "19:00",
-   "ticketLink": "https://silver.afi.com/movies/detail/0100005783",
-   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005783?referenceScheme=HeadOffice&allowPlaceHolder=true"
-  },
-  {
-   "film": "wild-horse-nine-2026",
-   "title": "Wild Horse Nine",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2026-12-15",
-   "time": "19:00",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=674083~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/wild-horse-nine"
-  },
-  {
-   "film": "wild-wild-east-2026",
-   "title": "Wild Wild East",
-   "venueId": "afi",
-   "venue": "AFI Silver Theatre",
-   "date": "2026-12-15",
-   "time": "19:00",
-   "ticketLink": "https://silver.afi.com/movies/detail/0100005813",
-   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005813?referenceScheme=HeadOffice&allowPlaceHolder=true"
-  },
-  {
-   "film": "you-can-see-everything-2026",
-   "title": "You Can See Everything",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-15",
-   "time": "19:00",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "hunger-games-sunrise-on-the-reaping-2026",
-   "title": "The Hunger Games: Sunrise on the Reaping",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-15",
-   "time": "19:10",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "ink-2026",
-   "title": "Ink",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
-   "date": "2026-12-15",
-   "time": "19:15",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/ink",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/30161-oj.jpg"
-  },
-  {
-   "film": "wild-horse-nine-2026",
-   "title": "Wild Horse Nine",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-15",
-   "time": "19:20",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "club-kid-2026",
-   "title": "Club Kid",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-15",
-   "time": "19:30",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "dune-part-three-2026",
-   "title": "Dune: Part Three",
-   "venueId": "afi",
-   "venue": "AFI Silver Theatre",
-   "date": "2026-12-15",
-   "time": "19:30",
-   "ticketLink": "https://silver.afi.com/movies/detail/0100005655",
-   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005655?referenceScheme=HeadOffice&allowPlaceHolder=true",
-   "note": "70mm"
-  },
-  {
-   "film": "further-mis-adventures-of-cliff-booth-2026",
-   "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-15",
-   "time": "19:40",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "elsinore-2026",
-   "title": "Elsinore",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2026-12-15",
-   "time": "20:00",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=673942~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/elsinore"
-  },
-  {
-   "film": "our-erika-2026",
-   "title": "Our Erika",
-   "venueId": "afi",
-   "venue": "AFI Silver Theatre",
-   "date": "2026-12-15",
-   "time": "21:15",
-   "ticketLink": "https://silver.afi.com/movies/detail/0100005784",
-   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005784?referenceScheme=HeadOffice&allowPlaceHolder=true"
-  },
-  {
-   "film": "ulya-2026",
-   "title": "Ulya",
-   "venueId": "afi",
-   "venue": "AFI Silver Theatre",
-   "date": "2026-12-15",
-   "time": "21:20",
-   "ticketLink": "https://silver.afi.com/movies/detail/0100005806",
-   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005806?referenceScheme=HeadOffice&allowPlaceHolder=true",
-   "note": "2027 Oscar® Selection, Latvia"
-  },
   {
    "film": "wild-horse-nine-2026",
    "title": "Wild Horse Nine",
@@ -1809,17 +1306,6 @@
    "note": "English subtitles"
   },
   {
-   "film": "go-1999",
-   "title": "Go",
-   "venueId": "suns",
-   "venue": "Suns Cinema",
-   "date": "2026-12-16",
-   "time": "19:00",
-   "ticketLink": "https://sunscinema.com/movies/go/",
-   "venuePoster": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/197/2026/11/27123654/7UzD5Dmu3jqb2ls4Lnb4SYQqbYm.jpg",
-   "soldOut": true
-  },
-  {
    "film": "minotaur-2026",
    "title": "Minotaur",
    "venueId": "angelika",
@@ -1960,17 +1446,6 @@
    "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005774?referenceScheme=HeadOffice&allowPlaceHolder=true"
   },
   {
-   "film": "r-xmas-2001",
-   "title": "'R Xmas",
-   "venueId": "suns",
-   "venue": "Suns Cinema",
-   "date": "2026-12-16",
-   "time": "21:30",
-   "ticketLink": "https://sunscinema.com/purchase/444180/",
-   "infoLink": "https://sunscinema.com/movies/r-xmas/",
-   "venuePoster": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/197/2026/11/27124021/DzoSalOppsZ5by1X2ISevQH2U4.jpg"
-  },
-  {
    "film": "elsinore-2026",
    "title": "Elsinore",
    "venueId": "avalon",
@@ -2044,6 +1519,15 @@
    "infoLink": "https://www.theavalon.org/films/wild-horse-nine"
   },
   {
+   "film": "avengers-doomsday-2026",
+   "title": "Avengers: Doomsday",
+   "venueId": "landmark",
+   "venue": "Landmark Atlantic Plumbing Cinema",
+   "date": "2026-12-17",
+   "time": "14:00",
+   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
+  },
+  {
    "film": "dune-part-three-2026",
    "title": "Dune: Part Three",
    "venueId": "angelika",
@@ -2054,6 +1538,15 @@
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/27754-oj.jpg"
   },
   {
+   "film": "dune-part-three-2026",
+   "title": "Dune: Part Three",
+   "venueId": "landmark",
+   "venue": "Landmark Atlantic Plumbing Cinema",
+   "date": "2026-12-17",
+   "time": "14:00",
+   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
+  },
+  {
    "film": "elsinore-2026",
    "title": "Elsinore",
    "venueId": "avalon",
@@ -2062,6 +1555,15 @@
    "time": "14:00",
    "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=673947~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
    "infoLink": "https://www.theavalon.org/films/elsinore"
+  },
+  {
+   "film": "wild-horse-nine-2026",
+   "title": "Wild Horse Nine",
+   "venueId": "landmark",
+   "venue": "Landmark Atlantic Plumbing Cinema",
+   "date": "2026-12-17",
+   "time": "14:05",
+   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
   },
   {
    "film": "wild-horse-nine-2026",
@@ -2095,6 +1597,15 @@
    "note": "2027 Oscar® Selection, Poland"
   },
   {
+   "film": "further-mis-adventures-of-cliff-booth-2026",
+   "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+   "venueId": "landmark",
+   "venue": "Landmark Atlantic Plumbing Cinema",
+   "date": "2026-12-17",
+   "time": "15:10",
+   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
+  },
+  {
    "film": "avengers-doomsday-2026",
    "title": "Avengers: Doomsday",
    "venueId": "landmark",
@@ -2114,6 +1625,16 @@
    "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005794?referenceScheme=HeadOffice&allowPlaceHolder=true",
    "series": "New Releases",
    "note": "Special Presentation | 2027 Oscar® Selection, France"
+  },
+  {
+   "film": "avengers-doomsday-2026",
+   "title": "Avengers: Doomsday",
+   "venueId": "angelika",
+   "venue": "Angelika Pop-Up at Union Market",
+   "date": "2026-12-17",
+   "time": "16:00",
+   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/avengers-doomsday",
+   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
   },
   {
    "film": "dune-part-three-2026",
@@ -2151,6 +1672,15 @@
    "venue": "Landmark Atlantic Plumbing Cinema",
    "date": "2026-12-17",
    "time": "16:30",
+   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
+  },
+  {
+   "film": "further-mis-adventures-of-cliff-booth-2026",
+   "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+   "venueId": "landmark",
+   "venue": "Landmark Atlantic Plumbing Cinema",
+   "date": "2026-12-17",
+   "time": "16:40",
    "ticketLink": "https://www.landmarktheatres.com/showtimes/"
   },
   {
@@ -2200,6 +1730,15 @@
    "venue": "Landmark Atlantic Plumbing Cinema",
    "date": "2026-12-17",
    "time": "18:00",
+   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
+  },
+  {
+   "film": "la-bola-negra-2026",
+   "title": "La Bola Negra",
+   "venueId": "landmark",
+   "venue": "Landmark Atlantic Plumbing Cinema",
+   "date": "2026-12-17",
+   "time": "18:10",
    "ticketLink": "https://www.landmarktheatres.com/showtimes/"
   },
   {
@@ -2293,6 +1832,15 @@
    "infoLink": "https://www.theavalon.org/films/elsinore"
   },
   {
+   "film": "further-mis-adventures-of-cliff-booth-2026",
+   "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+   "venueId": "landmark",
+   "venue": "Landmark Atlantic Plumbing Cinema",
+   "date": "2026-12-17",
+   "time": "19:40",
+   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
+  },
+  {
    "film": "avengers-doomsday-2026",
    "title": "Avengers: Doomsday",
    "venueId": "landmark",
@@ -2354,12 +1902,39 @@
   {
    "film": "avengers-doomsday-2026",
    "title": "Avengers: Doomsday",
+   "venueId": "landmark",
+   "venue": "Landmark Atlantic Plumbing Cinema",
+   "date": "2026-12-17",
+   "time": "21:45",
+   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
+  },
+  {
+   "film": "avengers-doomsday-2026",
+   "title": "Avengers: Doomsday",
    "venueId": "angelika",
    "venue": "Angelika Pop-Up at Union Market",
    "date": "2026-12-17",
    "time": "22:00",
    "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/avengers-doomsday",
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
+  },
+  {
+   "film": "avengers-doomsday-2026",
+   "title": "Avengers: Doomsday",
+   "venueId": "landmark",
+   "venue": "Landmark Atlantic Plumbing Cinema",
+   "date": "2026-12-17",
+   "time": "22:10",
+   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
+  },
+  {
+   "film": "club-kid-2026",
+   "title": "Club Kid",
+   "venueId": "landmark",
+   "venue": "Landmark Atlantic Plumbing Cinema",
+   "date": "2026-12-17",
+   "time": "22:15",
+   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
   },
   {
    "film": "avengers-doomsday-2026",
@@ -3918,6 +3493,16 @@
    "note": "70mm"
   },
   {
+   "film": "polar-express-2004",
+   "title": "The Polar Express",
+   "venueId": "4eye",
+   "venue": "4EYE Film Center",
+   "date": "2026-12-21",
+   "time": "16:00",
+   "ticketLink": "https://4eyefilmcenter.org/events/the-polar-express/",
+   "venuePoster": "https://4eyefilmcenter.org/wp-content/uploads/event-posters/9d9fbab2d32b6c6cad503ab7bc46583b-large.jpg"
+  },
+  {
    "film": "wild-horse-nine-2026",
    "title": "Wild Horse Nine",
    "venueId": "avalon",
@@ -3999,6 +3584,16 @@
    "time": "19:00",
    "ticketLink": "https://themiracletheatre.com/events/home-alone-10/",
    "venuePoster": "https://themiracletheatre.com/wp-content/uploads/2026/11/home-alone-10.jpg"
+  },
+  {
+   "film": "when-harry-met-sally-1989",
+   "title": "When Harry Met Sally...",
+   "venueId": "4eye",
+   "venue": "4EYE Film Center",
+   "date": "2026-12-21",
+   "time": "19:00",
+   "ticketLink": "https://4eyefilmcenter.org/events/when-harry-met-sally/",
+   "venuePoster": "https://4eyefilmcenter.org/wp-content/uploads/event-posters/94f4fc47b1b8637e78ff6f153fdef333-large.jpg"
   },
   {
    "film": "wild-horse-nine-2026",
@@ -4717,6 +4312,16 @@
    "ticketLink": "https://sunscinema.com/movies/die-hard/",
    "venuePoster": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/197/2021/11/19143234/yFihWxQcmqcaBR31QM6Y8gT6aYV.jpg",
    "soldOut": true
+  },
+  {
+   "film": "its-a-wonderful-life-1946",
+   "title": "It's a Wonderful Life",
+   "venueId": "miracle",
+   "venue": "Miracle Theatre",
+   "date": "2026-12-23",
+   "time": "19:00",
+   "ticketLink": "https://themiracletheatre.com/events/its-a-wonderful-life-12/",
+   "venuePoster": "https://themiracletheatre.com/wp-content/uploads/2026/11/its-a-wonderful-life-12.jpg"
   },
   {
    "film": "wild-horse-nine-2026",
@@ -8498,6 +8103,16 @@
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
   },
   {
+   "film": "artificial-2026",
+   "title": "Artificial",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-01-08",
+   "time": "12:40",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005839",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005839?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
    "film": "avengers-doomsday-2026",
    "title": "Avengers: Doomsday",
    "venueId": "angelika",
@@ -8506,6 +8121,16 @@
    "time": "13:30",
    "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/avengers-doomsday",
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
+  },
+  {
+   "film": "artificial-2026",
+   "title": "Artificial",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-01-08",
+   "time": "15:30",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005839",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005839?referenceScheme=HeadOffice&allowPlaceHolder=true"
   },
   {
    "film": "avengers-doomsday-2026",
@@ -8518,6 +8143,16 @@
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
   },
   {
+   "film": "artificial-2026",
+   "title": "Artificial",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-01-08",
+   "time": "18:20",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005839",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005839?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
    "film": "avengers-doomsday-2026",
    "title": "Avengers: Doomsday",
    "venueId": "angelika",
@@ -8526,6 +8161,16 @@
    "time": "20:30",
    "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/avengers-doomsday",
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
+  },
+  {
+   "film": "artificial-2026",
+   "title": "Artificial",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-01-08",
+   "time": "21:05",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005839",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005839?referenceScheme=HeadOffice&allowPlaceHolder=true"
   },
   {
    "film": "avengers-doomsday-2026",
@@ -8538,6 +8183,16 @@
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
   },
   {
+   "film": "artificial-2026",
+   "title": "Artificial",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-01-09",
+   "time": "12:40",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005839",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005839?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
    "film": "avengers-doomsday-2026",
    "title": "Avengers: Doomsday",
    "venueId": "angelika",
@@ -8546,6 +8201,16 @@
    "time": "13:30",
    "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/avengers-doomsday",
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
+  },
+  {
+   "film": "artificial-2026",
+   "title": "Artificial",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-01-09",
+   "time": "15:30",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005839",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005839?referenceScheme=HeadOffice&allowPlaceHolder=true"
   },
   {
    "film": "avengers-doomsday-2026",
@@ -8558,6 +8223,16 @@
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
   },
   {
+   "film": "artificial-2026",
+   "title": "Artificial",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-01-09",
+   "time": "18:20",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005839",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005839?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
    "film": "avengers-doomsday-2026",
    "title": "Avengers: Doomsday",
    "venueId": "angelika",
@@ -8566,6 +8241,16 @@
    "time": "20:30",
    "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/avengers-doomsday",
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
+  },
+  {
+   "film": "artificial-2026",
+   "title": "Artificial",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-01-09",
+   "time": "21:10",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005839",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005839?referenceScheme=HeadOffice&allowPlaceHolder=true"
   },
   {
    "film": "avengers-doomsday-2026",
@@ -8576,6 +8261,16 @@
    "time": "10:00",
    "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/avengers-doomsday",
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
+  },
+  {
+   "film": "artificial-2026",
+   "title": "Artificial",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-01-10",
+   "time": "12:40",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005839",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005839?referenceScheme=HeadOffice&allowPlaceHolder=true"
   },
   {
    "film": "avengers-doomsday-2026",
@@ -8589,6 +8284,16 @@
    "note": "Open Captions"
   },
   {
+   "film": "artificial-2026",
+   "title": "Artificial",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-01-10",
+   "time": "15:30",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005839",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005839?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
    "film": "avengers-doomsday-2026",
    "title": "Avengers: Doomsday",
    "venueId": "angelika",
@@ -8599,6 +8304,16 @@
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
   },
   {
+   "film": "artificial-2026",
+   "title": "Artificial",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-01-10",
+   "time": "18:20",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005839",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005839?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
    "film": "avengers-doomsday-2026",
    "title": "Avengers: Doomsday",
    "venueId": "angelika",
@@ -8609,6 +8324,16 @@
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
   },
   {
+   "film": "artificial-2026",
+   "title": "Artificial",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-01-10",
+   "time": "21:10",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005839",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005839?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
    "film": "avengers-doomsday-2026",
    "title": "Avengers: Doomsday",
    "venueId": "angelika",
@@ -8617,6 +8342,16 @@
    "time": "10:00",
    "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/avengers-doomsday",
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
+  },
+  {
+   "film": "artificial-2026",
+   "title": "Artificial",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-01-11",
+   "time": "12:40",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005839",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005839?referenceScheme=HeadOffice&allowPlaceHolder=true"
   },
   {
    "film": "avengers-doomsday-2026",
@@ -8629,6 +8364,16 @@
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
   },
   {
+   "film": "artificial-2026",
+   "title": "Artificial",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-01-11",
+   "time": "15:30",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005839",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005839?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
    "film": "avengers-doomsday-2026",
    "title": "Avengers: Doomsday",
    "venueId": "angelika",
@@ -8637,6 +8382,16 @@
    "time": "17:00",
    "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/avengers-doomsday",
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
+  },
+  {
+   "film": "artificial-2026",
+   "title": "Artificial",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-01-11",
+   "time": "18:20",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005839",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005839?referenceScheme=HeadOffice&allowPlaceHolder=true"
   },
   {
    "film": "avengers-doomsday-2026",
@@ -8649,6 +8404,16 @@
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
   },
   {
+   "film": "artificial-2026",
+   "title": "Artificial",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-01-11",
+   "time": "21:10",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005839",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005839?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
    "film": "avengers-doomsday-2026",
    "title": "Avengers: Doomsday",
    "venueId": "angelika",
@@ -8657,6 +8422,16 @@
    "time": "10:00",
    "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/avengers-doomsday",
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
+  },
+  {
+   "film": "artificial-2026",
+   "title": "Artificial",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-01-12",
+   "time": "12:40",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005839",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005839?referenceScheme=HeadOffice&allowPlaceHolder=true"
   },
   {
    "film": "avengers-doomsday-2026",
@@ -8669,6 +8444,16 @@
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
   },
   {
+   "film": "artificial-2026",
+   "title": "Artificial",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-01-12",
+   "time": "15:30",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005839",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005839?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
    "film": "avengers-doomsday-2026",
    "title": "Avengers: Doomsday",
    "venueId": "angelika",
@@ -8677,6 +8462,16 @@
    "time": "17:00",
    "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/avengers-doomsday",
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
+  },
+  {
+   "film": "artificial-2026",
+   "title": "Artificial",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-01-12",
+   "time": "18:20",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005839",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005839?referenceScheme=HeadOffice&allowPlaceHolder=true"
   },
   {
    "film": "avengers-doomsday-2026",
@@ -8689,6 +8484,16 @@
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
   },
   {
+   "film": "artificial-2026",
+   "title": "Artificial",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-01-12",
+   "time": "21:10",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005839",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005839?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
    "film": "avengers-doomsday-2026",
    "title": "Avengers: Doomsday",
    "venueId": "angelika",
@@ -8697,6 +8502,16 @@
    "time": "10:00",
    "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/avengers-doomsday",
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
+  },
+  {
+   "film": "artificial-2026",
+   "title": "Artificial",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-01-13",
+   "time": "12:40",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005839",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005839?referenceScheme=HeadOffice&allowPlaceHolder=true"
   },
   {
    "film": "avengers-doomsday-2026",
@@ -8709,6 +8524,16 @@
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
   },
   {
+   "film": "artificial-2026",
+   "title": "Artificial",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-01-13",
+   "time": "15:30",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005839",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005839?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
    "film": "avengers-doomsday-2026",
    "title": "Avengers: Doomsday",
    "venueId": "angelika",
@@ -8717,6 +8542,16 @@
    "time": "17:00",
    "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/avengers-doomsday",
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
+  },
+  {
+   "film": "artificial-2026",
+   "title": "Artificial",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-01-13",
+   "time": "18:20",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005839",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005839?referenceScheme=HeadOffice&allowPlaceHolder=true"
   },
   {
    "film": "little-thief-2026",
@@ -8739,6 +8574,16 @@
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
   },
   {
+   "film": "artificial-2026",
+   "title": "Artificial",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-01-13",
+   "time": "21:10",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005839",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005839?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
    "film": "avengers-doomsday-2026",
    "title": "Avengers: Doomsday",
    "venueId": "angelika",
@@ -8747,6 +8592,16 @@
    "time": "10:00",
    "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/avengers-doomsday",
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
+  },
+  {
+   "film": "artificial-2026",
+   "title": "Artificial",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-01-14",
+   "time": "12:40",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005839",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005839?referenceScheme=HeadOffice&allowPlaceHolder=true"
   },
   {
    "film": "avengers-doomsday-2026",
@@ -8759,6 +8614,16 @@
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
   },
   {
+   "film": "artificial-2026",
+   "title": "Artificial",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-01-14",
+   "time": "15:30",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005839",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005839?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
    "film": "avengers-doomsday-2026",
    "title": "Avengers: Doomsday",
    "venueId": "angelika",
@@ -8769,6 +8634,16 @@
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
   },
   {
+   "film": "artificial-2026",
+   "title": "Artificial",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-01-14",
+   "time": "18:20",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005839",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005839?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
    "film": "avengers-doomsday-2026",
    "title": "Avengers: Doomsday",
    "venueId": "angelika",
@@ -8777,6 +8652,16 @@
    "time": "20:30",
    "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/avengers-doomsday",
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
+  },
+  {
+   "film": "artificial-2026",
+   "title": "Artificial",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-01-14",
+   "time": "21:05",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005839",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005839?referenceScheme=HeadOffice&allowPlaceHolder=true"
   },
   {
    "film": "hay-fever-2027",

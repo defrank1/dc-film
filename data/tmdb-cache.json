@@ -210,6 +210,25 @@
    ]
   }
  },
+ "artificial|2026": {
+  "at": "2026-12-16",
+  "q": "Artificial",
+  "sig": "2026|Luca Guadagnino||",
+  "data": {
+   "tmdbId": 1492198,
+   "title": "Artificial",
+   "year": 2026,
+   "poster": "https://image.tmdb.org/t/p/w342/zxsXhi17ItiLakD3mDFgU1C6SFf.jpg",
+   "director": "Luca Guadagnino",
+   "runtime": 141,
+   "overview": "In November 2023, amidst the height of a global AI boom, OpenAI co-founder Ilya Sutskever teamed with the company board to make one of the defining decisions that has drastically reshaped the company as we know it, the firing of current CEO Sam Altman. This controversial decision would lead to immense backlash, ultimately resulting in Altman's return five days later.",
+   "genres": [
+    "History",
+    "Drama",
+    "Comedy"
+   ]
+  }
+ },
  "avengers-doomsday|": {
   "at": "2026-11-11",
   "q": "Avengers: Doomsday",
@@ -5453,6 +5472,25 @@
     "Comedy",
     "Drama",
     "War"
+   ]
+  }
+ },
+ "when-harry-met-sally|": {
+  "at": "2026-12-16",
+  "q": "When Harry Met Sally...",
+  "sig": "|||",
+  "data": {
+   "tmdbId": 639,
+   "title": "When Harry Met Sally...",
+   "year": 1989,
+   "poster": "https://image.tmdb.org/t/p/w342/rFOiFUhTMtDetqCGClC9PIgnC1P.jpg",
+   "director": "Rob Reiner",
+   "runtime": 96,
+   "overview": "Sex always gets in the way of friendships between men and women. At least, that's what Harry Burns believes. So when Harry meets Sally Albright and a deep friendship blossoms between them, Harry's determined not to let his attraction to Sally destroy it. But when a night of weakness ends in a morning of panic, can the pair avoid succumbing to Harry's fears by remaining friends and admitting they…",
+   "genres": [
+    "Comedy",
+    "Romance",
+    "Drama"
    ]
   }
  },
