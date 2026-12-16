@@ -922,9 +922,9 @@
   }
  },
  "club-kid|": {
-  "at": "2026-11-24",
+  "at": "2026-12-16",
   "q": "Club Kid",
-  "sig": "|Jordan Firstman||",
+  "sig": "|||",
   "data": {
    "tmdbId": 1585239,
    "title": "Club Kid",
@@ -1127,6 +1127,44 @@
    "genres": [
     "Crime",
     "Drama"
+   ]
+  }
+ },
+ "de-gaulle-part-i-resistance|": {
+  "at": "2026-12-16",
+  "q": "De Gaulle – Part I: Resistance",
+  "sig": "||tt28553375|",
+  "data": {
+   "tmdbId": 1165366,
+   "title": "De Gaulle: Résistance",
+   "year": 2026,
+   "poster": "https://image.tmdb.org/t/p/w342/ylXQDz9eAQuC785UQaz5wum2GSe.jpg",
+   "director": "Antonin Baudry",
+   "runtime": 158,
+   "overview": "June, 1940. France collapses and signs the armistice. In the midst of the chaos, one man refuses to give up. Alone against the odds, this unknown general flees to London to save what remains of freedom.",
+   "genres": [
+    "History",
+    "Drama",
+    "War"
+   ]
+  }
+ },
+ "de-gaulle-part-ii-liberty|": {
+  "at": "2026-12-16",
+  "q": "De Gaulle – Part II: Liberty",
+  "sig": "||tt35856133|",
+  "data": {
+   "tmdbId": 1165369,
+   "title": "De Gaulle: Liberté",
+   "year": 2026,
+   "poster": "https://image.tmdb.org/t/p/w342/297x0HIqSCp19pN9wlduK9PONRv.jpg",
+   "director": "Antonin Baudry",
+   "runtime": 159,
+   "overview": "While World War II is raging, General De Gaulle seeks to convince the world that the battle for France not lost. Reality seems determined to prove him wrong. Yet, little by little, resistance fighters, rebellious students and determined soldiers rise up. Their faith, audacity and thirst for freedom defy what history seemed to have written in advance.",
+   "genres": [
+    "Drama",
+    "War",
+    "History"
    ]
   }
  },
@@ -3959,6 +3997,23 @@
    ]
   }
  },
+ "possible-love|": {
+  "at": "2026-12-16",
+  "q": "Possible Love",
+  "sig": "|||",
+  "data": {
+   "tmdbId": 1483525,
+   "title": "Possible Love",
+   "year": 2026,
+   "poster": "https://image.tmdb.org/t/p/w342/dLz9yHeLw4x4sD0WTSNi7HuK2ke.jpg",
+   "director": "Lee Chang-dong",
+   "runtime": 167,
+   "overview": "A laid-off worker and his wife cross paths with a documentary filmmaker and her spouse and confront their hidden desires.",
+   "genres": [
+    "Drama"
+   ]
+  }
+ },
  "post|": {
   "at": "2026-11-11",
   "q": "The Post",
@@ -4286,9 +4341,9 @@
   }
  },
  "ray-gunn|": {
-  "at": "2026-12-01",
+  "at": "2026-12-16",
   "q": "Ray Gunn",
-  "sig": "|Brad Bird||",
+  "sig": "|||",
   "data": {
    "tmdbId": 940009,
    "title": "Ray Gunn",
