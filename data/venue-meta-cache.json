@@ -69,6 +69,14 @@
    "runtime": 106
   }
  },
+ "afi:0100000429": {
+  "seen": "2026-12-17",
+  "v": {
+   "director": "Sidney Lumet, Joseph L. Mankiewicz",
+   "year": 1970,
+   "runtime": 200
+  }
+ },
  "afi:0100000682": {
   "seen": "2026-11-21",
   "v": {
@@ -1196,6 +1204,51 @@
    "director": "Luca Guadagnino",
    "year": 2026,
    "runtime": 140
+  }
+ },
+ "afi:0100005840": {
+  "seen": "2026-12-17",
+  "v": {
+   "features": "Tickets $8",
+   "director": "Christopher Nolan",
+   "year": 1998,
+   "runtime": 70,
+   "series": "Also part of Twists & Turns: Christopher Nolan and Emma Thomas."
+  }
+ },
+ "afi:0100005841": {
+  "seen": "2026-12-17",
+  "v": {
+   "director": "Lorena Luciano",
+   "year": 2025,
+   "runtime": 90
+  }
+ },
+ "afi:0100005842": {
+  "seen": "2026-12-17",
+  "v": {
+   "features": "25th Anniversary",
+   "director": "Christopher Nolan",
+   "year": 2002,
+   "runtime": 118
+  }
+ },
+ "afi:0100005843": {
+  "seen": "2026-12-17",
+  "v": {
+   "features": "New 4K Restoration",
+   "director": "Christopher Nolan, from the short story “Memento Mori” by Jonathan Nolan",
+   "year": 2000,
+   "runtime": 113
+  }
+ },
+ "afi:0100005844": {
+  "seen": "2026-12-17",
+  "v": {
+   "director": "Christopher Nolan",
+   "year": 2005,
+   "runtime": 140,
+   "series": "In Memoriam: Michael Caine (1933–2026)"
   }
  },
  "avalon:https://www.theavalon.org/films/being-heumann": {

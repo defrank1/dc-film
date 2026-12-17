@@ -302,6 +302,25 @@
    ]
   }
  },
+ "batman-begins|2005": {
+  "at": "2026-12-17",
+  "q": "Batman Begins",
+  "sig": "2005|Christopher Nolan||",
+  "data": {
+   "tmdbId": 272,
+   "title": "Batman Begins",
+   "year": 2005,
+   "poster": "https://image.tmdb.org/t/p/w342/sPX89Td70IDDjVr85jdSBb4rWGr.jpg",
+   "director": "Christopher Nolan",
+   "runtime": 140,
+   "overview": "Driven by tragedy, billionaire Bruce Wayne dedicates his life to uncovering and defeating the corruption that plagues his home, Gotham City.  Unable to work within the system, he instead creates a new identity, a symbol of fear for the criminal underworld - The Batman.",
+   "genres": [
+    "Drama",
+    "Crime",
+    "Action"
+   ]
+  }
+ },
  "batman-returns|1992": {
   "at": "2026-11-28",
   "q": "Batman Returns",
@@ -1685,6 +1704,24 @@
    ]
   }
  },
+ "following|1998": {
+  "at": "2026-12-17",
+  "q": "Following",
+  "sig": "1998|Christopher Nolan||",
+  "data": {
+   "tmdbId": 11660,
+   "title": "Following",
+   "year": 1999,
+   "poster": "https://image.tmdb.org/t/p/w342/3bX6VVSMf0dvzk5pMT4ALG5A92d.jpg",
+   "director": "Christopher Nolan",
+   "runtime": 69,
+   "overview": "Bill, an idle, unemployed aspiring writer, walks the crowded streets of London following randomly chosen strangers, a seemingly innocent entertainment that becomes dangerous when he crosses paths with a mysterious character.",
+   "genres": [
+    "Drama",
+    "Thriller"
+   ]
+  }
+ },
  "full-contact|1992": {
   "at": "2026-11-11",
   "q": "Full Contact",
@@ -1922,9 +1959,9 @@
   }
  },
  "grinch|": {
-  "at": "2026-11-18",
+  "at": "2026-12-17",
   "q": "The Grinch",
-  "sig": "||tt2709692|",
+  "sig": "|||",
   "data": {
    "tmdbId": 360920,
    "title": "The Grinch",
@@ -2618,6 +2655,25 @@
    ]
   }
  },
+ "insomnia|2002": {
+  "at": "2026-12-17",
+  "q": "Insomnia",
+  "sig": "2002|Christopher Nolan||",
+  "data": {
+   "tmdbId": 320,
+   "title": "Insomnia",
+   "year": 2002,
+   "poster": "https://image.tmdb.org/t/p/w342/riVXh3EimGO0y5dgQxEWPRy5Itg.jpg",
+   "director": "Christopher Nolan",
+   "runtime": 118,
+   "overview": "Two Los Angeles homicide detectives are dispatched to a northern town where the sun doesn't set to investigate the methodical murder of a local teen.",
+   "genres": [
+    "Thriller",
+    "Crime",
+    "Drama"
+   ]
+  }
+ },
  "iron-boy|": {
   "at": "2026-11-11",
   "q": "Iron Boy",
@@ -2727,6 +2783,23 @@
    "genres": [
     "Horror",
     "Thriller"
+   ]
+  }
+ },
+ "king-a-filmed-record-montgomery-to-memphis|1970": {
+  "at": "2026-12-17",
+  "q": "King: A Filmed Record... Montgomery to Memphis",
+  "sig": "1970|Sidney Lumet, Joseph L. Mankiewicz||",
+  "data": {
+   "tmdbId": 149320,
+   "title": "King: A Filmed Record... Montgomery to Memphis",
+   "year": 1970,
+   "poster": "https://image.tmdb.org/t/p/w342/yenKpaleqf2QBrMxpeYwVO8AJO1.jpg",
+   "director": "Sidney Lumet, Joseph L. Mankiewicz",
+   "runtime": 185,
+   "overview": "A presentation of key events in the life of civil rights activist Martin Luther King Jr. Beginning with the 1955 bus boycott in Montgomery, Alabama, MLK is followed through major steps in his struggle to promote racial equality. Including footage of King's stirring speeches, it is a fitting tribute to his legacy, and features clips narrated by a wide range of celebrities, including Harry…",
+   "genres": [
+    "Documentary"
    ]
   }
  },
@@ -3158,6 +3231,24 @@
   "q": "March Forth + Post Screening Conversation with Dwayne Betts and The Atlantic's Clint Smith",
   "sig": "|||",
   "data": null
+ },
+ "memento|2000": {
+  "at": "2026-12-17",
+  "q": "Memento",
+  "sig": "2000|Christopher Nolan, from the short story “Memento Mori” by Jonathan Nolan||",
+  "data": {
+   "tmdbId": 77,
+   "title": "Memento",
+   "year": 2000,
+   "poster": "https://image.tmdb.org/t/p/w342/nzlv62aC0octS5AklAiWpXLX9Z0.jpg",
+   "director": "Christopher Nolan",
+   "runtime": 113,
+   "overview": "Leonard Shelby is tracking down the man who raped and murdered his wife. The difficulty of locating his wife's killer, however, is compounded by the fact that he suffers from a rare, untreatable form of short-term memory loss. Although he can recall details of life before his accident, Leonard cannot remember what happened fifteen minutes ago, where he's going, or why.",
+   "genres": [
+    "Mystery",
+    "Thriller"
+   ]
+  }
  },
  "menu|": {
   "at": "2026-11-22",
@@ -3633,6 +3724,23 @@
    "genres": [
     "Documentary",
     "Family"
+   ]
+  }
+ },
+ "nuns-vs-the-vatican|2025": {
+  "at": "2026-12-17",
+  "q": "Nuns Vs. the Vatican",
+  "sig": "2025|Lorena Luciano||",
+  "data": {
+   "tmdbId": 1526134,
+   "title": "Nuns vs. The Vatican",
+   "year": 2025,
+   "poster": "https://image.tmdb.org/t/p/w342/cu388JHFJN9LX1EUmRs2HhtpM5j.jpg",
+   "director": "Lorena Luciano",
+   "runtime": 90,
+   "overview": "She was a simple nun. He was a world-renowned priest and artist, the “Michelangelo” of the modern Catholic Church, a man with powerful connections and an inner circle of acquaintances which included Popes and cardinals. Gloria’s sexual assault is merely the beginning of a colossal scandal, as nuns gradually start to a break a decades-long silence, exposing a system designed to protect the…",
+   "genres": [
+    "Documentary"
    ]
   }
  },
@@ -5783,6 +5891,25 @@
    "overview": "Salomy Jane, a California mountain girl, is sought after by a number of men in the nearby small town of Redwood City. She is affected when two criminals are pursued by authorities: one for killing a hypocritical mayoral candidate, the other for robbing the stagecoach.",
    "genres": [
     "Western"
+   ]
+  }
+ },
+ "wild-horse-nine|": {
+  "at": "2026-12-17",
+  "q": "Wild Horse Nine",
+  "sig": "|||",
+  "data": {
+   "tmdbId": 891621,
+   "title": "Wild Horse Nine",
+   "year": 2026,
+   "poster": "https://image.tmdb.org/t/p/w342/dNJFRtVg3xLQ7dbNIQ55cmmIniD.jpg",
+   "director": "Martin McDonagh",
+   "runtime": 117,
+   "overview": "Shortly before the 1973 Chilean coup, CIA agents Chris and Lee are dispatched from Santiago to Easter Island by their bureau chief, MJ. Amongst the Island's iconic statues, and as the longtime partners wrestle with their dark pasts and present conspiracies, Chris's newfound bond with a pair of rebellious students threatens to send everyone’s trip to this remote paradise sideways.",
+   "genres": [
+    "Comedy",
+    "Crime",
+    "Thriller"
    ]
   }
  },
