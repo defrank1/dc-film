@@ -1310,7 +1310,7 @@
   }
  },
  "dune-part-three-digital|2026": {
-  "at": "2026-12-12",
+  "at": "2026-12-17",
   "q": "DUNE: PART THREE (Digital)",
   "sig": "2026|Denis Villeneuve||",
   "data": null
@@ -2152,9 +2152,9 @@
   }
  },
  "holdovers|2023": {
-  "at": "2026-11-28",
+  "at": "2026-12-17",
   "q": "The Holdovers",
-  "sig": "2023|Alexander Payne||",
+  "sig": "2023|||",
   "data": {
    "tmdbId": 840430,
    "title": "The Holdovers",
@@ -2731,14 +2731,14 @@
   }
  },
  "la-bola-negra|": {
-  "at": "2026-11-11",
+  "at": "2026-12-17",
   "q": "La Bola Negra",
-  "sig": "|Javier Calvo, Javier Ambrossi||",
+  "sig": "|||",
   "data": {
    "tmdbId": 1422041,
-   "title": "La Bola Negra",
+   "title": "LA BOLA NEGRA",
    "year": 2026,
-   "poster": "https://image.tmdb.org/t/p/w342/7HwFQTMghL6HOvzEnXYUvyuZXeh.jpg",
+   "poster": "https://image.tmdb.org/t/p/w342/jT5SR5qc9KvVg7HUEmjMWEUYMce.jpg",
    "director": "Javier Ambrossi, Javier Calvo",
    "runtime": 159,
    "overview": "The intertwined lives of three men in three different eras, three lives intimately linked by sexuality and desire, pain, and legacy.",
@@ -3440,6 +3440,23 @@
    ]
   }
  },
+ "national-lampoons-christmas-vacation|1989": {
+  "at": "2026-12-17",
+  "q": "National Lampoon's Christmas Vacation",
+  "sig": "1989|||",
+  "data": {
+   "tmdbId": 5825,
+   "title": "National Lampoon's Christmas Vacation",
+   "year": 1989,
+   "poster": "https://image.tmdb.org/t/p/w342/oat42hUw8XzKYUmfy0YLAxYd484.jpg",
+   "director": "Jeremiah S. Chechik",
+   "runtime": 97,
+   "overview": "It's Christmastime, and the Griswolds are preparing for a family seasonal celebration. But things never run smoothly for Clark, his wife Ellen, and their two kids. Clark's continual bad luck is worsened by his obnoxious family guests, but he manages to keep going, knowing that his Christmas bonus is due soon.",
+   "genres": [
+    "Comedy"
+   ]
+  }
+ },
  "network|": {
   "at": "2026-11-11",
   "q": "Network",
@@ -3982,6 +3999,25 @@
   "at": "2026-12-13",
   "q": "The Polar Express",
   "sig": "|||",
+  "data": {
+   "tmdbId": 5255,
+   "title": "The Polar Express",
+   "year": 2004,
+   "poster": "https://image.tmdb.org/t/p/w342/eOoCzH0MqeGr2taUZO4SwG416PF.jpg",
+   "director": "Robert Zemeckis",
+   "runtime": 100,
+   "overview": "When a doubting young boy takes an extraordinary train ride to the North Pole, he embarks on a journey of self-discovery that shows him that the wonder of life never fades for those who believe.",
+   "genres": [
+    "Adventure",
+    "Animation",
+    "Family"
+   ]
+  }
+ },
+ "polar-express|2004": {
+  "at": "2026-12-17",
+  "q": "The Polar Express",
+  "sig": "2004|||",
   "data": {
    "tmdbId": 5255,
    "title": "The Polar Express",
@@ -5534,6 +5570,25 @@
   "at": "2026-12-16",
   "q": "When Harry Met Sally...",
   "sig": "|||",
+  "data": {
+   "tmdbId": 639,
+   "title": "When Harry Met Sally...",
+   "year": 1989,
+   "poster": "https://image.tmdb.org/t/p/w342/rFOiFUhTMtDetqCGClC9PIgnC1P.jpg",
+   "director": "Rob Reiner",
+   "runtime": 96,
+   "overview": "Sex always gets in the way of friendships between men and women. At least, that's what Harry Burns believes. So when Harry meets Sally Albright and a deep friendship blossoms between them, Harry's determined not to let his attraction to Sally destroy it. But when a night of weakness ends in a morning of panic, can the pair avoid succumbing to Harry's fears by remaining friends and admitting they…",
+   "genres": [
+    "Comedy",
+    "Romance",
+    "Drama"
+   ]
+  }
+ },
+ "when-harry-met-sally|1989": {
+  "at": "2026-12-17",
+  "q": "When Harry Met Sally...",
+  "sig": "1989|||",
   "data": {
    "tmdbId": 639,
    "title": "When Harry Met Sally...",
