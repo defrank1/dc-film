@@ -1,54 +1,54 @@
 {
- "generatedAt": "2026-12-18T05:26:34.762Z",
+ "generatedAt": "2026-12-18T12:49:28.434Z",
  "venues": {
-  "suns": {
-   "status": "ok",
-   "count": 19,
-   "lastSuccess": "2026-12-18T05:25:32.237Z",
-   "seconds": 0.5
-  },
   "loc": {
    "status": "empty",
    "count": 0,
-   "lastSuccess": "2026-12-18T05:25:32.797Z",
-   "seconds": 1,
+   "lastSuccess": "2026-12-18T12:48:27.285Z",
+   "seconds": 0.4,
    "message": "no upcoming screenings listed"
+  },
+  "suns": {
+   "status": "ok",
+   "count": 17,
+   "lastSuccess": "2026-12-18T12:48:27.385Z",
+   "seconds": 0.6
   },
   "miracle": {
    "status": "ok",
    "count": 10,
-   "lastSuccess": "2026-12-18T05:25:33.436Z",
-   "seconds": 1.7
+   "lastSuccess": "2026-12-18T12:48:28.809Z",
+   "seconds": 2
   },
   "afi": {
    "status": "ok",
    "count": 299,
-   "lastSuccess": "2026-12-18T05:25:37.101Z",
-   "seconds": 5.5
+   "lastSuccess": "2026-12-18T12:48:31.458Z",
+   "seconds": 4.7
   },
   "angelika": {
    "status": "ok",
    "count": 190,
-   "lastSuccess": "2026-12-18T05:25:42.353Z",
-   "seconds": 10.7
+   "lastSuccess": "2026-12-18T12:48:37.451Z",
+   "seconds": 10.6
   },
   "landmark": {
    "status": "ok",
    "count": 168,
-   "lastSuccess": "2026-12-18T05:26:02.583Z",
-   "seconds": 30.8
+   "lastSuccess": "2026-12-18T12:48:56.745Z",
+   "seconds": 29.8
+  },
+  "avalon": {
+   "status": "ok",
+   "count": 122,
+   "lastSuccess": "2026-12-18T12:48:58.611Z",
+   "seconds": 31.8
   },
   "nga": {
    "status": "blocked",
    "count": 0,
    "lastSuccess": "2026-12-06T20:33:28.479Z",
    "message": "nga.gov kept showing its browser check instead of the calendar"
-  },
-  "avalon": {
-   "status": "ok",
-   "count": 122,
-   "lastSuccess": "2026-12-18T05:26:11.441Z",
-   "seconds": 39.8
   },
   "4eye": {
    "status": "error",

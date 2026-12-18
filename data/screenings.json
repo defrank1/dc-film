@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-18T05:26:34.762Z",
+ "lastUpdated": "2026-12-18T12:49:28.434Z",
  "films": {
   "all-of-a-sudden-2026": {
    "title": "All of a Sudden",
@@ -84,21 +84,6 @@
     "History"
    ],
    "tmdbId": 1050981
-  },
-  "black-christmas-1974": {
-   "title": "Black Christmas",
-   "year": 1974,
-   "director": "Bob Clark",
-   "runtime": 98,
-   "poster": "https://image.tmdb.org/t/p/w342/ym0QcbrKNujzDyAU1IHGYUdRWub.jpg",
-   "overview": "As the residents of the Pi Kappa Sigma sorority house prepare for the festive season, a stranger begins to harass them with a series of obscene phone calls.",
-   "genres": [
-    "Horror",
-    "Mystery",
-    "Crime"
-   ],
-   "tmdbId": 16938,
-   "rep": true
   },
   "blast-of-silence-1961": {
    "title": "Blast of Silence",
@@ -235,21 +220,6 @@
     "Drama"
    ],
    "tmdbId": 1391239
-  },
-  "dial-code-santa-claus-1990": {
-   "title": "Dial Code Santa Claus",
-   "year": 1990,
-   "director": "René Manzor",
-   "runtime": 88,
-   "poster": "https://image.tmdb.org/t/p/w342/3XcvA3QElu0oqEO9xTVGsrKQQIe.jpg",
-   "overview": "Thomas de Frémont, a precocious child obsessed with action films, sets himself up for a terrifying Christmas Eve after he unwittingly makes contact with a deranged psychopath who claims he's Santa Claus.",
-   "genres": [
-    "Thriller",
-    "Horror",
-    "Action"
-   ],
-   "tmdbId": 46959,
-   "rep": true
   },
   "die-hard-1988": {
    "title": "Die Hard",
@@ -1281,17 +1251,6 @@
    "ticketLink": "https://www.landmarktheatres.com/showtimes/"
   },
   {
-   "film": "black-christmas-1974",
-   "title": "Black Christmas",
-   "venueId": "suns",
-   "venue": "Suns Cinema",
-   "date": "2026-12-18",
-   "time": "18:00",
-   "ticketLink": "https://sunscinema.com/movies/black-christmas/",
-   "venuePoster": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/197/2021/11/19143613/qqO98sdPgptFgCua3Z4uZDuPcmP.jpg",
-   "soldOut": true
-  },
-  {
    "film": "burgundy-2026",
    "title": "Burgundy",
    "venueId": "afi",
@@ -1437,17 +1396,6 @@
    "time": "20:30",
    "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/avengers-doomsday",
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
-  },
-  {
-   "film": "dial-code-santa-claus-1990",
-   "title": "Dial Code Santa Claus",
-   "venueId": "suns",
-   "venue": "Suns Cinema",
-   "date": "2026-12-18",
-   "time": "20:30",
-   "ticketLink": "https://sunscinema.com/movies/dial-code-santa-claus/",
-   "venuePoster": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/197/2021/11/19143425/sFbHQyEmrJeSEFDOCdSybeDYWGY.jpg",
-   "soldOut": true
   },
   {
    "film": "avengers-doomsday-2026",
