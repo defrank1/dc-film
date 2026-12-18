@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-18T12:49:28.434Z",
+ "lastUpdated": "2026-12-18T22:00:37.360Z",
  "films": {
   "all-of-a-sudden-2026": {
    "title": "All of a Sudden",
@@ -163,6 +163,20 @@
    "tmdbId": 13669,
    "rep": true
   },
+  "chronovisor-2026": {
+   "title": "Chronovisor",
+   "year": 2026,
+   "director": "Kevin Walker, Jack Auen",
+   "runtime": 100,
+   "poster": "https://image.tmdb.org/t/p/w342/AngfVgLk5EngnbuFpISjvFJkYBz.jpg",
+   "overview": "A French academic is seduced into a world of untold histories in her scholarly quest to uncover the mystery of a history-capturing camera-like machine created by clandestine Benedictine monks.",
+   "genres": [
+    "Mystery",
+    "Science Fiction",
+    "Horror"
+   ],
+   "tmdbId": 1599181
+  },
   "club-kid-2026": {
    "title": "Club Kid",
    "year": 2026,
@@ -205,21 +219,6 @@
     "History"
    ],
    "tmdbId": 1165369
-  },
-  "debut-2026": {
-   "title": "The Debut",
-   "year": 2026,
-   "director": "Jesse Eisenberg",
-   "runtime": 105,
-   "poster": "https://image.tmdb.org/t/p/w342/qk8qWJxM9hZSbSjSoEz0LAzcoPb.jpg",
-   "still": "https://www.theavalon.org/wp-content/uploads/2026/11/THEDEBUTfeaturedWEB-300x166.jpg",
-   "overview": "When Mona Friedman is cast in a bit part at a small community theater, she transforms from a shy, unassuming housewife into a zealous method actor willing to do anything to protect the artistic integrity of her marginal role—even if it means waging war against the show’s domineering director.",
-   "genres": [
-    "Music",
-    "Comedy",
-    "Drama"
-   ],
-   "tmdbId": 1391239
   },
   "die-hard-1988": {
    "title": "Die Hard",
@@ -291,6 +290,19 @@
    "poster": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/197/2026/11/27130332/hINIehr41DPZ4jB0aKoymGJML4.jpg",
    "rep": true
   },
+  "filipinana-2026": {
+   "title": "Filipiñana",
+   "year": 2026,
+   "director": "Rafael Manuel",
+   "runtime": 101,
+   "poster": "https://image.tmdb.org/t/p/w342/paJZyL5uwTJZLlWbEcN6MbFLGYA.jpg",
+   "overview": "While working at an elite country club outside Manila, a 17-year-old Ilocana attendant uncovers the violent truths of her workplace, her country, and her own past after attempting to return a lost golf club to the club's president.",
+   "genres": [
+    "Drama",
+    "Mystery"
+   ],
+   "tmdbId": 1417935
+  },
   "following-1998": {
    "title": "Following",
    "year": 1998,
@@ -325,7 +337,6 @@
    "director": "Yarrow Cheney, Scott Mosier",
    "runtime": 85,
    "poster": "https://image.tmdb.org/t/p/w342/Al7DMUp8bqUN4JwXVNxfJYyv5cH.jpg",
-   "still": "https://www.theavalon.org/wp-content/uploads/2026/11/THEGRINCHfeaturedWEB-300x162.jpg",
    "overview": "The Grinch hatches a scheme to ruin Christmas when the residents of Whoville plan their annual holiday celebration. But a certain little who might change things.",
    "genres": [
     "Animation",
@@ -347,6 +358,20 @@
     "Comedy"
    ],
    "tmdbId": 1791571
+  },
+  "holdovers-2023": {
+   "title": "The Holdovers",
+   "year": 2023,
+   "director": "Alexander Payne",
+   "runtime": 133,
+   "poster": "https://image.tmdb.org/t/p/w342/VHSzNBTwxV8vh7wylo7O9CLdac.jpg",
+   "overview": "A curmudgeonly instructor at a New England prep school is forced to remain on campus during Christmas break to babysit the handful of students with nowhere to go. Eventually, he forms an unlikely bond with one of them — a damaged, brainy troublemaker — and with the school’s head cook, who has just lost a son in Vietnam.",
+   "genres": [
+    "Drama",
+    "Comedy"
+   ],
+   "tmdbId": 840430,
+   "rep": true
   },
   "home-alone-1990": {
    "title": "Home Alone",
@@ -385,6 +410,31 @@
    "poster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100004556?referenceScheme=HeadOffice&allowPlaceHolder=true",
    "rep": true
   },
+  "i-play-rocky-2026": {
+   "title": "I Play Rocky",
+   "year": 2026,
+   "director": "Peter Farrelly",
+   "runtime": 128,
+   "poster": "https://image.tmdb.org/t/p/w342/xE5tY3lppZUyG7WKKThsuYHuAHr.jpg",
+   "overview": "A struggling actor with a partially paralyzed face and a speech impediment writes a script that a big movie studio wants to buy, but he refuses to sell it unless he gets to play the lead. Turning down an offer of life-changing money, he instead works for pennies to get the movie made with himself in the starring role.",
+   "genres": [
+    "Drama",
+    "History"
+   ],
+   "tmdbId": 1286656
+  },
+  "if-i-go-will-they-miss-me-2026": {
+   "title": "If I Go Will They Miss Me",
+   "year": 2026,
+   "director": "Walter Thompson-Hernández",
+   "runtime": 89,
+   "poster": "https://image.tmdb.org/t/p/w342/v8Bcs5kC5EtKmFMomBv5BAB5SRi.jpg",
+   "overview": "In Watts, California, a 12-year-old boy attempts to connect with his distant father following his incarceration while sensing mysterious visions, from airplanes and Greek gods, that seem to follow him through his everyday world.",
+   "genres": [
+    "Drama"
+   ],
+   "tmdbId": 1596248
+  },
   "ikiru-1952": {
    "title": "Ikiru",
    "year": 1952,
@@ -411,6 +461,19 @@
     "Crime"
    ],
    "tmdbId": 8321,
+   "rep": true
+  },
+  "in-the-aisles-2018": {
+   "title": "In the Aisles",
+   "year": 2018,
+   "director": "Thomas Stuber",
+   "runtime": 125,
+   "poster": "https://image.tmdb.org/t/p/w342/jrMAmjbexi6a0lUKT3LgBD3kpy8.jpg",
+   "overview": "Christian, a reclusive young man from Leipzig, gets a job working the night shift at a big-box store. He's trained to stocks goods and operate a forklift by Bruno, a wistful former truck driver, who introduces Christian to a colorful group of overnight workers, including Marion, with whom Christian develops a troubled infatuation.",
+   "genres": [
+    "Drama"
+   ],
+   "tmdbId": 493483,
    "rep": true
   },
   "infiltrators-2012": {
@@ -454,6 +517,20 @@
    "tmdbId": 320,
    "rep": true
   },
+  "invite-2026": {
+   "title": "The Invite",
+   "year": 2026,
+   "director": "Olivia Wilde",
+   "runtime": 107,
+   "poster": "https://image.tmdb.org/t/p/w342/b7Dr8Chzse8VagexAporUu2RtLx.jpg",
+   "overview": "Joe and Angela's marriage is on thin ice. When they invite their enigmatic upstairs neighbors for a dinner party, the night spirals into unexpected places. Have they reignited the spark or lit the match that burns it all down?",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Romance"
+   ],
+   "tmdbId": 950028
+  },
   "iron-boy-2026": {
    "title": "Iron Boy",
    "year": 2026,
@@ -467,6 +544,19 @@
     "Family"
    ],
    "tmdbId": 947493
+  },
+  "is-god-is-2026": {
+   "title": "Is God Is",
+   "year": 2026,
+   "director": "Aleshea Harris",
+   "runtime": 100,
+   "poster": "https://image.tmdb.org/t/p/w342/rCYQGHdoz7qwYsb6wXETJfUfDLX.jpg",
+   "overview": "Two sisters embark on an epic quest for revenge, confronting a charged family history that pushes them to extraordinary lengths.",
+   "genres": [
+    "Thriller",
+    "Drama"
+   ],
+   "tmdbId": 1380316
   },
   "its-a-wonderful-life-1946": {
    "title": "It's a Wonderful Life",
@@ -483,6 +573,21 @@
    "tmdbId": 1585,
    "rep": true
   },
+  "ken-russells-the-devils-1971": {
+   "title": "Ken Russell's the Devils",
+   "year": 1971,
+   "director": "Ken Russell",
+   "runtime": 112,
+   "poster": "https://image.tmdb.org/t/p/w342/y1k7eiOFc6fzm8XeTa1kNGx6JIs.jpg",
+   "overview": "In 17th-century Loudun, charismatic priest Father Grandier becomes the target of a political and religious conspiracy when Sister Jeanne’s obsession sparks accusations of possession and witchcraft, unleashing mass hysteria and a shocking struggle for power.",
+   "genres": [
+    "Drama",
+    "History",
+    "Horror"
+   ],
+   "tmdbId": 31767,
+   "rep": true
+  },
   "king-a-filmed-record-montgomery-to-memphis-1970": {
    "title": "King: A Filmed Record... Montgomery to Memphis",
    "year": 1970,
@@ -497,11 +602,11 @@
    "rep": true
   },
   "la-bola-negra-2026": {
-   "title": "LA BOLA NEGRA",
+   "title": "La Bola Negra",
    "year": 2026,
    "director": "Javier Ambrossi, Javier Calvo",
    "runtime": 159,
-   "poster": "https://image.tmdb.org/t/p/w342/jT5SR5qc9KvVg7HUEmjMWEUYMce.jpg",
+   "poster": "https://image.tmdb.org/t/p/w342/7HwFQTMghL6HOvzEnXYUvyuZXeh.jpg",
    "overview": "The intertwined lives of three men in three different eras, three lives intimately linked by sexuality and desire, pain, and legacy.",
    "genres": [
     "Drama",
@@ -523,21 +628,6 @@
    ],
    "tmdbId": 1620912
   },
-  "little-women-2019": {
-   "title": "Little Women",
-   "year": 2019,
-   "director": "Greta Gerwig",
-   "runtime": 135,
-   "poster": "https://image.tmdb.org/t/p/w342/yn5ihODtZ7ofn8pDYfxCmxh8AXI.jpg",
-   "still": "https://www.theavalon.org/wp-content/uploads/2026/11/LITTLEWOMENfeaturedWEB-300x173.jpg",
-   "overview": "Four sisters come of age in America in the aftermath of the Civil War.",
-   "genres": [
-    "Drama",
-    "Romance"
-   ],
-   "tmdbId": 331482,
-   "rep": true
-  },
   "man-of-his-time-2026": {
    "title": "A Man of His Time",
    "year": 2026,
@@ -551,6 +641,21 @@
     "Drama"
    ],
    "tmdbId": 1318864
+  },
+  "man-who-fell-to-earth-1976": {
+   "title": "The Man Who Fell to Earth",
+   "year": 1976,
+   "director": "Nicolas Roeg",
+   "runtime": 139,
+   "poster": "https://image.tmdb.org/t/p/w342/gwmPVphE5DMFFGXGMhfEFyxOOYj.jpg",
+   "overview": "Thomas Jerome Newton is an alien who has come to Earth in search of water to save his home planet. Aided by lawyer Oliver Farnsworth, Thomas uses his knowledge of advanced technology to create profitable inventions. While developing a method to transport water, Thomas meets Mary-Lou, a quiet hotel clerk, and begins to fall in love with her. Just as he is ready to leave Earth, Thomas is…",
+   "genres": [
+    "Science Fiction",
+    "Drama",
+    "Fantasy"
+   ],
+   "tmdbId": 991,
+   "rep": true
   },
   "memento-2000": {
    "title": "Memento",
@@ -780,6 +885,19 @@
    ],
    "tmdbId": 1747216
   },
+  "requiem-2006": {
+   "title": "Requiem",
+   "year": 2006,
+   "director": "Hans-Christian Schmid",
+   "runtime": 92,
+   "poster": "https://image.tmdb.org/t/p/w342/aJ34ByMpzlXFKKdL8JYNhdWH5R5.jpg",
+   "overview": "Michaela, an epileptic, enrolls in college to study education. She goes off her medication and soon begins hearing voices and seeing apparitions that tell her to avoid religious objects, although she is devoutly Roman Catholic. One priest scoffs at the idea that Michaela could be possessed by demons, but a younger pastor arranges an exorcism for the young woman.",
+   "genres": [
+    "Drama"
+   ],
+   "tmdbId": 523,
+   "rep": true
+  },
   "rex-a-dinosaurs-story-1993": {
    "title": "Rex: A Dinosaur's Story",
    "year": 1993,
@@ -802,6 +920,20 @@
    "poster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005826?referenceScheme=HeadOffice&allowPlaceHolder=true",
    "rep": true
   },
+  "sheep-detectives-2026": {
+   "title": "The Sheep Detectives",
+   "year": 2026,
+   "director": "Kyle Balda",
+   "runtime": 109,
+   "poster": "https://image.tmdb.org/t/p/w342/iKy5460GdsoknM8ppmGlJbKxAKa.jpg",
+   "overview": "George Hardy is a shepherd who reads detective novels to his beloved sheep every night, assuming they can't possibly understand. But when a mysterious incident disrupts life on the farm, the sheep realize they must become the detectives. As they follow the clues and investigate human suspects, they prove that even sheep can be brilliant crime-solvers.",
+   "genres": [
+    "Comedy",
+    "Mystery",
+    "Family"
+   ],
+   "tmdbId": 1301421
+  },
   "strange-days-1995": {
    "title": "Strange Days",
    "year": 1995,
@@ -816,6 +948,20 @@
    "tmdbId": 281,
    "rep": true
   },
+  "teenage-sex-and-death-at-camp-miasma-2026": {
+   "title": "Teenage Sex and Death at Camp Miasma",
+   "year": 2026,
+   "director": "Jane Schoenbrun",
+   "runtime": 112,
+   "poster": "https://image.tmdb.org/t/p/w342/jcGvB76v8p1sqYXXkBetWASV0uM.jpg",
+   "overview": "An ambitious director sets out to revive a faded slasher franchise, but her meeting with the film’s reclusive original star spirals into a terrifying maze of obsession, fear, and blood-soaked delusion.",
+   "genres": [
+    "Comedy",
+    "Horror",
+    "Romance"
+   ],
+   "tmdbId": 1240889
+  },
   "tender-loving-care-2026": {
    "title": "Tender Loving Care",
    "year": 2026,
@@ -829,6 +975,20 @@
     "Comedy"
    ],
    "tmdbId": 1370191
+  },
+  "toni-erdmann-2016": {
+   "title": "Toni Erdmann",
+   "year": 2016,
+   "director": "Maren Ade",
+   "runtime": 162,
+   "poster": "https://image.tmdb.org/t/p/w342/v3gf7T8hb8aYv05X2jHmxJQWPZr.jpg",
+   "overview": "Convinced that his daughter has forgotten how to laugh, a father shows up unannounced while she's living abroad and bombards her with outrageous jokes.",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "tmdbId": 374475,
+   "rep": true
   },
   "trial-of-hein-2026": {
    "title": "Trial of Hein",
@@ -884,6 +1044,20 @@
    "tmdbId": 13368,
    "rep": true
   },
+  "wicker-2026": {
+   "title": "Wicker",
+   "year": 2026,
+   "director": "Alex Huston Fischer, Eleanor Wilson",
+   "runtime": 105,
+   "poster": "https://image.tmdb.org/t/p/w342/6FcBZOKvyrLCKGCyBG0ySCR4okt.jpg",
+   "overview": "On the outskirts of a village by the sea, lives a Fisherwoman; smelly, single and perpetually ridiculed. One day, fed up with her stuffy, small-minded neighbours, she commissions herself a husband to be made from wicker. In an otherwise conservative town, this unconventional romance sparks outrage, jealousy and chaos.",
+   "genres": [
+    "Romance",
+    "Fantasy",
+    "Comedy"
+   ],
+   "tmdbId": 1195803
+  },
   "wild-horse-nine-2026": {
    "title": "Wild Horse Nine",
    "year": 2026,
@@ -898,269 +1072,63 @@
     "Thriller"
    ],
    "tmdbId": 891621
+  },
+  "wildwood-2026": {
+   "title": "Wildwood",
+   "year": 2026,
+   "director": "Travis Knight",
+   "runtime": 132,
+   "poster": "https://image.tmdb.org/t/p/w342/snFM00mpNAfUzUtkdEW0uDEvXA0.jpg",
+   "overview": "Prue and her classmate Curtis are drawn into a magical forest filled with enchanted creatures, loyal allies, and formidable adversaries as they embark on a desperate quest to rescue Prue's abducted baby brother from a murder of crows led by a mysterious woman named Alexandra.",
+   "genres": [
+    "Animation",
+    "Fantasy",
+    "Adventure"
+   ],
+   "tmdbId": 791523
+  },
+  "you-can-see-everything-2026": {
+   "title": "You Can See Everything",
+   "year": 2026,
+   "director": "Nathan Fielder, Lance Oppenheim",
+   "runtime": 175,
+   "poster": "https://image.tmdb.org/t/p/w342/mVh3qkw2NUFxWWyF0G1hg2Wh0K5.jpg",
+   "overview": "Thirty-four days before she's sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss.",
+   "genres": [
+    "Documentary"
+   ],
+   "tmdbId": 1765072
+  },
+  "your-mother-your-mother-your-mother-2026": {
+   "title": "Your Mother Your Mother Your Mother",
+   "year": 2026,
+   "director": "Bassam Tariq",
+   "runtime": 112,
+   "poster": "https://image.tmdb.org/t/p/w342/58g3PjU11nBszOWc836lC8t2Mzi.jpg",
+   "overview": "Latif, a devoutly religious hitman, struggles to balance work, faith and fatherhood. When his wife dies, he embarks on a desperate journey across Houston to protect his children, confronting the forces closing in around him – and the beliefs threatening to unravel within.",
+   "genres": [
+    "Crime",
+    "Thriller"
+   ],
+   "tmdbId": 1437396
+  },
+  "zone-of-interest-2023": {
+   "title": "The Zone of Interest",
+   "year": 2023,
+   "director": "Jonathan Glazer, from the novel by Martin Amis",
+   "runtime": 105,
+   "poster": "https://image.tmdb.org/t/p/w342/hUu9zyZmDd8VZegKi1iK1Vk0RYS.jpg",
+   "overview": "The commandant of Auschwitz, Rudolf Höss, and his wife Hedwig, strive to build a dream life for their family in a house and garden next to the camp.",
+   "genres": [
+    "Drama",
+    "History",
+    "War"
+   ],
+   "tmdbId": 467244,
+   "rep": true
   }
  },
  "screenings": [
-  {
-   "film": "avengers-doomsday-2026",
-   "title": "Avengers: Doomsday",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
-   "date": "2026-12-18",
-   "time": "10:00",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/avengers-doomsday",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
-  },
-  {
-   "film": "ink-2026",
-   "title": "Ink",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
-   "date": "2026-12-18",
-   "time": "10:20",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/ink",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/30161-oj.jpg"
-  },
-  {
-   "film": "dune-part-three-2026",
-   "title": "Dune: Part Three",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
-   "date": "2026-12-18",
-   "time": "10:30",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/dune-part-three",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/27754-oj.jpg"
-  },
-  {
-   "film": "wild-horse-nine-2026",
-   "title": "Wild Horse Nine",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2026-12-18",
-   "time": "11:00",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=675453~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/wild-horse-nine"
-  },
-  {
-   "film": "elsinore-2026",
-   "title": "Elsinore",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2026-12-18",
-   "time": "11:15",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=675405~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/elsinore"
-  },
-  {
-   "film": "its-a-wonderful-life-1946",
-   "title": "It's a Wonderful Life",
-   "venueId": "afi",
-   "venue": "AFI Silver Theatre",
-   "date": "2026-12-18",
-   "time": "11:30",
-   "ticketLink": "https://silver.afi.com/movies/detail/0100000413",
-   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100000413?referenceScheme=HeadOffice&allowPlaceHolder=true",
-   "note": "4K Restoration | $5 tickets for children 12 and under"
-  },
-  {
-   "film": "avengers-doomsday-2026",
-   "title": "Avengers: Doomsday",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-18",
-   "time": "12:00",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "dune-part-three-digital-2026",
-   "title": "DUNE: PART THREE (Digital)",
-   "venueId": "afi",
-   "venue": "AFI Silver Theatre",
-   "date": "2026-12-18",
-   "time": "12:00",
-   "ticketLink": "https://silver.afi.com/movies/detail/0100005835"
-  },
-  {
-   "film": "muppet-christmas-carol-1992",
-   "title": "The Muppet Christmas Carol",
-   "venueId": "afi",
-   "venue": "AFI Silver Theatre",
-   "date": "2026-12-18",
-   "time": "12:15",
-   "ticketLink": "https://silver.afi.com/movies/detail/0100000414",
-   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100000414?referenceScheme=HeadOffice&allowPlaceHolder=true",
-   "note": "Restored Director’s Cut | $5 tickets for children 12 and under"
-  },
-  {
-   "film": "club-kid-2026",
-   "title": "Club Kid",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-18",
-   "time": "12:20",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "avengers-doomsday-2026",
-   "title": "Avengers: Doomsday",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-18",
-   "time": "12:30",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "ink-2026",
-   "title": "Ink",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-18",
-   "time": "12:40",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "dune-part-three-2026",
-   "title": "Dune: Part Three",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-18",
-   "time": "12:50",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "avengers-doomsday-2026",
-   "title": "Avengers: Doomsday",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-18",
-   "time": "13:00",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "dune-part-three-2026",
-   "title": "Dune: Part Three",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
-   "date": "2026-12-18",
-   "time": "13:00",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/dune-part-three",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/27754-oj.jpg"
-  },
-  {
-   "film": "avengers-doomsday-2026",
-   "title": "Avengers: Doomsday",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
-   "date": "2026-12-18",
-   "time": "13:30",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/avengers-doomsday",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
-  },
-  {
-   "film": "wild-horse-nine-2026",
-   "title": "Wild Horse Nine",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2026-12-18",
-   "time": "13:35",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=675454~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/wild-horse-nine"
-  },
-  {
-   "film": "elsinore-2026",
-   "title": "Elsinore",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2026-12-18",
-   "time": "14:00",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=675412~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/elsinore"
-  },
-  {
-   "film": "christmas-carol-aka-scrooge-1951",
-   "title": "A Christmas Carol A.k.a. Scrooge",
-   "venueId": "afi",
-   "venue": "AFI Silver Theatre",
-   "date": "2026-12-18",
-   "time": "14:15",
-   "ticketLink": "https://silver.afi.com/movies/detail/0100000412"
-  },
-  {
-   "film": "all-of-a-sudden-2026",
-   "title": "All of a Sudden",
-   "venueId": "afi",
-   "venue": "AFI Silver Theatre",
-   "date": "2026-12-18",
-   "time": "14:20",
-   "ticketLink": "https://silver.afi.com/movies/detail/0100005786",
-   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005786?referenceScheme=HeadOffice&allowPlaceHolder=true"
-  },
-  {
-   "film": "avengers-doomsday-2026",
-   "title": "Avengers: Doomsday",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
-   "date": "2026-12-18",
-   "time": "14:30",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/avengers-doomsday",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
-  },
-  {
-   "film": "avengers-doomsday-2026",
-   "title": "Avengers: Doomsday",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-18",
-   "time": "15:00",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "la-bola-negra-2026",
-   "title": "LA BOLA NEGRA",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-18",
-   "time": "15:20",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "avengers-doomsday-2026",
-   "title": "Avengers: Doomsday",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-18",
-   "time": "15:30",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "wild-horse-nine-2026",
-   "title": "Wild Horse Nine",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-18",
-   "time": "15:40",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "dune-part-three-2026",
-   "title": "Dune: Part Three",
-   "venueId": "afi",
-   "venue": "AFI Silver Theatre",
-   "date": "2026-12-18",
-   "time": "15:45",
-   "ticketLink": "https://silver.afi.com/movies/detail/0100005655",
-   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005655?referenceScheme=HeadOffice&allowPlaceHolder=true",
-   "note": "70mm"
-  },
-  {
-   "film": "dune-part-three-2026",
-   "title": "Dune: Part Three",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-18",
-   "time": "16:00",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
   {
    "film": "wild-horse-nine-2026",
    "title": "Wild Horse Nine",
@@ -1170,25 +1138,6 @@
    "time": "16:15",
    "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=675455~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
    "infoLink": "https://www.theavalon.org/films/wild-horse-nine"
-  },
-  {
-   "film": "avengers-doomsday-2026",
-   "title": "Avengers: Doomsday",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-18",
-   "time": "16:30",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "dune-part-three-2026",
-   "title": "Dune: Part Three",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
-   "date": "2026-12-18",
-   "time": "16:30",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/dune-part-three",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/27754-oj.jpg"
   },
   {
    "film": "paikar-2025",
@@ -1493,16 +1442,6 @@
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/27754-oj.jpg"
   },
   {
-   "film": "grinch-2018",
-   "title": "The Grinch",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2026-12-19",
-   "time": "10:30",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=668534~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/the-grinch"
-  },
-  {
    "film": "polar-express-pajama-party",
    "title": "The Polar Express Pajama Party",
    "venueId": "miracle",
@@ -1649,16 +1588,6 @@
    "note": "Special Presentation"
   },
   {
-   "film": "wild-horse-nine-2026",
-   "title": "Wild Horse Nine",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2026-12-19",
-   "time": "13:35",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=675457~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/wild-horse-nine"
-  },
-  {
    "film": "muppet-christmas-carol-1992",
    "title": "The Muppet Christmas Carol",
    "venueId": "afi",
@@ -1767,16 +1696,6 @@
    "ticketLink": "https://www.landmarktheatres.com/showtimes/"
   },
   {
-   "film": "wild-horse-nine-2026",
-   "title": "Wild Horse Nine",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2026-12-19",
-   "time": "16:15",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=675458~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/wild-horse-nine"
-  },
-  {
    "film": "avengers-doomsday-2026",
    "title": "Avengers: Doomsday",
    "venueId": "landmark",
@@ -1814,6 +1733,16 @@
    "time": "17:00",
    "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/avengers-doomsday",
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
+  },
+  {
+   "film": "holdovers-2023",
+   "title": "The Holdovers",
+   "venueId": "4eye",
+   "venue": "4EYE Film Center",
+   "date": "2026-12-19",
+   "time": "17:00",
+   "ticketLink": "https://patron.4eyefilmcenter.org/ticketing/4eye/97ad1576-bb15-4544-80b6-756254229165",
+   "venuePoster": "https://4eyefilmcenter.org/wp-content/uploads/event-posters/0ad8850d6c0b4b252d1519134f3f5274-large.jpg"
   },
   {
    "film": "dune-part-three-2026",
@@ -1904,16 +1833,6 @@
    "date": "2026-12-19",
    "time": "19:00",
    "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "wild-horse-nine-2026",
-   "title": "Wild Horse Nine",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2026-12-19",
-   "time": "19:00",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=675459~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/wild-horse-nine"
   },
   {
    "film": "dune-part-three-2026",
@@ -2035,7 +1954,7 @@
   },
   {
    "film": "la-bola-negra-2026",
-   "title": "LA BOLA NEGRA",
+   "title": "La Bola Negra",
    "venueId": "landmark",
    "venue": "Landmark Atlantic Plumbing Cinema",
    "date": "2026-12-19",
@@ -2061,16 +1980,6 @@
    "ticketLink": "https://www.landmarktheatres.com/showtimes/"
   },
   {
-   "film": "little-women-2019",
-   "title": "Little Women",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2026-12-20",
-   "time": "10:30",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=668753~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/little-women-2"
-  },
-  {
    "film": "ink-2026",
    "title": "Ink",
    "venueId": "angelika",
@@ -2091,16 +2000,6 @@
    "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100002285?referenceScheme=HeadOffice&allowPlaceHolder=true",
    "series": "In Memoriam: Catherine O’Hara (1954–2026)",
    "note": "$5 tickets for children 12 and under"
-  },
-  {
-   "film": "elsinore-2026",
-   "title": "Elsinore",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2026-12-20",
-   "time": "11:15",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=675407~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/elsinore"
   },
   {
    "film": "avengers-doomsday-2026",
@@ -2217,16 +2116,6 @@
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
   },
   {
-   "film": "wild-horse-nine-2026",
-   "title": "Wild Horse Nine",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2026-12-20",
-   "time": "13:35",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=675461~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/wild-horse-nine"
-  },
-  {
    "film": "elf-2003",
    "title": "Elf",
    "venueId": "miracle",
@@ -2235,16 +2124,6 @@
    "time": "14:00",
    "ticketLink": "https://themiracletheatre.com/events/elf-18/",
    "venuePoster": "https://themiracletheatre.com/wp-content/uploads/2026/11/elf-17.jpg"
-  },
-  {
-   "film": "elsinore-2026",
-   "title": "Elsinore",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2026-12-20",
-   "time": "14:00",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=675414~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/elsinore"
   },
   {
    "film": "muppet-christmas-carol-1992",
@@ -2334,16 +2213,6 @@
    "note": "70mm"
   },
   {
-   "film": "wild-horse-nine-2026",
-   "title": "Wild Horse Nine",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2026-12-20",
-   "time": "16:15",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=675463~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/wild-horse-nine"
-  },
-  {
    "film": "avengers-doomsday-2026",
    "title": "Avengers: Doomsday",
    "venueId": "landmark",
@@ -2372,16 +2241,6 @@
    "time": "16:30",
    "ticketLink": "https://themiracletheatre.com/events/white-christmas-11/",
    "venuePoster": "https://themiracletheatre.com/wp-content/uploads/2026/11/white-christmas-11.jpg"
-  },
-  {
-   "film": "elsinore-2026",
-   "title": "Elsinore",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2026-12-20",
-   "time": "16:45",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=675428~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/elsinore"
   },
   {
    "film": "home-alone-1990",
@@ -2494,16 +2353,6 @@
    "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005800?referenceScheme=HeadOffice&allowPlaceHolder=true"
   },
   {
-   "film": "wild-horse-nine-2026",
-   "title": "Wild Horse Nine",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2026-12-20",
-   "time": "19:00",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=675464~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/wild-horse-nine"
-  },
-  {
    "film": "dune-part-three-2026",
    "title": "Dune: Part Three",
    "venueId": "landmark",
@@ -2511,16 +2360,6 @@
    "date": "2026-12-20",
    "time": "19:10",
    "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "elsinore-2026",
-   "title": "Elsinore",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2026-12-20",
-   "time": "19:30",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=675430~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/elsinore"
   },
   {
    "film": "avengers-doomsday-2026",
@@ -2670,26 +2509,6 @@
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/27754-oj.jpg"
   },
   {
-   "film": "wild-horse-nine-2026",
-   "title": "Wild Horse Nine",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2026-12-21",
-   "time": "11:00",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=675465~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/wild-horse-nine"
-  },
-  {
-   "film": "elsinore-2026",
-   "title": "Elsinore",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2026-12-21",
-   "time": "11:15",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=675408~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/elsinore"
-  },
-  {
    "film": "its-a-wonderful-life-1946",
    "title": "It's a Wonderful Life",
    "venueId": "afi",
@@ -2731,7 +2550,7 @@
   },
   {
    "film": "la-bola-negra-2026",
-   "title": "LA BOLA NEGRA",
+   "title": "La Bola Negra",
    "venueId": "landmark",
    "venue": "Landmark Atlantic Plumbing Cinema",
    "date": "2026-12-21",
@@ -2788,16 +2607,6 @@
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
   },
   {
-   "film": "wild-horse-nine-2026",
-   "title": "Wild Horse Nine",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2026-12-21",
-   "time": "13:35",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=675478~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/wild-horse-nine"
-  },
-  {
    "film": "avengers-doomsday-2026",
    "title": "Avengers: Doomsday",
    "venueId": "landmark",
@@ -2825,16 +2634,6 @@
    "time": "13:45",
    "ticketLink": "https://silver.afi.com/movies/detail/0100005826",
    "note": "$5 tickets for children 12 and under"
-  },
-  {
-   "film": "elsinore-2026",
-   "title": "Elsinore",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2026-12-21",
-   "time": "14:00",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=675415~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/elsinore"
   },
   {
    "film": "all-of-a-sudden-2026",
@@ -2923,16 +2722,6 @@
    "venuePoster": "https://4eyefilmcenter.org/wp-content/uploads/event-posters/9d9fbab2d32b6c6cad503ab7bc46583b-large.jpg"
   },
   {
-   "film": "wild-horse-nine-2026",
-   "title": "Wild Horse Nine",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2026-12-21",
-   "time": "16:15",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=675479~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/wild-horse-nine"
-  },
-  {
    "film": "cash-on-demand-1961",
    "title": "Cash on Demand",
    "venueId": "afi",
@@ -2942,16 +2731,6 @@
    "ticketLink": "https://silver.afi.com/movies/detail/0100003258",
    "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100003258?referenceScheme=HeadOffice&allowPlaceHolder=true",
    "note": "65th Anniversary"
-  },
-  {
-   "film": "elsinore-2026",
-   "title": "Elsinore",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2026-12-21",
-   "time": "16:45",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=675431~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/elsinore"
   },
   {
    "film": "avengers-doomsday-2026",
@@ -3061,16 +2840,6 @@
    "venuePoster": "https://4eyefilmcenter.org/wp-content/uploads/event-posters/94f4fc47b1b8637e78ff6f153fdef333-large.jpg"
   },
   {
-   "film": "wild-horse-nine-2026",
-   "title": "Wild Horse Nine",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2026-12-21",
-   "time": "19:00",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=675477~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/wild-horse-nine"
-  },
-  {
    "film": "christmas-in-connecticut-1945",
    "title": "Christmas in Connecticut",
    "venueId": "angelika",
@@ -3101,16 +2870,6 @@
    "ticketLink": "https://silver.afi.com/movies/detail/0100005655",
    "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005655?referenceScheme=HeadOffice&allowPlaceHolder=true",
    "note": "70mm"
-  },
-  {
-   "film": "elsinore-2026",
-   "title": "Elsinore",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2026-12-21",
-   "time": "19:30",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=675432~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/elsinore"
   },
   {
    "film": "avengers-doomsday-2026",
@@ -3272,26 +3031,6 @@
    "note": "$5 tickets for children 12 and under"
   },
   {
-   "film": "wild-horse-nine-2026",
-   "title": "Wild Horse Nine",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2026-12-22",
-   "time": "11:00",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=675466~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/wild-horse-nine"
-  },
-  {
-   "film": "elsinore-2026",
-   "title": "Elsinore",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2026-12-22",
-   "time": "11:15",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=675409~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/elsinore"
-  },
-  {
    "film": "all-of-a-sudden-2026",
    "title": "All of a Sudden",
    "venueId": "afi",
@@ -3385,16 +3124,6 @@
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
   },
   {
-   "film": "wild-horse-nine-2026",
-   "title": "Wild Horse Nine",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2026-12-22",
-   "time": "13:35",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=675487~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/wild-horse-nine"
-  },
-  {
    "film": "avengers-doomsday-2026",
    "title": "Avengers: Doomsday",
    "venueId": "landmark",
@@ -3402,16 +3131,6 @@
    "date": "2026-12-22",
    "time": "13:40",
    "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "elsinore-2026",
-   "title": "Elsinore",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2026-12-22",
-   "time": "14:00",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=675416~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/elsinore"
   },
   {
    "film": "avengers-doomsday-2026",
@@ -3501,16 +3220,6 @@
    "ticketLink": "https://www.landmarktheatres.com/showtimes/"
   },
   {
-   "film": "wild-horse-nine-2026",
-   "title": "Wild Horse Nine",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2026-12-22",
-   "time": "16:15",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=675486~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/wild-horse-nine"
-  },
-  {
    "film": "dune-part-three-2026",
    "title": "Dune: Part Three",
    "venueId": "angelika",
@@ -3519,16 +3228,6 @@
    "time": "16:30",
    "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/dune-part-three",
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/27754-oj.jpg"
-  },
-  {
-   "film": "elsinore-2026",
-   "title": "Elsinore",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2026-12-22",
-   "time": "16:45",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=675433~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/elsinore"
   },
   {
    "film": "home-alone-1990",
@@ -3640,16 +3339,6 @@
    "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005827?referenceScheme=HeadOffice&allowPlaceHolder=true"
   },
   {
-   "film": "wild-horse-nine-2026",
-   "title": "Wild Horse Nine",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2026-12-22",
-   "time": "19:00",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=675480~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/wild-horse-nine"
-  },
-  {
    "film": "dune-part-three-2026",
    "title": "Dune: Part Three",
    "venueId": "landmark",
@@ -3678,16 +3367,6 @@
    "ticketLink": "https://silver.afi.com/movies/detail/0100005655",
    "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005655?referenceScheme=HeadOffice&allowPlaceHolder=true",
    "note": "70mm"
-  },
-  {
-   "film": "elsinore-2026",
-   "title": "Elsinore",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2026-12-22",
-   "time": "19:30",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=675436~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/elsinore"
   },
   {
    "film": "avengers-doomsday-2026",
@@ -3759,7 +3438,7 @@
   },
   {
    "film": "la-bola-negra-2026",
-   "title": "LA BOLA NEGRA",
+   "title": "La Bola Negra",
    "venueId": "landmark",
    "venue": "Landmark Atlantic Plumbing Cinema",
    "date": "2026-12-22",
@@ -3825,16 +3504,6 @@
    "time": "10:30",
    "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/dune-part-three",
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/27754-oj.jpg"
-  },
-  {
-   "film": "wild-horse-nine-2026",
-   "title": "Wild Horse Nine",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2026-12-23",
-   "time": "11:00",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=675470~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/wild-horse-nine"
   },
   {
    "film": "elsinore-2026",
@@ -3942,16 +3611,6 @@
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
   },
   {
-   "film": "wild-horse-nine-2026",
-   "title": "Wild Horse Nine",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2026-12-23",
-   "time": "13:35",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=675488~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/wild-horse-nine"
-  },
-  {
    "film": "avengers-doomsday-2026",
    "title": "Avengers: Doomsday",
    "venueId": "landmark",
@@ -4020,7 +3679,7 @@
   },
   {
    "film": "la-bola-negra-2026",
-   "title": "LA BOLA NEGRA",
+   "title": "La Bola Negra",
    "venueId": "landmark",
    "venue": "Landmark Atlantic Plumbing Cinema",
    "date": "2026-12-23",
@@ -4055,16 +3714,6 @@
    "date": "2026-12-23",
    "time": "16:00",
    "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "wild-horse-nine-2026",
-   "title": "Wild Horse Nine",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2026-12-23",
-   "time": "16:15",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=675482~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/wild-horse-nine"
   },
   {
    "film": "christmas-carol-aka-scrooge-1951",
@@ -4203,16 +3852,6 @@
    "venuePoster": "https://themiracletheatre.com/wp-content/uploads/2026/11/its-a-wonderful-life-12.jpg"
   },
   {
-   "film": "wild-horse-nine-2026",
-   "title": "Wild Horse Nine",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2026-12-23",
-   "time": "19:00",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=675483~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/wild-horse-nine"
-  },
-  {
    "film": "dune-part-three-2026",
    "title": "Dune: Part Three",
    "venueId": "landmark",
@@ -4241,16 +3880,6 @@
    "ticketLink": "https://silver.afi.com/movies/detail/0100005655",
    "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005655?referenceScheme=HeadOffice&allowPlaceHolder=true",
    "note": "70mm"
-  },
-  {
-   "film": "elsinore-2026",
-   "title": "Elsinore",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2026-12-23",
-   "time": "19:30",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=675435~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/elsinore"
   },
   {
    "film": "avengers-doomsday-2026",
@@ -4400,16 +4029,6 @@
    "note": "30th Anniversary | FREE Christmas Eve Community Screening on Dec. 24"
   },
   {
-   "film": "wild-horse-nine-2026",
-   "title": "Wild Horse Nine",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2026-12-24",
-   "time": "11:00",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=675471~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/wild-horse-nine"
-  },
-  {
    "film": "elsinore-2026",
    "title": "Elsinore",
    "venueId": "avalon",
@@ -4440,7 +4059,7 @@
   },
   {
    "film": "la-bola-negra-2026",
-   "title": "LA BOLA NEGRA",
+   "title": "La Bola Negra",
    "venueId": "landmark",
    "venue": "Landmark Atlantic Plumbing Cinema",
    "date": "2026-12-24",
@@ -4495,16 +4114,6 @@
    "ticketLink": "https://silver.afi.com/movies/detail/0100000414",
    "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100000414?referenceScheme=HeadOffice&allowPlaceHolder=true",
    "note": "Restored Director’s Cut | $5 tickets for children 12 and under"
-  },
-  {
-   "film": "wild-horse-nine-2026",
-   "title": "Wild Horse Nine",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2026-12-24",
-   "time": "13:35",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=675476~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/wild-horse-nine"
   },
   {
    "film": "avengers-doomsday-2026",
@@ -4615,16 +4224,6 @@
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
   },
   {
-   "film": "wild-horse-nine-2026",
-   "title": "Wild Horse Nine",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2026-12-24",
-   "time": "16:15",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=675484~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/wild-horse-nine"
-  },
-  {
    "film": "elsinore-2026",
    "title": "Elsinore",
    "venueId": "avalon",
@@ -4680,16 +4279,6 @@
    "date": "2026-12-24",
    "time": "19:00",
    "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "wild-horse-nine-2026",
-   "title": "Wild Horse Nine",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2026-12-24",
-   "time": "19:00",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=675489~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/wild-horse-nine"
   },
   {
    "film": "all-of-a-sudden-2026",
@@ -4881,26 +4470,6 @@
    "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005786?referenceScheme=HeadOffice&allowPlaceHolder=true"
   },
   {
-   "film": "tender-loving-care-2026",
-   "title": "Tender Loving Care",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2026-12-25",
-   "time": "14:00",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=676044~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/tender-loving-care"
-  },
-  {
-   "film": "debut-2026",
-   "title": "The Debut",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2026-12-25",
-   "time": "14:30",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=676000~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/the-debut"
-  },
-  {
    "film": "avengers-doomsday-2026",
    "title": "Avengers: Doomsday",
    "venueId": "landmark",
@@ -4948,16 +4517,6 @@
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/27754-oj.jpg"
   },
   {
-   "film": "tender-loving-care-2026",
-   "title": "Tender Loving Care",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2026-12-25",
-   "time": "16:30",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=676045~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/tender-loving-care"
-  },
-  {
    "film": "avengers-doomsday-2026",
    "title": "Avengers: Doomsday",
    "venueId": "angelika",
@@ -4966,16 +4525,6 @@
    "time": "17:00",
    "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/avengers-doomsday",
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
-  },
-  {
-   "film": "debut-2026",
-   "title": "The Debut",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2026-12-25",
-   "time": "17:00",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=676002~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/the-debut"
   },
   {
    "film": "elsinore-2026",
@@ -5023,26 +4572,6 @@
    "date": "2026-12-25",
    "time": "19:10",
    "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "tender-loving-care-2026",
-   "title": "Tender Loving Care",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2026-12-25",
-   "time": "19:15",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=676046~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/tender-loving-care"
-  },
-  {
-   "film": "debut-2026",
-   "title": "The Debut",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2026-12-25",
-   "time": "19:45",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=676004~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/the-debut"
   },
   {
    "film": "all-of-a-sudden-2026",
@@ -5174,16 +4703,6 @@
    "ticketLink": "https://www.landmarktheatres.com/showtimes/"
   },
   {
-   "film": "debut-2026",
-   "title": "The Debut",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2026-12-26",
-   "time": "12:00",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=676007~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/the-debut"
-  },
-  {
    "film": "dune-part-three-2026",
    "title": "Dune: Part Three",
    "venueId": "landmark",
@@ -5264,16 +4783,6 @@
    "infoLink": "https://www.theavalon.org/films/tender-loving-care"
   },
   {
-   "film": "debut-2026",
-   "title": "The Debut",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2026-12-26",
-   "time": "14:30",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=676009~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/the-debut"
-  },
-  {
    "film": "avengers-doomsday-2026",
    "title": "Avengers: Doomsday",
    "venueId": "landmark",
@@ -5312,16 +4821,6 @@
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/27754-oj.jpg"
   },
   {
-   "film": "tender-loving-care-2026",
-   "title": "Tender Loving Care",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2026-12-26",
-   "time": "16:30",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=676055~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/tender-loving-care"
-  },
-  {
    "film": "avengers-doomsday-2026",
    "title": "Avengers: Doomsday",
    "venueId": "angelika",
@@ -5330,16 +4829,6 @@
    "time": "17:00",
    "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/avengers-doomsday",
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
-  },
-  {
-   "film": "debut-2026",
-   "title": "The Debut",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2026-12-26",
-   "time": "17:00",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=676011~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/the-debut"
   },
   {
    "film": "elsinore-2026",
@@ -5399,26 +4888,6 @@
    "date": "2026-12-26",
    "time": "19:10",
    "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "tender-loving-care-2026",
-   "title": "Tender Loving Care",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2026-12-26",
-   "time": "19:15",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=676095~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/tender-loving-care"
-  },
-  {
-   "film": "debut-2026",
-   "title": "The Debut",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2026-12-26",
-   "time": "19:45",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=676013~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/the-debut"
   },
   {
    "film": "all-of-a-sudden-2026",
@@ -5532,16 +5001,6 @@
    "ticketLink": "https://www.landmarktheatres.com/showtimes/"
   },
   {
-   "film": "debut-2026",
-   "title": "The Debut",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2026-12-27",
-   "time": "12:00",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=676016~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/the-debut"
-  },
-  {
    "film": "dune-part-three-2026",
    "title": "Dune: Part Three",
    "venueId": "landmark",
@@ -5613,16 +5072,6 @@
    "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005786?referenceScheme=HeadOffice&allowPlaceHolder=true"
   },
   {
-   "film": "debut-2026",
-   "title": "The Debut",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2026-12-27",
-   "time": "14:30",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=676018~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/the-debut"
-  },
-  {
    "film": "avengers-doomsday-2026",
    "title": "Avengers: Doomsday",
    "venueId": "landmark",
@@ -5692,16 +5141,6 @@
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
   },
   {
-   "film": "debut-2026",
-   "title": "The Debut",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2026-12-27",
-   "time": "17:00",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=676020~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/the-debut"
-  },
-  {
    "film": "elsinore-2026",
    "title": "Elsinore",
    "venueId": "afi",
@@ -5759,16 +5198,6 @@
    "time": "19:15",
    "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=676066~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
    "infoLink": "https://www.theavalon.org/films/tender-loving-care"
-  },
-  {
-   "film": "debut-2026",
-   "title": "The Debut",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2026-12-27",
-   "time": "19:45",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=676021~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/the-debut"
   },
   {
    "film": "dune-part-three-2026",
@@ -5884,16 +5313,6 @@
    "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005837?referenceScheme=HeadOffice&allowPlaceHolder=true"
   },
   {
-   "film": "debut-2026",
-   "title": "The Debut",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2026-12-28",
-   "time": "12:00",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=676024~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/the-debut"
-  },
-  {
    "film": "dune-part-three-digital-2026",
    "title": "DUNE: PART THREE (Digital)",
    "venueId": "afi",
@@ -5954,16 +5373,6 @@
    "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005786?referenceScheme=HeadOffice&allowPlaceHolder=true"
   },
   {
-   "film": "debut-2026",
-   "title": "The Debut",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2026-12-28",
-   "time": "14:30",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=676025~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/the-debut"
-  },
-  {
    "film": "dune-part-three-2026",
    "title": "Dune: Part Three",
    "venueId": "afi",
@@ -6015,16 +5424,6 @@
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
   },
   {
-   "film": "debut-2026",
-   "title": "The Debut",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2026-12-28",
-   "time": "17:00",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=676027~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/the-debut"
-  },
-  {
    "film": "elsinore-2026",
    "title": "Elsinore",
    "venueId": "afi",
@@ -6064,16 +5463,6 @@
    "ticketLink": "https://silver.afi.com/movies/detail/0100005655",
    "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005655?referenceScheme=HeadOffice&allowPlaceHolder=true",
    "note": "70mm"
-  },
-  {
-   "film": "debut-2026",
-   "title": "The Debut",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2026-12-28",
-   "time": "19:45",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=676029~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/the-debut"
   },
   {
    "film": "dune-part-three-2026",
@@ -6166,16 +5555,6 @@
    "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005837?referenceScheme=HeadOffice&allowPlaceHolder=true"
   },
   {
-   "film": "debut-2026",
-   "title": "The Debut",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2026-12-29",
-   "time": "12:00",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=676071~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/the-debut"
-  },
-  {
    "film": "dune-part-three-digital-2026",
    "title": "DUNE: PART THREE (Digital)",
    "venueId": "afi",
@@ -6235,16 +5614,6 @@
    "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005786?referenceScheme=HeadOffice&allowPlaceHolder=true"
   },
   {
-   "film": "debut-2026",
-   "title": "The Debut",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2026-12-29",
-   "time": "14:30",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=676072~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/the-debut"
-  },
-  {
    "film": "dune-part-three-2026",
    "title": "Dune: Part Three",
    "venueId": "afi",
@@ -6297,16 +5666,6 @@
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
   },
   {
-   "film": "debut-2026",
-   "title": "The Debut",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2026-12-29",
-   "time": "17:00",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=676073~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/the-debut"
-  },
-  {
    "film": "elsinore-2026",
    "title": "Elsinore",
    "venueId": "afi",
@@ -6357,16 +5716,6 @@
    "ticketLink": "https://silver.afi.com/movies/detail/0100005655",
    "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005655?referenceScheme=HeadOffice&allowPlaceHolder=true",
    "note": "70mm"
-  },
-  {
-   "film": "debut-2026",
-   "title": "The Debut",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2026-12-29",
-   "time": "19:45",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=676074~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/the-debut"
   },
   {
    "film": "dune-part-three-2026",
@@ -6471,16 +5820,6 @@
    "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005837?referenceScheme=HeadOffice&allowPlaceHolder=true"
   },
   {
-   "film": "debut-2026",
-   "title": "The Debut",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2026-12-30",
-   "time": "12:00",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=676079~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/the-debut"
-  },
-  {
    "film": "dune-part-three-digital-2026",
    "title": "DUNE: PART THREE (Digital)",
    "venueId": "afi",
@@ -6541,16 +5880,6 @@
    "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005786?referenceScheme=HeadOffice&allowPlaceHolder=true"
   },
   {
-   "film": "debut-2026",
-   "title": "The Debut",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2026-12-30",
-   "time": "14:30",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=676083~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/the-debut"
-  },
-  {
    "film": "dune-part-three-2026",
    "title": "Dune: Part Three",
    "venueId": "afi",
@@ -6600,16 +5929,6 @@
    "time": "17:00",
    "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/avengers-doomsday",
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
-  },
-  {
-   "film": "debut-2026",
-   "title": "The Debut",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2026-12-30",
-   "time": "17:00",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=676084~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/the-debut"
   },
   {
    "film": "elsinore-2026",
@@ -6662,16 +5981,6 @@
    "ticketLink": "https://silver.afi.com/movies/detail/0100005655",
    "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005655?referenceScheme=HeadOffice&allowPlaceHolder=true",
    "note": "70mm"
-  },
-  {
-   "film": "debut-2026",
-   "title": "The Debut",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2026-12-30",
-   "time": "19:45",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=676085~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/the-debut"
   },
   {
    "film": "dune-part-three-2026",
@@ -6765,16 +6074,6 @@
    "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005834?referenceScheme=HeadOffice&allowPlaceHolder=true"
   },
   {
-   "film": "debut-2026",
-   "title": "The Debut",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2026-12-31",
-   "time": "12:00",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=676080~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/the-debut"
-  },
-  {
    "film": "dune-part-three-digital-2026",
    "title": "DUNE: PART THREE (Digital)",
    "venueId": "afi",
@@ -6824,16 +6123,6 @@
    "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005786?referenceScheme=HeadOffice&allowPlaceHolder=true"
   },
   {
-   "film": "debut-2026",
-   "title": "The Debut",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2026-12-31",
-   "time": "14:30",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=676086~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/the-debut"
-  },
-  {
    "film": "dune-part-three-digital-2026",
    "title": "DUNE: PART THREE (Digital)",
    "venueId": "afi",
@@ -6874,16 +6163,6 @@
    "note": "Open Captions"
   },
   {
-   "film": "debut-2026",
-   "title": "The Debut",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2026-12-31",
-   "time": "17:00",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=676087~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/the-debut"
-  },
-  {
    "film": "elsinore-2026",
    "title": "Elsinore",
    "venueId": "afi",
@@ -6921,16 +6200,6 @@
    "time": "19:15",
    "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=676094~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
    "infoLink": "https://www.theavalon.org/films/tender-loving-care"
-  },
-  {
-   "film": "debut-2026",
-   "title": "The Debut",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2026-12-31",
-   "time": "19:45",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=676088~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/the-debut"
   },
   {
    "film": "all-of-a-sudden-2026",
@@ -8029,7 +7298,7 @@
    "venueId": "angelika",
    "venue": "Angelika Pop-Up at Union Market",
    "date": "2027-01-07",
-   "time": "13:30",
+   "time": "13:15",
    "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/avengers-doomsday",
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
   },
@@ -8078,7 +7347,7 @@
    "venueId": "angelika",
    "venue": "Angelika Pop-Up at Union Market",
    "date": "2027-01-07",
-   "time": "16:45",
+   "time": "16:30",
    "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/avengers-doomsday",
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
   },
@@ -8119,7 +7388,7 @@
    "venueId": "angelika",
    "venue": "Angelika Pop-Up at Union Market",
    "date": "2027-01-07",
-   "time": "20:00",
+   "time": "19:30",
    "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/avengers-doomsday",
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
   },
@@ -8231,6 +7500,16 @@
    "time": "21:05",
    "ticketLink": "https://silver.afi.com/movies/detail/0100005839",
    "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005839?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "man-who-fell-to-earth-1976",
+   "title": "The Man Who Fell to Earth",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-01-08",
+   "time": "21:10",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100000519",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100000519?referenceScheme=HeadOffice&allowPlaceHolder=true"
   },
   {
    "film": "avengers-doomsday-2026",
@@ -8724,6 +8003,16 @@
    "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005839?referenceScheme=HeadOffice&allowPlaceHolder=true"
   },
   {
+   "film": "man-who-fell-to-earth-1976",
+   "title": "The Man Who Fell to Earth",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-01-14",
+   "time": "21:10",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100000519",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100000519?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
    "film": "following-1998",
    "title": "Following",
    "venueId": "afi",
@@ -8778,6 +8067,57 @@
    "note": "Tickets $8"
   },
   {
+   "film": "sheep-detectives-2026",
+   "title": "The Sheep Detectives",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-01-22",
+   "time": "11:30",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005849",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005849?referenceScheme=HeadOffice&allowPlaceHolder=true",
+   "series": "In Memoriam: Patrick Stewart (1940–2026)"
+  },
+  {
+   "film": "chronovisor-2026",
+   "title": "Chronovisor",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-01-22",
+   "time": "13:45",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005847",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005847?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "possible-love-2026",
+   "title": "Possible Love",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-01-22",
+   "time": "16:00",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005848",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005848?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "requiem-2006",
+   "title": "Requiem",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-01-22",
+   "time": "21:00",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005846",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005846?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "possible-love-2026",
+   "title": "Possible Love",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-01-23",
+   "time": "11:30",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005848",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005848?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
    "film": "nuns-vs-the-vatican-2025",
    "title": "Nuns vs. The Vatican",
    "venueId": "afi",
@@ -8799,6 +8139,16 @@
    "note": "35mm · 25th Anniversary"
   },
   {
+   "film": "chronovisor-2026",
+   "title": "Chronovisor",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-01-23",
+   "time": "21:30",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005847",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005847?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
    "film": "hay-fever-2027",
    "title": "Hay Fever",
    "venueId": "avalon",
@@ -8807,6 +8157,58 @@
    "time": "10:30",
    "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=670429~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
    "infoLink": "https://www.theavalon.org/films/hay-fever"
+  },
+  {
+   "film": "sheep-detectives-2026",
+   "title": "The Sheep Detectives",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-01-24",
+   "time": "11:15",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005849",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005849?referenceScheme=HeadOffice&allowPlaceHolder=true",
+   "series": "In Memoriam: Patrick Stewart (1940–2026)"
+  },
+  {
+   "film": "possible-love-2026",
+   "title": "Possible Love",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-01-24",
+   "time": "15:45",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005848",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005848?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "sheep-detectives-2026",
+   "title": "The Sheep Detectives",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-01-25",
+   "time": "13:00",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005849",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005849?referenceScheme=HeadOffice&allowPlaceHolder=true",
+   "series": "In Memoriam: Patrick Stewart (1940–2026)"
+  },
+  {
+   "film": "possible-love-2026",
+   "title": "Possible Love",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-01-25",
+   "time": "15:15",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005848",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005848?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "chronovisor-2026",
+   "title": "Chronovisor",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-01-25",
+   "time": "18:30",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005847",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005847?referenceScheme=HeadOffice&allowPlaceHolder=true"
   },
   {
    "film": "insomnia-2002",
@@ -8830,6 +8232,68 @@
    "infoLink": "https://www.theavalon.org/films/hay-fever"
   },
   {
+   "film": "chronovisor-2026",
+   "title": "Chronovisor",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-01-26",
+   "time": "14:00",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005847",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005847?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "sheep-detectives-2026",
+   "title": "The Sheep Detectives",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-01-26",
+   "time": "16:30",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005849",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005849?referenceScheme=HeadOffice&allowPlaceHolder=true",
+   "series": "In Memoriam: Patrick Stewart (1940–2026)"
+  },
+  {
+   "film": "requiem-2006",
+   "title": "Requiem",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-01-26",
+   "time": "18:45",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005846",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005846?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "possible-love-2026",
+   "title": "Possible Love",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-01-26",
+   "time": "20:45",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005848",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005848?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "sheep-detectives-2026",
+   "title": "The Sheep Detectives",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-01-27",
+   "time": "12:30",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005849",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005849?referenceScheme=HeadOffice&allowPlaceHolder=true",
+   "series": "In Memoriam: Patrick Stewart (1940–2026)"
+  },
+  {
+   "film": "possible-love-2026",
+   "title": "Possible Love",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-01-27",
+   "time": "15:00",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005848",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005848?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
    "film": "insomnia-2002",
    "title": "Insomnia",
    "venueId": "afi",
@@ -8839,6 +8303,37 @@
    "ticketLink": "https://silver.afi.com/movies/detail/0100005842",
    "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005842?referenceScheme=HeadOffice&allowPlaceHolder=true",
    "note": "35mm · 25th Anniversary"
+  },
+  {
+   "film": "chronovisor-2026",
+   "title": "Chronovisor",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-01-27",
+   "time": "21:15",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005847",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005847?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "possible-love-2026",
+   "title": "Possible Love",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-01-28",
+   "time": "12:30",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005848",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005848?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "sheep-detectives-2026",
+   "title": "The Sheep Detectives",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-01-28",
+   "time": "15:45",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005849",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005849?referenceScheme=HeadOffice&allowPlaceHolder=true",
+   "series": "In Memoriam: Patrick Stewart (1940–2026)"
   },
   {
    "film": "prestige-2006",
@@ -8853,6 +8348,214 @@
    "note": "70mm · 20th anniversary · New 70mm Print | 20th Anniversary | Advance Screening: Thurs, Jan. 28, 6:30 p.m"
   },
   {
+   "film": "chronovisor-2026",
+   "title": "Chronovisor",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-01-28",
+   "time": "21:15",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005847",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005847?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "toni-erdmann-2016",
+   "title": "Toni Erdmann",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-01-29",
+   "time": "13:15",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100001086",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100001086?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "club-kid-2026",
+   "title": "Club Kid",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-01-29",
+   "time": "18:45",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005850",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005850?referenceScheme=HeadOffice&allowPlaceHolder=true",
+   "note": "Nominee, Best Motion Picture – Drama, 2026 Golden Globes"
+  },
+  {
+   "film": "is-god-is-2026",
+   "title": "Is God Is",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-01-29",
+   "time": "21:15",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005851",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005851?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "toni-erdmann-2016",
+   "title": "Toni Erdmann",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-01-30",
+   "time": "13:30",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100001086",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100001086?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "ken-russells-the-devils-1971",
+   "title": "Ken Russell's the Devils",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-01-30",
+   "time": "18:30",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005726",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005726?referenceScheme=HeadOffice&allowPlaceHolder=true",
+   "note": "4K restoration · New 4K Restoration"
+  },
+  {
+   "film": "club-kid-2026",
+   "title": "Club Kid",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-01-30",
+   "time": "21:00",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005850",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005850?referenceScheme=HeadOffice&allowPlaceHolder=true",
+   "note": "Nominee, Best Motion Picture – Drama, 2026 Golden Globes"
+  },
+  {
+   "film": "is-god-is-2026",
+   "title": "Is God Is",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-01-31",
+   "time": "21:00",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005851",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005851?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "toni-erdmann-2016",
+   "title": "Toni Erdmann",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-02-01",
+   "time": "15:45",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100001086",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100001086?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "is-god-is-2026",
+   "title": "Is God Is",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-02-01",
+   "time": "19:00",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005851",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005851?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "is-god-is-2026",
+   "title": "Is God Is",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-02-02",
+   "time": "21:15",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005851",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005851?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "club-kid-2026",
+   "title": "Club Kid",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-02-03",
+   "time": "15:45",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005850",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005850?referenceScheme=HeadOffice&allowPlaceHolder=true",
+   "note": "Nominee, Best Motion Picture – Drama, 2026 Golden Globes"
+  },
+  {
+   "film": "ken-russells-the-devils-1971",
+   "title": "Ken Russell's the Devils",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-02-03",
+   "time": "18:15",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005726",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005726?referenceScheme=HeadOffice&allowPlaceHolder=true",
+   "note": "4K restoration · New 4K Restoration"
+  },
+  {
+   "film": "toni-erdmann-2016",
+   "title": "Toni Erdmann",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-02-03",
+   "time": "20:45",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100001086",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100001086?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "club-kid-2026",
+   "title": "Club Kid",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-02-04",
+   "time": "19:00",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005850",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005850?referenceScheme=HeadOffice&allowPlaceHolder=true",
+   "note": "Nominee, Best Motion Picture – Drama, 2026 Golden Globes"
+  },
+  {
+   "film": "ken-russells-the-devils-1971",
+   "title": "Ken Russell's the Devils",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-02-04",
+   "time": "21:30",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005726",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005726?referenceScheme=HeadOffice&allowPlaceHolder=true",
+   "note": "4K restoration · New 4K Restoration"
+  },
+  {
+   "film": "if-i-go-will-they-miss-me-2026",
+   "title": "If I Go Will They Miss Me",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-02-05",
+   "time": "16:30",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005852",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005852?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "your-mother-your-mother-your-mother-2026",
+   "title": "Your Mother Your Mother Your Mother",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-02-05",
+   "time": "21:30",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005853",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005853?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "wildwood-2026",
+   "title": "Wildwood",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-02-06",
+   "time": "15:30",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005727",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005727?referenceScheme=HeadOffice&allowPlaceHolder=true",
+   "note": "35mm · Two 2027 Golden Globes nominations: Best Motion Picture – Animated and Best Original Song"
+  },
+  {
+   "film": "your-mother-your-mother-your-mother-2026",
+   "title": "Your Mother Your Mother Your Mother",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-02-06",
+   "time": "21:30",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005853",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005853?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
    "film": "renoir-and-love-2027",
    "title": "Renoir & Love",
    "venueId": "avalon",
@@ -8861,6 +8564,47 @@
    "time": "10:30",
    "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=671889~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
    "infoLink": "https://www.theavalon.org/films/renoir-love"
+  },
+  {
+   "film": "wildwood-2026",
+   "title": "Wildwood",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-02-07",
+   "time": "13:15",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005727",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005727?referenceScheme=HeadOffice&allowPlaceHolder=true",
+   "note": "35mm · Two 2027 Golden Globes nominations: Best Motion Picture – Animated and Best Original Song"
+  },
+  {
+   "film": "if-i-go-will-they-miss-me-2026",
+   "title": "If I Go Will They Miss Me",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-02-07",
+   "time": "19:15",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005852",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005852?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "if-i-go-will-they-miss-me-2026",
+   "title": "If I Go Will They Miss Me",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-02-08",
+   "time": "14:15",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005852",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005852?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "your-mother-your-mother-your-mother-2026",
+   "title": "Your Mother Your Mother Your Mother",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-02-08",
+   "time": "21:00",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005853",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005853?referenceScheme=HeadOffice&allowPlaceHolder=true"
   },
   {
    "film": "renoir-and-love-2027",
@@ -8873,6 +8617,109 @@
    "infoLink": "https://www.theavalon.org/films/renoir-love"
   },
   {
+   "film": "your-mother-your-mother-your-mother-2026",
+   "title": "Your Mother Your Mother Your Mother",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-02-09",
+   "time": "14:00",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005853",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005853?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "if-i-go-will-they-miss-me-2026",
+   "title": "If I Go Will They Miss Me",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-02-09",
+   "time": "18:45",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005852",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005852?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "if-i-go-will-they-miss-me-2026",
+   "title": "If I Go Will They Miss Me",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-02-10",
+   "time": "16:30",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005852",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005852?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "your-mother-your-mother-your-mother-2026",
+   "title": "Your Mother Your Mother Your Mother",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-02-10",
+   "time": "21:00",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005853",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005853?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "if-i-go-will-they-miss-me-2026",
+   "title": "If I Go Will They Miss Me",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-02-11",
+   "time": "16:00",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005852",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005852?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "wildwood-2026",
+   "title": "Wildwood",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-02-11",
+   "time": "18:15",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005727",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005727?referenceScheme=HeadOffice&allowPlaceHolder=true",
+   "note": "35mm · Two 2027 Golden Globes nominations: Best Motion Picture – Animated and Best Original Song"
+  },
+  {
+   "film": "in-the-aisles-2018",
+   "title": "In the Aisles",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-02-12",
+   "time": "16:15",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100004468",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100004468?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "in-the-aisles-2018",
+   "title": "In the Aisles",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-02-13",
+   "time": "11:00",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100004468",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100004468?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "invite-2026",
+   "title": "The Invite",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-02-13",
+   "time": "18:30",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005621",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005621?referenceScheme=HeadOffice&allowPlaceHolder=true",
+   "note": "35mm"
+  },
+  {
+   "film": "teenage-sex-and-death-at-camp-miasma-2026",
+   "title": "Teenage Sex and Death at Camp Miasma",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-02-13",
+   "time": "21:15",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005657",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005657?referenceScheme=HeadOffice&allowPlaceHolder=true",
+   "note": "35mm"
+  },
+  {
    "film": "renoir-and-love-2027",
    "title": "Renoir & Love",
    "venueId": "avalon",
@@ -8883,6 +8730,101 @@
    "infoLink": "https://www.theavalon.org/films/renoir-love"
   },
   {
+   "film": "la-bola-negra-2026",
+   "title": "La Bola Negra",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-02-14",
+   "time": "11:15",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005730",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005730?referenceScheme=HeadOffice&allowPlaceHolder=true",
+   "note": "2027 Oscar® Selection, Spain"
+  },
+  {
+   "film": "invite-2026",
+   "title": "The Invite",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-02-14",
+   "time": "15:30",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005621",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005621?referenceScheme=HeadOffice&allowPlaceHolder=true",
+   "note": "35mm"
+  },
+  {
+   "film": "teenage-sex-and-death-at-camp-miasma-2026",
+   "title": "Teenage Sex and Death at Camp Miasma",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-02-14",
+   "time": "18:00",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005657",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005657?referenceScheme=HeadOffice&allowPlaceHolder=true",
+   "note": "35mm"
+  },
+  {
+   "film": "wicker-2026",
+   "title": "Wicker",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-02-14",
+   "time": "20:30",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005854",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005854?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "la-bola-negra-2026",
+   "title": "La Bola Negra",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-02-15",
+   "time": "11:15",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005730",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005730?referenceScheme=HeadOffice&allowPlaceHolder=true",
+   "note": "2027 Oscar® Selection, Spain"
+  },
+  {
+   "film": "wicker-2026",
+   "title": "Wicker",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-02-15",
+   "time": "16:45",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005854",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005854?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "in-the-aisles-2018",
+   "title": "In the Aisles",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-02-16",
+   "time": "14:15",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100004468",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100004468?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "wicker-2026",
+   "title": "Wicker",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-02-16",
+   "time": "18:45",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005854",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005854?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "invite-2026",
+   "title": "The Invite",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-02-17",
+   "time": "18:30",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005621",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005621?referenceScheme=HeadOffice&allowPlaceHolder=true",
+   "note": "35mm"
+  },
+  {
    "film": "de-gaulle-part-ii-liberty-2026",
    "title": "De Gaulle – Part II: Liberty",
    "venueId": "avalon",
@@ -8891,6 +8833,27 @@
    "time": "20:00",
    "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=676824~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
    "infoLink": "https://www.theavalon.org/films/de-gaulle-part-ii-liberty"
+  },
+  {
+   "film": "teenage-sex-and-death-at-camp-miasma-2026",
+   "title": "Teenage Sex and Death at Camp Miasma",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-02-17",
+   "time": "21:15",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005657",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005657?referenceScheme=HeadOffice&allowPlaceHolder=true",
+   "note": "35mm"
+  },
+  {
+   "film": "zone-of-interest-2023",
+   "title": "The Zone of Interest",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-02-19",
+   "time": "13:45",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100004304",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100004304?referenceScheme=HeadOffice&allowPlaceHolder=true"
   },
   {
    "film": "memento-2000",
@@ -8904,6 +8867,36 @@
    "note": "New 4K Restoration"
   },
   {
+   "film": "zone-of-interest-2023",
+   "title": "The Zone of Interest",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-02-20",
+   "time": "13:30",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100004304",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100004304?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "i-play-rocky-2026",
+   "title": "I Play Rocky",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-02-20",
+   "time": "18:30",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005855",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005855?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "you-can-see-everything-2026",
+   "title": "You Can See Everything",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-02-21",
+   "time": "17:15",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005856",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005856?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
    "film": "memento-2000",
    "title": "Memento",
    "venueId": "afi",
@@ -8915,6 +8908,56 @@
    "note": "New 4K Restoration"
   },
   {
+   "film": "zone-of-interest-2023",
+   "title": "The Zone of Interest",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-02-22",
+   "time": "13:30",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100004304",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100004304?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "i-play-rocky-2026",
+   "title": "I Play Rocky",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-02-22",
+   "time": "21:00",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005855",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005855?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "zone-of-interest-2023",
+   "title": "The Zone of Interest",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-02-23",
+   "time": "16:30",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100004304",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100004304?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "you-can-see-everything-2026",
+   "title": "You Can See Everything",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-02-23",
+   "time": "20:30",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005856",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005856?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "you-can-see-everything-2026",
+   "title": "You Can See Everything",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-02-24",
+   "time": "13:30",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005856",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005856?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
    "film": "memento-2000",
    "title": "Memento",
    "venueId": "afi",
@@ -8924,6 +8967,27 @@
    "ticketLink": "https://silver.afi.com/movies/detail/0100005843",
    "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005843?referenceScheme=HeadOffice&allowPlaceHolder=true",
    "note": "New 4K Restoration"
+  },
+  {
+   "film": "i-play-rocky-2026",
+   "title": "I Play Rocky",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-02-25",
+   "time": "13:15",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005855",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005855?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "filipinana-2026",
+   "title": "Filipiñana",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-02-26",
+   "time": "20:45",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005857",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005857?referenceScheme=HeadOffice&allowPlaceHolder=true",
+   "series": "In Memoriam: Jorrybell Agoto (1994–2026)"
   },
   {
    "film": "batman-begins-2005",

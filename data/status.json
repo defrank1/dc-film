@@ -1,61 +1,60 @@
 {
- "generatedAt": "2026-12-18T12:49:28.434Z",
+ "generatedAt": "2026-12-18T22:00:37.360Z",
  "venues": {
-  "loc": {
-   "status": "empty",
-   "count": 0,
-   "lastSuccess": "2026-12-18T12:48:27.285Z",
-   "seconds": 0.4,
-   "message": "no upcoming screenings listed"
+  "4eye": {
+   "status": "ok",
+   "count": 6,
+   "lastSuccess": "2026-12-18T22:00:02.889Z",
+   "seconds": 0.5
   },
   "suns": {
    "status": "ok",
    "count": 17,
-   "lastSuccess": "2026-12-18T12:48:27.385Z",
-   "seconds": 0.6
+   "lastSuccess": "2026-12-18T22:00:03.317Z",
+   "seconds": 0.9
+  },
+  "loc": {
+   "status": "empty",
+   "count": 0,
+   "lastSuccess": "2026-12-18T22:00:03.334Z",
+   "seconds": 0.8,
+   "message": "no upcoming screenings listed"
   },
   "miracle": {
    "status": "ok",
    "count": 10,
-   "lastSuccess": "2026-12-18T12:48:28.809Z",
-   "seconds": 2
-  },
-  "afi": {
-   "status": "ok",
-   "count": 299,
-   "lastSuccess": "2026-12-18T12:48:31.458Z",
-   "seconds": 4.7
+   "lastSuccess": "2026-12-18T22:00:06.302Z",
+   "seconds": 3.9
   },
   "angelika": {
    "status": "ok",
-   "count": 190,
-   "lastSuccess": "2026-12-18T12:48:37.451Z",
-   "seconds": 10.6
+   "count": 183,
+   "lastSuccess": "2026-12-18T22:00:16.324Z",
+   "seconds": 13.9
   },
-  "landmark": {
+  "afi": {
    "status": "ok",
-   "count": 168,
-   "lastSuccess": "2026-12-18T12:48:56.745Z",
-   "seconds": 29.8
+   "count": 370,
+   "lastSuccess": "2026-12-18T22:00:16.771Z",
+   "seconds": 14.5
   },
   "avalon": {
    "status": "ok",
-   "count": 122,
-   "lastSuccess": "2026-12-18T12:48:58.611Z",
-   "seconds": 31.8
+   "count": 49,
+   "lastSuccess": "2026-12-18T22:00:28.723Z",
+   "seconds": 26.3
+  },
+  "landmark": {
+   "status": "ok",
+   "count": 156,
+   "lastSuccess": "2026-12-18T22:00:31.662Z",
+   "seconds": 29.1
   },
   "nga": {
    "status": "blocked",
    "count": 0,
    "lastSuccess": "2026-12-06T20:33:28.479Z",
    "message": "nga.gov kept showing its browser check instead of the calendar"
-  },
-  "4eye": {
-   "status": "error",
-   "count": 5,
-   "lastSuccess": "2026-12-17T22:07:03.638Z",
-   "message": "timeout of 30000ms exceeded",
-   "keptStale": true
   }
  }
 }

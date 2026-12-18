@@ -77,6 +77,14 @@
    "runtime": 200
   }
  },
+ "afi:0100000519": {
+  "seen": "2026-12-18",
+  "v": {
+   "director": "Nicolas Roeg",
+   "year": 1976,
+   "runtime": 139
+  }
+ },
  "afi:0100000682": {
   "seen": "2026-11-21",
   "v": {
@@ -104,6 +112,14 @@
    "director": "Sidney Lumet",
    "year": 1976,
    "runtime": 121
+  }
+ },
+ "afi:0100001086": {
+  "seen": "2026-12-18",
+  "v": {
+   "director": "Maren Ade",
+   "year": 2016,
+   "runtime": 162
   }
  },
  "afi:0100001215": {
@@ -215,6 +231,22 @@
    "runtime": 122
   }
  },
+ "afi:0100004304": {
+  "seen": "2026-12-18",
+  "v": {
+   "director": "Jonathan Glazer, from the novel by Martin Amis",
+   "year": 2023,
+   "runtime": 105
+  }
+ },
+ "afi:0100004468": {
+  "seen": "2026-12-18",
+  "v": {
+   "director": "Thomas Stuber",
+   "year": 2018,
+   "runtime": 125
+  }
+ },
  "afi:0100004556": {
   "seen": "2026-12-18",
   "v": {
@@ -262,6 +294,14 @@
    "director": "Damian McCann",
    "year": 2025,
    "runtime": 91
+  }
+ },
+ "afi:0100005621": {
+  "seen": "2026-12-18",
+  "v": {
+   "director": "Olivia Wilde",
+   "year": 2026,
+   "runtime": 107
   }
  },
  "afi:0100005649": {
@@ -319,6 +359,14 @@
    "runtime": 140
   }
  },
+ "afi:0100005657": {
+  "seen": "2026-12-18",
+  "v": {
+   "director": "Jane Schoenbrun",
+   "year": 2026,
+   "runtime": 112
+  }
+ },
  "afi:0100005700": {
   "seen": "2026-12-06",
   "v": {
@@ -344,8 +392,25 @@
    "runtime": 64
   }
  },
+ "afi:0100005726": {
+  "seen": "2026-12-18",
+  "v": {
+   "features": "New 4K Restoration",
+   "year": 1971,
+   "runtime": 114
+  }
+ },
+ "afi:0100005727": {
+  "seen": "2026-12-18",
+  "v": {
+   "features": "Two 2027 Golden Globes nominations: Best Motion Picture – Animated and Best Original Song",
+   "director": "Travis Knight",
+   "year": 2026,
+   "runtime": 132
+  }
+ },
  "afi:0100005730": {
-  "seen": "2026-12-02",
+  "seen": "2026-12-18",
   "v": {
    "features": "2027 Oscar® Selection, Spain",
    "director": "Javier Ambrossi, Javier Calvo",
@@ -1249,6 +1314,105 @@
    "year": 2005,
    "runtime": 140,
    "series": "In Memoriam: Michael Caine (1933–2026)"
+  }
+ },
+ "afi:0100005846": {
+  "seen": "2026-12-18",
+  "v": {
+   "director": "Hans-Christian Schmid",
+   "year": 2006,
+   "runtime": 92
+  }
+ },
+ "afi:0100005847": {
+  "seen": "2026-12-18",
+  "v": {
+   "director": "Kevin Walker, Jack Auen",
+   "year": 2026,
+   "runtime": 99
+  }
+ },
+ "afi:0100005848": {
+  "seen": "2026-12-18",
+  "v": {
+   "director": "Lee Chang-dong",
+   "year": 2026,
+   "runtime": 164
+  }
+ },
+ "afi:0100005849": {
+  "seen": "2026-12-18",
+  "v": {
+   "director": "Kyle Balda",
+   "year": 2026,
+   "runtime": 109,
+   "series": "In Memoriam: Patrick Stewart (1940–2026)"
+  }
+ },
+ "afi:0100005850": {
+  "seen": "2026-12-18",
+  "v": {
+   "features": "Nominee, Best Motion Picture – Drama, 2026 Golden Globes",
+   "director": "Jordan Firstman",
+   "year": 2026,
+   "runtime": 122
+  }
+ },
+ "afi:0100005851": {
+  "seen": "2026-12-18",
+  "v": {
+   "director": "Aleshea Harris",
+   "year": 2026,
+   "runtime": 100
+  }
+ },
+ "afi:0100005852": {
+  "seen": "2026-12-18",
+  "v": {
+   "director": "Walter Thompson-Hernández",
+   "year": 2026,
+   "runtime": 91
+  }
+ },
+ "afi:0100005853": {
+  "seen": "2026-12-18",
+  "v": {
+   "director": "Bassam Tariq",
+   "year": 2026,
+   "runtime": 112
+  }
+ },
+ "afi:0100005854": {
+  "seen": "2026-12-18",
+  "v": {
+   "director": "Alex Huston Fischer, Eleanor Wilson",
+   "year": 2026,
+   "runtime": 105
+  }
+ },
+ "afi:0100005855": {
+  "seen": "2026-12-18",
+  "v": {
+   "director": "Peter Farrelly",
+   "year": 2026,
+   "runtime": 128
+  }
+ },
+ "afi:0100005856": {
+  "seen": "2026-12-18",
+  "v": {
+   "director": "Nathan Fielder, Lance Oppenheim",
+   "year": 2026,
+   "runtime": 174
+  }
+ },
+ "afi:0100005857": {
+  "seen": "2026-12-18",
+  "v": {
+   "director": "Rafael Manuel",
+   "year": 2026,
+   "runtime": 100,
+   "series": "In Memoriam: Jorrybell Agoto (1994–2026)"
   }
  },
  "avalon:https://www.theavalon.org/films/being-heumann": {
