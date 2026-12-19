@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-19T12:11:28.445Z",
+ "lastUpdated": "2026-12-19T17:07:50.461Z",
  "films": {
   "all-of-a-sudden-2026": {
    "title": "All of a Sudden",
@@ -345,22 +345,6 @@
     "Comedy"
    ],
    "tmdbId": 1457866
-  },
-  "grinch-2018": {
-   "title": "The Grinch",
-   "year": 2018,
-   "director": "Yarrow Cheney, Scott Mosier",
-   "runtime": 85,
-   "poster": "https://image.tmdb.org/t/p/w342/Al7DMUp8bqUN4JwXVNxfJYyv5cH.jpg",
-   "still": "https://www.theavalon.org/wp-content/uploads/2026/11/THEGRINCHfeaturedWEB-300x162.jpg",
-   "overview": "The Grinch hatches a scheme to ruin Christmas when the residents of Whoville plan their annual holiday celebration. But a certain little who might change things.",
-   "genres": [
-    "Animation",
-    "Comedy",
-    "Family"
-   ],
-   "tmdbId": 360920,
-   "rep": true
   },
   "hay-fever-2027": {
    "title": "Hay Fever",
@@ -1174,46 +1158,6 @@
  },
  "screenings": [
   {
-   "film": "avengers-doomsday-2026",
-   "title": "Avengers: Doomsday",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
-   "date": "2026-12-19",
-   "time": "10:00",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/avengers-doomsday",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
-  },
-  {
-   "film": "ink-2026",
-   "title": "Ink",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
-   "date": "2026-12-19",
-   "time": "10:20",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/ink",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/30161-oj.jpg"
-  },
-  {
-   "film": "dune-part-three-2026",
-   "title": "Dune: Part Three",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
-   "date": "2026-12-19",
-   "time": "10:30",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/dune-part-three",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/27754-oj.jpg"
-  },
-  {
-   "film": "grinch-2018",
-   "title": "The Grinch",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2026-12-19",
-   "time": "10:30",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=668534~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/the-grinch"
-  },
-  {
    "film": "polar-express-pajama-party",
    "title": "The Polar Express Pajama Party",
    "venueId": "miracle",
@@ -1221,27 +1165,6 @@
    "date": "2026-12-19",
    "time": "10:30",
    "ticketLink": "https://themiracletheatre.com/events/the-polar-express-13/"
-  },
-  {
-   "film": "dune-part-three-2026",
-   "title": "Dune: Part Three",
-   "venueId": "afi",
-   "venue": "AFI Silver Theatre",
-   "date": "2026-12-19",
-   "time": "11:00",
-   "ticketLink": "https://silver.afi.com/movies/detail/0100005655",
-   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005655?referenceScheme=HeadOffice&allowPlaceHolder=true",
-   "note": "70mm"
-  },
-  {
-   "film": "rex-a-dinosaurs-story-mickeys-christmas-carol-1993",
-   "title": "Rex: A Dinosaur's Story + Mickey's Christmas Carol",
-   "venueId": "afi",
-   "venue": "AFI Silver Theatre",
-   "date": "2026-12-19",
-   "time": "11:00",
-   "ticketLink": "https://silver.afi.com/movies/detail/0100005826",
-   "note": "$5 tickets for children 12 and under"
   },
   {
    "film": "elsinore-2026",
