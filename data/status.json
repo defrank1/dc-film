@@ -1,60 +1,60 @@
 {
- "generatedAt": "2026-12-20T05:04:40.735Z",
+ "generatedAt": "2026-12-20T12:19:42.434Z",
  "venues": {
-  "4eye": {
-   "status": "ok",
-   "count": 4,
-   "lastSuccess": "2026-12-20T05:03:03.860Z",
-   "seconds": 0.4
-  },
   "suns": {
    "status": "ok",
-   "count": 15,
-   "lastSuccess": "2026-12-20T05:03:03.941Z",
+   "count": 13,
+   "lastSuccess": "2026-12-20T12:19:10.787Z",
+   "seconds": 0.5
+  },
+  "4eye": {
+   "status": "ok",
+   "count": 5,
+   "lastSuccess": "2026-12-20T12:19:10.847Z",
    "seconds": 0.5
   },
   "miracle": {
    "status": "ok",
    "count": 9,
-   "lastSuccess": "2026-12-20T05:03:07.045Z",
-   "seconds": 3.6
+   "lastSuccess": "2026-12-20T12:19:12.512Z",
+   "seconds": 2.2
   },
   "afi": {
    "status": "ok",
    "count": 352,
-   "lastSuccess": "2026-12-20T05:03:08.354Z",
-   "seconds": 5
+   "lastSuccess": "2026-12-20T12:19:14.765Z",
+   "seconds": 4.5
+  },
+  "loc": {
+   "status": "empty",
+   "count": 0,
+   "lastSuccess": "2026-12-20T12:19:15.100Z",
+   "seconds": 4.7,
+   "message": "no upcoming screenings listed"
   },
   "angelika": {
    "status": "ok",
    "count": 166,
-   "lastSuccess": "2026-12-20T05:03:15.579Z",
-   "seconds": 12.1
+   "lastSuccess": "2026-12-20T12:19:22.677Z",
+   "seconds": 12.4
+  },
+  "avalon": {
+   "status": "ok",
+   "count": 106,
+   "lastSuccess": "2026-12-20T12:19:34.693Z",
+   "seconds": 24.4
   },
   "landmark": {
    "status": "ok",
    "count": 122,
-   "lastSuccess": "2026-12-20T05:03:30.513Z",
-   "seconds": 27
+   "lastSuccess": "2026-12-20T12:19:36.184Z",
+   "seconds": 25.8
   },
   "nga": {
    "status": "blocked",
    "count": 0,
    "lastSuccess": "2026-12-06T20:33:28.479Z",
    "message": "nga.gov kept showing its browser check instead of the calendar"
-  },
-  "loc": {
-   "status": "empty",
-   "count": 0,
-   "lastSuccess": "2026-12-20T05:03:53.600Z",
-   "seconds": 50.1,
-   "message": "no upcoming screenings listed"
-  },
-  "avalon": {
-   "status": "ok",
-   "count": 12,
-   "lastSuccess": "2026-12-20T05:04:40.446Z",
-   "seconds": 97
   }
  }
 }

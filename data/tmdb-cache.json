@@ -3945,6 +3945,23 @@
    ]
   }
  },
+ "once-upon-a-nutcracker|": {
+  "at": "2026-12-20",
+  "q": "Once Upon a Nutcracker",
+  "sig": "|||",
+  "data": {
+   "tmdbId": 1567522,
+   "title": "Once Upon A Nutcracker",
+   "year": 2025,
+   "poster": "https://image.tmdb.org/t/p/w342/7etn2Z6B6ADjOcmVZEYUFc6kEgd.jpg",
+   "director": "Anne Sundberg",
+   "runtime": 80,
+   "overview": "Ballet dancers adapt a holiday favorite during COVID lockdowns, motivated by determination to keep performing through challenging times.",
+   "genres": [
+    "Documentary"
+   ]
+  }
+ },
  "once-upon-a-time-in-harlem|": {
   "at": "2026-11-11",
   "q": "Once Upon a Time in Harlem",
@@ -6207,7 +6224,7 @@
  "wild-horse-nine|": {
   "at": "2026-12-20",
   "q": "Wild Horse Nine",
-  "sig": "|||",
+  "sig": "||tt15799564|",
   "data": {
    "tmdbId": 891621,
    "title": "Wild Horse Nine",
