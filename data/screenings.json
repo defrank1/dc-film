@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-20T21:38:39.525Z",
+ "lastUpdated": "2026-12-21T05:43:02.832Z",
  "films": {
   "all-of-a-sudden-2026": {
    "title": "All of a Sudden",
@@ -394,19 +394,6 @@
     "Drama"
    ],
    "tmdbId": 1596248
-  },
-  "ikiru-1952": {
-   "title": "Ikiru",
-   "year": 1952,
-   "director": "Akira Kurosawa",
-   "runtime": 143,
-   "poster": "https://image.tmdb.org/t/p/w342/dgNTS4EQDDVfkzJI5msKuHu2Ei3.jpg",
-   "overview": "Kanji Watanabe is a middle-aged man who has worked in the same monotonous bureaucratic position for decades. Learning he has cancer, he starts to look for the meaning of his life.",
-   "genres": [
-    "Drama"
-   ],
-   "tmdbId": 3782,
-   "rep": true
   },
   "in-bruges-2008": {
    "title": "In Bruges",
@@ -917,18 +904,6 @@
    "tmdbId": 374475,
    "rep": true
   },
-  "trial-of-hein-2026": {
-   "title": "Trial of Hein",
-   "year": 2026,
-   "director": "Kai Stänicke",
-   "runtime": 122,
-   "poster": "https://image.tmdb.org/t/p/w342/cBxkNpLZtNVNv7Ot5FAA2WsWlQ5.jpg",
-   "overview": "After 14 years away, Hein returns to his home village on a remote island, only to discover that the close-knit community no longer recognises him. Suspecting him to be an impostor, they demand a trial to determine his true identity.",
-   "genres": [
-    "Drama"
-   ],
-   "tmdbId": 1476466
-  },
   "werwulf-2026": {
    "title": "Werwulf",
    "year": 2026,
@@ -954,21 +929,6 @@
     "Drama"
    ],
    "tmdbId": 639,
-   "rep": true
-  },
-  "white-christmas-1954": {
-   "title": "White Christmas",
-   "year": 1954,
-   "director": "Michael Curtiz",
-   "runtime": 120,
-   "poster": "https://image.tmdb.org/t/p/w342/A5kBQsHKbIptxJyELEpHQJROCRj.jpg",
-   "overview": "Two talented song-and-dance men team up after the war to become one of the hottest acts in show business. In time they befriend and become romantically involved with the beautiful Haynes sisters who comprise a sister act.",
-   "genres": [
-    "Comedy",
-    "Music",
-    "Romance"
-   ],
-   "tmdbId": 13368,
    "rep": true
   },
   "wicker-2026": {
@@ -1056,301 +1016,6 @@
   }
  },
  "screenings": [
-  {
-   "film": "dune-part-three-2026",
-   "title": "Dune: Part Three",
-   "venueId": "afi",
-   "venue": "AFI Silver Theatre",
-   "date": "2026-12-20",
-   "time": "16:15",
-   "ticketLink": "https://silver.afi.com/movies/detail/0100005655",
-   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005655?referenceScheme=HeadOffice&allowPlaceHolder=true",
-   "note": "70mm"
-  },
-  {
-   "film": "wild-horse-nine-2026",
-   "title": "Wild Horse Nine",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2026-12-20",
-   "time": "16:15",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=675463~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/wild-horse-nine"
-  },
-  {
-   "film": "avengers-doomsday-2026",
-   "title": "Avengers: Doomsday",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-20",
-   "time": "16:30",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "dune-part-three-2026",
-   "title": "Dune: Part Three",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
-   "date": "2026-12-20",
-   "time": "16:30",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/dune-part-three",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/27754-oj.jpg",
-   "note": "Open Captions"
-  },
-  {
-   "film": "white-christmas-1954",
-   "title": "White Christmas",
-   "venueId": "miracle",
-   "venue": "Miracle Theatre",
-   "date": "2026-12-20",
-   "time": "16:30",
-   "ticketLink": "https://themiracletheatre.com/events/white-christmas-11/",
-   "venuePoster": "https://themiracletheatre.com/wp-content/uploads/2026/11/white-christmas-11.jpg"
-  },
-  {
-   "film": "elsinore-2026",
-   "title": "Elsinore",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2026-12-20",
-   "time": "16:45",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=675428~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/elsinore"
-  },
-  {
-   "film": "home-alone-1990",
-   "title": "Home Alone",
-   "venueId": "afi",
-   "venue": "AFI Silver Theatre",
-   "date": "2026-12-20",
-   "time": "16:45",
-   "ticketLink": "https://silver.afi.com/movies/detail/0100005374",
-   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005374?referenceScheme=HeadOffice&allowPlaceHolder=true",
-   "series": "In Memoriam: Catherine O’Hara (1954–2026)",
-   "note": "$5 tickets for children 12 and under"
-  },
-  {
-   "film": "avengers-doomsday-2026",
-   "title": "Avengers: Doomsday",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
-   "date": "2026-12-20",
-   "time": "17:00",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/avengers-doomsday",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
-  },
-  {
-   "film": "apartment-1960",
-   "title": "The Apartment",
-   "venueId": "4eye",
-   "venue": "4EYE Film Center",
-   "date": "2026-12-20",
-   "time": "17:00",
-   "ticketLink": "https://4eyefilmcenter.org/events/the-apartment/",
-   "venuePoster": "https://4eyefilmcenter.org/wp-content/uploads/event-posters/f75156d8620b7803f3e67b4cb27676b0-large.jpg"
-  },
-  {
-   "film": "avengers-doomsday-2026",
-   "title": "Avengers: Doomsday",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-20",
-   "time": "18:00",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "avengers-doomsday-2026",
-   "title": "Avengers: Doomsday",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-20",
-   "time": "18:30",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "blast-of-silence-1961",
-   "title": "Blast of Silence",
-   "venueId": "afi",
-   "venue": "AFI Silver Theatre",
-   "date": "2026-12-20",
-   "time": "18:30",
-   "ticketLink": "https://silver.afi.com/movies/detail/0100002283",
-   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100002283?referenceScheme=HeadOffice&allowPlaceHolder=true",
-   "note": "65th Anniversary"
-  },
-  {
-   "film": "dune-part-three-2026",
-   "title": "Dune: Part Three",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-20",
-   "time": "18:40",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "avengers-doomsday-2026",
-   "title": "Avengers: Doomsday",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
-   "date": "2026-12-20",
-   "time": "19:00",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/avengers-doomsday",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
-  },
-  {
-   "film": "avengers-doomsday-2026",
-   "title": "Avengers: Doomsday",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-20",
-   "time": "19:00",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "trial-of-hein-2026",
-   "title": "Trial of Hein",
-   "venueId": "afi",
-   "venue": "AFI Silver Theatre",
-   "date": "2026-12-20",
-   "time": "19:00",
-   "ticketLink": "https://silver.afi.com/movies/detail/0100005800",
-   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005800?referenceScheme=HeadOffice&allowPlaceHolder=true"
-  },
-  {
-   "film": "wild-horse-nine-2026",
-   "title": "Wild Horse Nine",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2026-12-20",
-   "time": "19:00",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=675464~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/wild-horse-nine"
-  },
-  {
-   "film": "dune-part-three-2026",
-   "title": "Dune: Part Three",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-20",
-   "time": "19:10",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "elsinore-2026",
-   "title": "Elsinore",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2026-12-20",
-   "time": "19:30",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=675430~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/elsinore"
-  },
-  {
-   "film": "avengers-doomsday-2026",
-   "title": "Avengers: Doomsday",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-20",
-   "time": "20:00",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "dune-part-three-2026",
-   "title": "Dune: Part Three",
-   "venueId": "afi",
-   "venue": "AFI Silver Theatre",
-   "date": "2026-12-20",
-   "time": "20:00",
-   "ticketLink": "https://silver.afi.com/movies/detail/0100005655",
-   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005655?referenceScheme=HeadOffice&allowPlaceHolder=true",
-   "note": "70mm"
-  },
-  {
-   "film": "dune-part-three-2026",
-   "title": "Dune: Part Three",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
-   "date": "2026-12-20",
-   "time": "20:00",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/dune-part-three",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/27754-oj.jpg"
-  },
-  {
-   "film": "all-of-a-sudden-2026",
-   "title": "All of a Sudden",
-   "venueId": "afi",
-   "venue": "AFI Silver Theatre",
-   "date": "2026-12-20",
-   "time": "20:15",
-   "ticketLink": "https://silver.afi.com/movies/detail/0100005786",
-   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005786?referenceScheme=HeadOffice&allowPlaceHolder=true"
-  },
-  {
-   "film": "avengers-doomsday-2026",
-   "title": "Avengers: Doomsday",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
-   "date": "2026-12-20",
-   "time": "20:30",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/avengers-doomsday",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg",
-   "note": "Open Captions"
-  },
-  {
-   "film": "avengers-doomsday-2026",
-   "title": "Avengers: Doomsday",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-20",
-   "time": "21:10",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "in-bruges-2008",
-   "title": "In Bruges",
-   "venueId": "afi",
-   "venue": "AFI Silver Theatre",
-   "date": "2026-12-20",
-   "time": "21:30",
-   "ticketLink": "https://silver.afi.com/movies/detail/0100005827",
-   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005827?referenceScheme=HeadOffice&allowPlaceHolder=true"
-  },
-  {
-   "film": "avengers-doomsday-2026",
-   "title": "Avengers: Doomsday",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-20",
-   "time": "21:40",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "further-mis-adventures-of-cliff-booth-2026",
-   "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-20",
-   "time": "21:50",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "avengers-doomsday-2026",
-   "title": "Avengers: Doomsday",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-20",
-   "time": "22:05",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "dune-part-three-2026",
-   "title": "Dune: Part Three",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-20",
-   "time": "22:15",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
   {
    "film": "avengers-doomsday-2026",
    "title": "Avengers: Doomsday",
@@ -1862,17 +1527,6 @@
    "time": "20:30",
    "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/avengers-doomsday",
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
-  },
-  {
-   "film": "ikiru-1952",
-   "title": "Ikiru",
-   "venueId": "suns",
-   "venue": "Suns Cinema",
-   "date": "2026-12-21",
-   "time": "21:00",
-   "ticketLink": "https://sunscinema.com/movies/ikiru/",
-   "venuePoster": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/197/2026/11/27124840/dgNTS4EQDDVfkzJI5msKuHu2Ei3.jpg",
-   "soldOut": true
   },
   {
    "film": "avengers-doomsday-2026",
@@ -4132,6 +3786,16 @@
    "time": "19:00",
    "ticketLink": "https://themiracletheatre.com/events/its-a-wonderful-life-14/",
    "venuePoster": "https://themiracletheatre.com/wp-content/uploads/2026/11/its-a-wonderful-life-12.jpg"
+  },
+  {
+   "film": "apartment-1960",
+   "title": "The Apartment",
+   "venueId": "4eye",
+   "venue": "4EYE Film Center",
+   "date": "2026-12-26",
+   "time": "19:00",
+   "ticketLink": "https://patron.4eyefilmcenter.org/ticketing/4eye/4e41edd0-58ba-472d-9cd2-4c53e7ba6b22",
+   "venuePoster": "https://4eyefilmcenter.org/wp-content/uploads/event-posters/f75156d8620b7803f3e67b4cb27676b0-large.jpg"
   },
   {
    "film": "dune-part-three-2026",
