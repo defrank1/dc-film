@@ -1,48 +1,48 @@
 {
- "generatedAt": "2026-12-22T00:38:21.375Z",
+ "generatedAt": "2026-12-22T14:04:37.297Z",
  "venues": {
   "suns": {
    "status": "ok",
-   "count": 12,
-   "lastSuccess": "2026-12-22T00:37:46.469Z",
-   "seconds": 0.5
+   "count": 8,
+   "lastSuccess": "2026-12-22T14:03:29.999Z",
+   "seconds": 0.3
   },
   "4eye": {
    "status": "ok",
-   "count": 5,
-   "lastSuccess": "2026-12-22T00:37:46.538Z",
-   "seconds": 0.6
-  },
-  "miracle": {
-   "status": "ok",
-   "count": 7,
-   "lastSuccess": "2026-12-22T00:37:48.112Z",
-   "seconds": 2.1
+   "count": 4,
+   "lastSuccess": "2026-12-22T14:03:30.199Z",
+   "seconds": 0.5
   },
   "loc": {
    "status": "empty",
    "count": 0,
-   "lastSuccess": "2026-12-22T00:37:48.529Z",
-   "seconds": 2.5,
+   "lastSuccess": "2026-12-22T14:03:30.204Z",
+   "seconds": 0.5,
    "message": "no upcoming screenings listed"
+  },
+  "miracle": {
+   "status": "ok",
+   "count": 6,
+   "lastSuccess": "2026-12-22T14:03:33.553Z",
+   "seconds": 3.9
   },
   "afi": {
    "status": "ok",
-   "count": 330,
-   "lastSuccess": "2026-12-22T00:37:57.626Z",
-   "seconds": 11.8
+   "count": 327,
+   "lastSuccess": "2026-12-22T14:03:40.113Z",
+   "seconds": 10.6
   },
   "angelika": {
    "status": "ok",
-   "count": 186,
-   "lastSuccess": "2026-12-22T00:37:59.495Z",
+   "count": 183,
+   "lastSuccess": "2026-12-22T14:03:43.191Z",
    "seconds": 13.5
   },
   "landmark": {
    "status": "ok",
-   "count": 83,
-   "lastSuccess": "2026-12-22T00:38:11.425Z",
-   "seconds": 25.4
+   "count": 76,
+   "lastSuccess": "2026-12-22T14:03:53.432Z",
+   "seconds": 23.7
   },
   "nga": {
    "status": "blocked",
@@ -52,9 +52,9 @@
   },
   "avalon": {
    "status": "ok",
-   "count": 92,
-   "lastSuccess": "2026-12-22T00:38:20.742Z",
-   "seconds": 34.8
+   "count": 79,
+   "lastSuccess": "2026-12-22T14:04:37.055Z",
+   "seconds": 67.4
   }
  }
 }

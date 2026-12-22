@@ -4165,6 +4165,25 @@
    ]
   }
  },
+ "paper-tiger|": {
+  "at": "2026-12-22",
+  "q": "Paper Tiger",
+  "sig": "||tt34385689|",
+  "data": {
+   "tmdbId": 1381273,
+   "title": "Paper Tiger",
+   "year": 2026,
+   "poster": "https://image.tmdb.org/t/p/w342/p6oLmq5KmuWY6uRXBQBL2q30jia.jpg",
+   "director": "James Gray",
+   "runtime": 115,
+   "overview": "Two brothers become entangled in a scheme that turns out to be too good to be true. As they try to navigate their way through the dangerous world of the Russian mafia, family bonds begin to fray with life-altering consequences.",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Thriller"
+   ]
+  }
+ },
  "parallel-tales|": {
   "at": "2026-11-11",
   "q": "Parallel Tales",
@@ -6240,9 +6259,9 @@
   }
  },
  "wild-horse-nine|": {
-  "at": "2026-12-20",
+  "at": "2026-12-22",
   "q": "Wild Horse Nine",
-  "sig": "||tt15799564|",
+  "sig": "|||",
   "data": {
    "tmdbId": 891621,
    "title": "Wild Horse Nine",
