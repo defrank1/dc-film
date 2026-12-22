@@ -1,48 +1,48 @@
 {
- "generatedAt": "2026-12-22T14:04:37.297Z",
+ "generatedAt": "2026-12-22T23:10:08.941Z",
  "venues": {
   "suns": {
    "status": "ok",
    "count": 8,
-   "lastSuccess": "2026-12-22T14:03:29.999Z",
-   "seconds": 0.3
-  },
-  "4eye": {
-   "status": "ok",
-   "count": 4,
-   "lastSuccess": "2026-12-22T14:03:30.199Z",
-   "seconds": 0.5
-  },
-  "loc": {
-   "status": "empty",
-   "count": 0,
-   "lastSuccess": "2026-12-22T14:03:30.204Z",
-   "seconds": 0.5,
-   "message": "no upcoming screenings listed"
+   "lastSuccess": "2026-12-22T23:09:06.952Z",
+   "seconds": 0.6
   },
   "miracle": {
    "status": "ok",
    "count": 6,
-   "lastSuccess": "2026-12-22T14:03:33.553Z",
-   "seconds": 3.9
+   "lastSuccess": "2026-12-22T23:09:08.683Z",
+   "seconds": 2.3
+  },
+  "loc": {
+   "status": "empty",
+   "count": 0,
+   "lastSuccess": "2026-12-22T23:09:11.122Z",
+   "seconds": 4.7,
+   "message": "no upcoming screenings listed"
   },
   "afi": {
    "status": "ok",
-   "count": 327,
-   "lastSuccess": "2026-12-22T14:03:40.113Z",
-   "seconds": 10.6
+   "count": 319,
+   "lastSuccess": "2026-12-22T23:09:11.578Z",
+   "seconds": 5.3
   },
   "angelika": {
    "status": "ok",
-   "count": 183,
-   "lastSuccess": "2026-12-22T14:03:43.191Z",
-   "seconds": 13.5
+   "count": 175,
+   "lastSuccess": "2026-12-22T23:09:15.949Z",
+   "seconds": 9.6
   },
   "landmark": {
    "status": "ok",
-   "count": 76,
-   "lastSuccess": "2026-12-22T14:03:53.432Z",
-   "seconds": 23.7
+   "count": 208,
+   "lastSuccess": "2026-12-22T23:09:38.478Z",
+   "seconds": 32
+  },
+  "avalon": {
+   "status": "ok",
+   "count": 44,
+   "lastSuccess": "2026-12-22T23:09:38.865Z",
+   "seconds": 32.5
   },
   "nga": {
    "status": "blocked",
@@ -50,11 +50,12 @@
    "lastSuccess": "2026-12-06T20:33:28.479Z",
    "message": "nga.gov kept showing its browser check instead of the calendar"
   },
-  "avalon": {
-   "status": "ok",
-   "count": 79,
-   "lastSuccess": "2026-12-22T14:04:37.055Z",
-   "seconds": 67.4
+  "4eye": {
+   "status": "error",
+   "count": 4,
+   "lastSuccess": "2026-12-22T14:03:30.199Z",
+   "message": "timeout of 30000ms exceeded",
+   "keptStale": true
   }
  }
 }

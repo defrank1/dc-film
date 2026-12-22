@@ -542,6 +542,24 @@
    ]
   }
  },
+ "bitter-christmas|2026": {
+  "at": "2026-12-22",
+  "q": "Bitter Christmas",
+  "sig": "2026|||",
+  "data": {
+   "tmdbId": 1088548,
+   "title": "Bitter Christmas",
+   "year": 2026,
+   "poster": "https://image.tmdb.org/t/p/w342/kiPGcHX0YT49nrab76G0bqw3gHW.jpg",
+   "director": "Pedro Almodóvar",
+   "runtime": 111,
+   "overview": "During a long December holiday weekend, a woman, whose mother has recently died, throws herself into work as a form of escape. Her relentless pace is interrupted when a panic attack forces her to take a break.",
+   "genres": [
+    "Drama",
+    "Comedy"
+   ]
+  }
+ },
  "black-christmas|1974": {
   "at": "2026-11-28",
   "q": "Black Christmas",
@@ -1257,7 +1275,7 @@
  "debut|": {
   "at": "2026-12-22",
   "q": "The Debut",
-  "sig": "|Jesse Eisenberg|tt34718200|",
+  "sig": "|Jesse Eisenberg||",
   "data": {
    "tmdbId": 1391239,
    "title": "The Debut",
@@ -2948,6 +2966,25 @@
    ]
   }
  },
+ "jumanji-open-world|": {
+  "at": "2026-12-22",
+  "q": "Jumanji: Open World",
+  "sig": "|||",
+  "data": {
+   "tmdbId": 1260649,
+   "title": "Jumanji: Open World",
+   "year": 2026,
+   "poster": "https://image.tmdb.org/t/p/w342/qGFuvcXqQdXS5ZNblDlVTOmK6mq.jpg",
+   "director": "Jake Kasdan",
+   "runtime": 121,
+   "overview": "Our heroes have escaped the ever-changing jungles of Jumanji before, but this time, the game comes home—as Jumanji breaks free of its console, unleashing its chaos into our world.",
+   "genres": [
+    "Adventure",
+    "Comedy",
+    "Fantasy"
+   ]
+  }
+ },
  "ken-russells-the-devils|1971": {
   "at": "2026-12-18",
   "q": "Ken Russell's the Devils",
@@ -3967,6 +4004,23 @@
   "at": "2026-12-20",
   "q": "Once Upon a Nutcracker",
   "sig": "|||",
+  "data": {
+   "tmdbId": 1567522,
+   "title": "Once Upon A Nutcracker",
+   "year": 2025,
+   "poster": "https://image.tmdb.org/t/p/w342/7etn2Z6B6ADjOcmVZEYUFc6kEgd.jpg",
+   "director": "Anne Sundberg",
+   "runtime": 80,
+   "overview": "Ballet dancers adapt a holiday favorite during COVID lockdowns, motivated by determination to keep performing through challenging times.",
+   "genres": [
+    "Documentary"
+   ]
+  }
+ },
+ "once-upon-a-nutcracker|2025": {
+  "at": "2026-12-22",
+  "q": "Once Upon A Nutcracker",
+  "sig": "2025|||",
   "data": {
    "tmdbId": 1567522,
    "title": "Once Upon A Nutcracker",
