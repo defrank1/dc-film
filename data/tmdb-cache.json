@@ -524,6 +524,24 @@
   "sig": "|||",
   "data": null
  },
+ "bitter-christmas|": {
+  "at": "2026-12-22",
+  "q": "Bitter Christmas",
+  "sig": "|||",
+  "data": {
+   "tmdbId": 1088548,
+   "title": "Bitter Christmas",
+   "year": 2026,
+   "poster": "https://image.tmdb.org/t/p/w342/kiPGcHX0YT49nrab76G0bqw3gHW.jpg",
+   "director": "Pedro Almodóvar",
+   "runtime": 111,
+   "overview": "During a long December holiday weekend, a woman, whose mother has recently died, throws herself into work as a form of escape. Her relentless pace is interrupted when a panic attack forces her to take a break.",
+   "genres": [
+    "Drama",
+    "Comedy"
+   ]
+  }
+ },
  "black-christmas|1974": {
   "at": "2026-11-28",
   "q": "Black Christmas",
@@ -1237,9 +1255,9 @@
   "data": null
  },
  "debut|": {
-  "at": "2026-12-15",
+  "at": "2026-12-22",
   "q": "The Debut",
-  "sig": "||tt34718200|",
+  "sig": "|Jesse Eisenberg|tt34718200|",
   "data": {
    "tmdbId": 1391239,
    "title": "The Debut",
@@ -1366,7 +1384,7 @@
   }
  },
  "dune-part-three-digital|2026": {
-  "at": "2026-12-17",
+  "at": "2026-12-22",
   "q": "DUNE: PART THREE (Digital)",
   "sig": "2026|Denis Villeneuve||",
   "data": null

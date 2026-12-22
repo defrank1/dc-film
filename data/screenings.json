@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-21T15:26:03.094Z",
+ "lastUpdated": "2026-12-22T00:38:21.375Z",
  "films": {
   "all-of-a-sudden-2026": {
    "title": "All of a Sudden",
@@ -85,6 +85,19 @@
    ],
    "tmdbId": 1050981
   },
+  "bitter-christmas-2026": {
+   "title": "Bitter Christmas",
+   "year": 2026,
+   "director": "Pedro Almodóvar",
+   "runtime": 111,
+   "poster": "https://image.tmdb.org/t/p/w342/kiPGcHX0YT49nrab76G0bqw3gHW.jpg",
+   "overview": "During a long December holiday weekend, a woman, whose mother has recently died, throws herself into work as a form of escape. Her relentless pace is interrupted when a panic attack forces her to take a break.",
+   "genres": [
+    "Drama",
+    "Comedy"
+   ],
+   "tmdbId": 1088548
+  },
   "blast-of-silence-1961": {
    "title": "Blast of Silence",
    "year": 1961,
@@ -100,41 +113,12 @@
    "tmdbId": 32008,
    "rep": true
   },
-  "cash-on-demand-1961": {
-   "title": "Cash on Demand",
-   "year": 1961,
-   "director": "Quentin Lawrence",
-   "runtime": 80,
-   "poster": "https://image.tmdb.org/t/p/w342/7LmxstUXIjILQjuWKhC3SSzp9Ni.jpg",
-   "overview": "A charming but ruthless criminal holds the family of a bank manager hostage as part of a cold-blooded plan to steal £90,000.",
-   "genres": [
-    "Crime",
-    "Drama",
-    "Thriller"
-   ],
-   "tmdbId": 37343,
-   "rep": true
-  },
   "christmas-carol-aka-scrooge-1951": {
    "title": "A Christmas Carol A.k.a. Scrooge",
    "year": 1951,
    "director": "Brian Desmond Hurst",
    "runtime": 86,
    "poster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100000412?referenceScheme=HeadOffice&allowPlaceHolder=true",
-   "rep": true
-  },
-  "christmas-in-connecticut-1945": {
-   "title": "Christmas in Connecticut",
-   "year": 1945,
-   "director": "Peter Godfrey",
-   "runtime": 102,
-   "poster": "https://image.tmdb.org/t/p/w342/oH1hM9wOZZflPZ5smKqWXvLXcyX.jpg",
-   "overview": "While recovering in a hospital, war hero Jefferson Jones grows familiar with the \"Diary of a Housewife\" column written by Elizabeth Lane. Jeff's nurse arranges with Elizabeth's publisher, Alexander Yardley, for Jeff to spend the holiday at Elizabeth's bucolic Connecticut farm with her husband and child. But the column is a sham, so Elizabeth and her editor, Dudley Beecham, in fear of losing their…",
-   "genres": [
-    "Comedy",
-    "Romance"
-   ],
-   "tmdbId": 13669,
    "rep": true
   },
   "chronovisor-2026": {
@@ -477,20 +461,6 @@
     "Romance"
    ],
    "tmdbId": 950028
-  },
-  "iron-boy-2026": {
-   "title": "Iron Boy",
-   "year": 2026,
-   "director": "Louis Clichy",
-   "runtime": 90,
-   "poster": "https://image.tmdb.org/t/p/w342/ltn7a7pfb7bXTEg1YEwVeAHs9GY.jpg",
-   "overview": "In rural France, 10-year-old Christophe tries to live up to his rigid and distant father on the family farm. But the young boy starts to lean over and collapse without warning — on the tractor, at school, at dinner... A doctor finds the solution: Christophe must wear an iron corset to keep himself upright. Forced to reinvent his life away from the farm, Christophe discovers a new passion for…",
-   "genres": [
-    "Animation",
-    "Drama",
-    "Family"
-   ],
-   "tmdbId": 947493
   },
   "is-god-is-2026": {
    "title": "Is God Is",
@@ -1017,377 +987,6 @@
  },
  "screenings": [
   {
-   "film": "wild-horse-nine-2026",
-   "title": "Wild Horse Nine",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2026-12-21",
-   "time": "11:00",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=675465~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/wild-horse-nine"
-  },
-  {
-   "film": "elsinore-2026",
-   "title": "Elsinore",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2026-12-21",
-   "time": "11:15",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=675408~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/elsinore"
-  },
-  {
-   "film": "its-a-wonderful-life-1946",
-   "title": "It's a Wonderful Life",
-   "venueId": "afi",
-   "venue": "AFI Silver Theatre",
-   "date": "2026-12-21",
-   "time": "11:30",
-   "ticketLink": "https://silver.afi.com/movies/detail/0100000413",
-   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100000413?referenceScheme=HeadOffice&allowPlaceHolder=true",
-   "note": "4K Restoration | $5 tickets for children 12 and under"
-  },
-  {
-   "film": "muppet-christmas-carol-1992",
-   "title": "The Muppet Christmas Carol",
-   "venueId": "afi",
-   "venue": "AFI Silver Theatre",
-   "date": "2026-12-21",
-   "time": "11:45",
-   "ticketLink": "https://silver.afi.com/movies/detail/0100000414",
-   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100000414?referenceScheme=HeadOffice&allowPlaceHolder=true",
-   "note": "Restored Director’s Cut | $5 tickets for children 12 and under"
-  },
-  {
-   "film": "dune-part-three-digital-2026",
-   "title": "DUNE: PART THREE (Digital)",
-   "venueId": "afi",
-   "venue": "AFI Silver Theatre",
-   "date": "2026-12-21",
-   "time": "12:15",
-   "ticketLink": "https://silver.afi.com/movies/detail/0100005835"
-  },
-  {
-   "film": "club-kid-2026",
-   "title": "Club Kid",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-21",
-   "time": "12:20",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "la-bola-negra-2026",
-   "title": "La Bola Negra",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-21",
-   "time": "12:30",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "avengers-doomsday-2026",
-   "title": "Avengers: Doomsday",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-21",
-   "time": "12:40",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "dune-part-three-2026",
-   "title": "Dune: Part Three",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-21",
-   "time": "12:50",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "christmas-in-connecticut-1945",
-   "title": "Christmas in Connecticut",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
-   "date": "2026-12-21",
-   "time": "13:00",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/christmas-in-connecticut-1945",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/1529-oj.jpg",
-   "series": "Classics in Black & White",
-   "note": "Classics in Black & White"
-  },
-  {
-   "film": "wild-horse-nine-2026",
-   "title": "Wild Horse Nine",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-21",
-   "time": "13:00",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "avengers-doomsday-2026",
-   "title": "Avengers: Doomsday",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
-   "date": "2026-12-21",
-   "time": "13:30",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/avengers-doomsday",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
-  },
-  {
-   "film": "wild-horse-nine-2026",
-   "title": "Wild Horse Nine",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2026-12-21",
-   "time": "13:35",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=675478~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/wild-horse-nine"
-  },
-  {
-   "film": "avengers-doomsday-2026",
-   "title": "Avengers: Doomsday",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-21",
-   "time": "13:40",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "dune-part-three-2026",
-   "title": "Dune: Part Three",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
-   "date": "2026-12-21",
-   "time": "13:40",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/dune-part-three",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/27754-oj.jpg"
-  },
-  {
-   "film": "rex-a-dinosaurs-story-mickeys-christmas-carol-1993",
-   "title": "Rex: A Dinosaur's Story + Mickey's Christmas Carol",
-   "venueId": "afi",
-   "venue": "AFI Silver Theatre",
-   "date": "2026-12-21",
-   "time": "13:45",
-   "ticketLink": "https://silver.afi.com/movies/detail/0100005826",
-   "note": "$5 tickets for children 12 and under"
-  },
-  {
-   "film": "elsinore-2026",
-   "title": "Elsinore",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2026-12-21",
-   "time": "14:00",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=675415~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/elsinore"
-  },
-  {
-   "film": "all-of-a-sudden-2026",
-   "title": "All of a Sudden",
-   "venueId": "afi",
-   "venue": "AFI Silver Theatre",
-   "date": "2026-12-21",
-   "time": "14:15",
-   "ticketLink": "https://silver.afi.com/movies/detail/0100005786",
-   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005786?referenceScheme=HeadOffice&allowPlaceHolder=true"
-  },
-  {
-   "film": "avengers-doomsday-2026",
-   "title": "Avengers: Doomsday",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-21",
-   "time": "14:55",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "avengers-doomsday-2026",
-   "title": "Avengers: Doomsday",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-21",
-   "time": "15:25",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "further-mis-adventures-of-cliff-booth-2026",
-   "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-21",
-   "time": "15:40",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "avengers-doomsday-2026",
-   "title": "Avengers: Doomsday",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
-   "date": "2026-12-21",
-   "time": "15:45",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/avengers-doomsday",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
-  },
-  {
-   "film": "dune-part-three-2026",
-   "title": "Dune: Part Three",
-   "venueId": "afi",
-   "venue": "AFI Silver Theatre",
-   "date": "2026-12-21",
-   "time": "15:45",
-   "ticketLink": "https://silver.afi.com/movies/detail/0100005655",
-   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005655?referenceScheme=HeadOffice&allowPlaceHolder=true",
-   "note": "70mm"
-  },
-  {
-   "film": "avengers-doomsday-2026",
-   "title": "Avengers: Doomsday",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-21",
-   "time": "15:50",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "dune-part-three-2026",
-   "title": "Dune: Part Three",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-21",
-   "time": "16:00",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "polar-express-2004",
-   "title": "The Polar Express",
-   "venueId": "4eye",
-   "venue": "4EYE Film Center",
-   "date": "2026-12-21",
-   "time": "16:00",
-   "ticketLink": "https://4eyefilmcenter.org/events/the-polar-express/",
-   "venuePoster": "https://4eyefilmcenter.org/wp-content/uploads/event-posters/9d9fbab2d32b6c6cad503ab7bc46583b-large.jpg"
-  },
-  {
-   "film": "wild-horse-nine-2026",
-   "title": "Wild Horse Nine",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2026-12-21",
-   "time": "16:15",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=675479~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/wild-horse-nine"
-  },
-  {
-   "film": "cash-on-demand-1961",
-   "title": "Cash on Demand",
-   "venueId": "afi",
-   "venue": "AFI Silver Theatre",
-   "date": "2026-12-21",
-   "time": "16:30",
-   "ticketLink": "https://silver.afi.com/movies/detail/0100003258",
-   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100003258?referenceScheme=HeadOffice&allowPlaceHolder=true",
-   "note": "65th Anniversary"
-  },
-  {
-   "film": "elsinore-2026",
-   "title": "Elsinore",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2026-12-21",
-   "time": "16:45",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=675431~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/elsinore"
-  },
-  {
-   "film": "avengers-doomsday-2026",
-   "title": "Avengers: Doomsday",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-21",
-   "time": "16:50",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "dune-part-three-2026",
-   "title": "Dune: Part Three",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
-   "date": "2026-12-21",
-   "time": "16:50",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/dune-part-three",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/27754-oj.jpg",
-   "note": "Open Captions"
-  },
-  {
-   "film": "avengers-doomsday-2026",
-   "title": "Avengers: Doomsday",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
-   "date": "2026-12-21",
-   "time": "17:00",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/avengers-doomsday",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
-  },
-  {
-   "film": "avengers-doomsday-2026",
-   "title": "Avengers: Doomsday",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-21",
-   "time": "18:00",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "iron-boy-2026",
-   "title": "Iron Boy",
-   "venueId": "afi",
-   "venue": "AFI Silver Theatre",
-   "date": "2026-12-21",
-   "time": "18:15",
-   "ticketLink": "https://silver.afi.com/movies/detail/0100005791",
-   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005791?referenceScheme=HeadOffice&allowPlaceHolder=true",
-   "note": "Special Presentation"
-  },
-  {
-   "film": "avengers-doomsday-2026",
-   "title": "Avengers: Doomsday",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-21",
-   "time": "18:30",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "die-hard-1988",
-   "title": "Die Hard",
-   "venueId": "afi",
-   "venue": "AFI Silver Theatre",
-   "date": "2026-12-21",
-   "time": "18:30",
-   "ticketLink": "https://silver.afi.com/movies/detail/0100000082",
-   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100000082?referenceScheme=HeadOffice&allowPlaceHolder=true"
-  },
-  {
-   "film": "dune-part-three-2026",
-   "title": "Dune: Part Three",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-21",
-   "time": "18:40",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "avengers-doomsday-2026",
-   "title": "Avengers: Doomsday",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-21",
-   "time": "19:00",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
    "film": "home-alone-1990",
    "title": "Home Alone",
    "venueId": "miracle",
@@ -1416,18 +1015,6 @@
    "time": "19:00",
    "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=675477~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
    "infoLink": "https://www.theavalon.org/films/wild-horse-nine"
-  },
-  {
-   "film": "christmas-in-connecticut-1945",
-   "title": "Christmas in Connecticut",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
-   "date": "2026-12-21",
-   "time": "19:10",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/christmas-in-connecticut-1945",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/1529-oj.jpg",
-   "series": "Classics in Black & White",
-   "note": "Classics in Black & White"
   },
   {
    "film": "dune-part-three-2026",
@@ -2862,14 +2449,14 @@
    "infoLink": "https://www.theavalon.org/films/elsinore"
   },
   {
-   "film": "avengers-doomsday-2026",
-   "title": "Avengers: Doomsday",
+   "film": "debut-2026",
+   "title": "The Debut",
    "venueId": "angelika",
    "venue": "Angelika Pop-Up at Union Market",
    "date": "2026-12-24",
-   "time": "14:30",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/avengers-doomsday",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
+   "time": "14:00",
+   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/the-debut",
+   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/30806-oj.jpg"
   },
   {
    "film": "all-of-a-sudden-2026",
@@ -2961,6 +2548,16 @@
    "infoLink": "https://www.theavalon.org/films/wild-horse-nine"
   },
   {
+   "film": "debut-2026",
+   "title": "The Debut",
+   "venueId": "angelika",
+   "venue": "Angelika Pop-Up at Union Market",
+   "date": "2026-12-24",
+   "time": "16:35",
+   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/the-debut",
+   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/30806-oj.jpg"
+  },
+  {
    "film": "elsinore-2026",
    "title": "Elsinore",
    "venueId": "avalon",
@@ -2978,16 +2575,6 @@
    "date": "2026-12-24",
    "time": "16:50",
    "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "avengers-doomsday-2026",
-   "title": "Avengers: Doomsday",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
-   "date": "2026-12-24",
-   "time": "18:00",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/avengers-doomsday",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
   },
   {
    "film": "die-hard-1988",
@@ -3016,6 +2603,16 @@
    "date": "2026-12-24",
    "time": "19:00",
    "ticketLink": "https://www.landmarktheatres.com/showtimes/"
+  },
+  {
+   "film": "debut-2026",
+   "title": "The Debut",
+   "venueId": "angelika",
+   "venue": "Angelika Pop-Up at Union Market",
+   "date": "2026-12-24",
+   "time": "19:00",
+   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/the-debut",
+   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/30806-oj.jpg"
   },
   {
    "film": "wild-horse-nine-2026",
@@ -3128,6 +2725,16 @@
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/27754-oj.jpg"
   },
   {
+   "film": "debut-2026",
+   "title": "The Debut",
+   "venueId": "angelika",
+   "venue": "Angelika Pop-Up at Union Market",
+   "date": "2026-12-25",
+   "time": "10:30",
+   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/the-debut",
+   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/30806-oj.jpg"
+  },
+  {
    "film": "elsinore-2026",
    "title": "Elsinore",
    "venueId": "afi",
@@ -3182,7 +2789,7 @@
    "venueId": "angelika",
    "venue": "Angelika Pop-Up at Union Market",
    "date": "2026-12-25",
-   "time": "13:00",
+   "time": "13:15",
    "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/dune-part-three",
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/27754-oj.jpg"
   },
@@ -3195,6 +2802,16 @@
    "time": "13:15",
    "ticketLink": "https://silver.afi.com/movies/detail/0100005834",
    "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005834?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "debut-2026",
+   "title": "The Debut",
+   "venueId": "angelika",
+   "venue": "Angelika Pop-Up at Union Market",
+   "date": "2026-12-25",
+   "time": "13:20",
+   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/the-debut",
+   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/30806-oj.jpg"
   },
   {
    "film": "avengers-doomsday-2026",
@@ -3274,6 +2891,16 @@
    "ticketLink": "https://www.landmarktheatres.com/showtimes/"
   },
   {
+   "film": "debut-2026",
+   "title": "The Debut",
+   "venueId": "angelika",
+   "venue": "Angelika Pop-Up at Union Market",
+   "date": "2026-12-25",
+   "time": "16:00",
+   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/the-debut",
+   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/30806-oj.jpg"
+  },
+  {
    "film": "dune-part-three-2026",
    "title": "Dune: Part Three",
    "venueId": "angelika",
@@ -3341,6 +2968,16 @@
    "date": "2026-12-25",
    "time": "18:30",
    "ticketLink": "https://silver.afi.com/movies/detail/0100005835"
+  },
+  {
+   "film": "debut-2026",
+   "title": "The Debut",
+   "venueId": "angelika",
+   "venue": "Angelika Pop-Up at Union Market",
+   "date": "2026-12-25",
+   "time": "18:30",
+   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/the-debut",
+   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/30806-oj.jpg"
   },
   {
    "film": "avengers-doomsday-2026",
@@ -3420,6 +3057,16 @@
    "ticketLink": "https://silver.afi.com/movies/detail/0100005835"
   },
   {
+   "film": "debut-2026",
+   "title": "The Debut",
+   "venueId": "angelika",
+   "venue": "Angelika Pop-Up at Union Market",
+   "date": "2026-12-25",
+   "time": "21:00",
+   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/the-debut",
+   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/30806-oj.jpg"
+  },
+  {
    "film": "werwulf-2026",
    "title": "Werwulf",
    "venueId": "afi",
@@ -3430,24 +3077,24 @@
    "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005834?referenceScheme=HeadOffice&allowPlaceHolder=true"
   },
   {
-   "film": "avengers-doomsday-2026",
-   "title": "Avengers: Doomsday",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
-   "date": "2026-12-26",
-   "time": "10:00",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/avengers-doomsday",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
-  },
-  {
    "film": "dune-part-three-2026",
    "title": "Dune: Part Three",
    "venueId": "angelika",
    "venue": "Angelika Pop-Up at Union Market",
    "date": "2026-12-26",
-   "time": "10:15",
+   "time": "10:00",
    "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/dune-part-three",
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/27754-oj.jpg"
+  },
+  {
+   "film": "avengers-doomsday-2026",
+   "title": "Avengers: Doomsday",
+   "venueId": "angelika",
+   "venue": "Angelika Pop-Up at Union Market",
+   "date": "2026-12-26",
+   "time": "10:10",
+   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/avengers-doomsday",
+   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
   },
   {
    "film": "hundreds-of-beavers-2024",
@@ -3458,6 +3105,16 @@
    "time": "10:15",
    "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=671947~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
    "infoLink": "https://www.theavalon.org/films/hundreds-of-beavers"
+  },
+  {
+   "film": "debut-2026",
+   "title": "The Debut",
+   "venueId": "angelika",
+   "venue": "Angelika Pop-Up at Union Market",
+   "date": "2026-12-26",
+   "time": "10:30",
+   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/the-debut",
+   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/30806-oj.jpg"
   },
   {
    "film": "dune-part-three-2026",
@@ -3537,6 +3194,26 @@
    "time": "13:00",
    "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/dune-part-three",
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/27754-oj.jpg"
+  },
+  {
+   "film": "polar-express-2004",
+   "title": "The Polar Express",
+   "venueId": "4eye",
+   "venue": "4EYE Film Center",
+   "date": "2026-12-26",
+   "time": "13:00",
+   "ticketLink": "https://patron.4eyefilmcenter.org/ticketing/4eye/33302623-3443-4cc8-b4a2-d84b795bfb81",
+   "venuePoster": "https://4eyefilmcenter.org/wp-content/uploads/event-posters/9d9fbab2d32b6c6cad503ab7bc46583b-large.jpg"
+  },
+  {
+   "film": "debut-2026",
+   "title": "The Debut",
+   "venueId": "angelika",
+   "venue": "Angelika Pop-Up at Union Market",
+   "date": "2026-12-26",
+   "time": "13:15",
+   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/the-debut",
+   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/30806-oj.jpg"
   },
   {
    "film": "avengers-doomsday-2026",
@@ -3638,6 +3315,16 @@
    "venuePoster": "https://4eyefilmcenter.org/wp-content/uploads/event-posters/d6b3bf38bbe2d2d455f36b6f8da2a5e5-large.jpg"
   },
   {
+   "film": "debut-2026",
+   "title": "The Debut",
+   "venueId": "angelika",
+   "venue": "Angelika Pop-Up at Union Market",
+   "date": "2026-12-26",
+   "time": "16:00",
+   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/the-debut",
+   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/30806-oj.jpg"
+  },
+  {
    "film": "werwulf-2026",
    "title": "Werwulf",
    "venueId": "afi",
@@ -3727,6 +3414,16 @@
    "time": "18:00",
    "ticketLink": "https://sunscinema.com/purchase/444228/",
    "infoLink": "https://sunscinema.com/movies/fanny-and-alexander-theatrical-version/"
+  },
+  {
+   "film": "debut-2026",
+   "title": "The Debut",
+   "venueId": "angelika",
+   "venue": "Angelika Pop-Up at Union Market",
+   "date": "2026-12-26",
+   "time": "18:30",
+   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/the-debut",
+   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/30806-oj.jpg"
   },
   {
    "film": "werwulf-2026",
@@ -3838,6 +3535,16 @@
    "note": "70mm"
   },
   {
+   "film": "debut-2026",
+   "title": "The Debut",
+   "venueId": "angelika",
+   "venue": "Angelika Pop-Up at Union Market",
+   "date": "2026-12-26",
+   "time": "21:00",
+   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/the-debut",
+   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/30806-oj.jpg"
+  },
+  {
    "film": "werwulf-2026",
    "title": "Werwulf",
    "venueId": "afi",
@@ -3864,7 +3571,7 @@
    "venueId": "angelika",
    "venue": "Angelika Pop-Up at Union Market",
    "date": "2026-12-27",
-   "time": "10:00",
+   "time": "10:10",
    "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/avengers-doomsday",
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
   },
@@ -3877,6 +3584,16 @@
    "time": "10:15",
    "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/dune-part-three",
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/27754-oj.jpg"
+  },
+  {
+   "film": "debut-2026",
+   "title": "The Debut",
+   "venueId": "angelika",
+   "venue": "Angelika Pop-Up at Union Market",
+   "date": "2026-12-27",
+   "time": "10:45",
+   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/the-debut",
+   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/30806-oj.jpg"
   },
   {
    "film": "tender-loving-care-2026",
@@ -3932,7 +3649,7 @@
    "venueId": "angelika",
    "venue": "Angelika Pop-Up at Union Market",
    "date": "2026-12-27",
-   "time": "13:00",
+   "time": "13:10",
    "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/dune-part-three",
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/27754-oj.jpg"
   },
@@ -3946,6 +3663,16 @@
    "ticketLink": "https://silver.afi.com/movies/detail/0100005655",
    "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005655?referenceScheme=HeadOffice&allowPlaceHolder=true",
    "note": "70mm"
+  },
+  {
+   "film": "debut-2026",
+   "title": "The Debut",
+   "venueId": "angelika",
+   "venue": "Angelika Pop-Up at Union Market",
+   "date": "2026-12-27",
+   "time": "13:25",
+   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/the-debut",
+   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/30806-oj.jpg"
   },
   {
    "film": "avengers-doomsday-2026",
@@ -3967,6 +3694,16 @@
    "time": "13:30",
    "ticketLink": "https://silver.afi.com/movies/detail/0100005834",
    "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005834?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "bitter-christmas-2026",
+   "title": "Bitter Christmas",
+   "venueId": "4eye",
+   "venue": "4EYE Film Center",
+   "date": "2026-12-27",
+   "time": "14:00",
+   "ticketLink": "https://4eyefilmcenter.org/events/bitter-christmas/",
+   "venuePoster": "https://4eyefilmcenter.org/wp-content/uploads/event-posters/9d4f3ee7f4545f530391496d91a7da28-large.jpg"
   },
   {
    "film": "tender-loving-care-2026",
@@ -4015,6 +3752,16 @@
    "date": "2026-12-27",
    "time": "16:00",
    "ticketLink": "https://www.landmarktheatres.com/showtimes/"
+  },
+  {
+   "film": "debut-2026",
+   "title": "The Debut",
+   "venueId": "angelika",
+   "venue": "Angelika Pop-Up at Union Market",
+   "date": "2026-12-27",
+   "time": "16:00",
+   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/the-debut",
+   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/30806-oj.jpg"
   },
   {
    "film": "werwulf-2026",
@@ -4097,6 +3844,16 @@
    "ticketLink": "https://sunscinema.com/purchase/444221/",
    "infoLink": "https://sunscinema.com/movies/notes-on-displacement/",
    "venuePoster": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/197/2026/11/27125624/is08pNU4I1T3CdbMi1qYu07lVNa-scaled.jpg"
+  },
+  {
+   "film": "debut-2026",
+   "title": "The Debut",
+   "venueId": "angelika",
+   "venue": "Angelika Pop-Up at Union Market",
+   "date": "2026-12-27",
+   "time": "18:30",
+   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/the-debut",
+   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/30806-oj.jpg"
   },
   {
    "film": "werwulf-2026",
@@ -4195,9 +3952,19 @@
    "venueId": "angelika",
    "venue": "Angelika Pop-Up at Union Market",
    "date": "2026-12-27",
-   "time": "20:30",
+   "time": "20:15",
    "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/avengers-doomsday",
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
+  },
+  {
+   "film": "debut-2026",
+   "title": "The Debut",
+   "venueId": "angelika",
+   "venue": "Angelika Pop-Up at Union Market",
+   "date": "2026-12-27",
+   "time": "21:00",
+   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/the-debut",
+   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/30806-oj.jpg"
   },
   {
    "film": "werwulf-2026",
@@ -4210,16 +3977,6 @@
    "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005834?referenceScheme=HeadOffice&allowPlaceHolder=true"
   },
   {
-   "film": "avengers-doomsday-2026",
-   "title": "Avengers: Doomsday",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
-   "date": "2026-12-28",
-   "time": "10:00",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/avengers-doomsday",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
-  },
-  {
    "film": "dune-part-three-2026",
    "title": "Dune: Part Three",
    "venueId": "angelika",
@@ -4228,6 +3985,26 @@
    "time": "10:15",
    "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/dune-part-three",
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/27754-oj.jpg"
+  },
+  {
+   "film": "avengers-doomsday-2026",
+   "title": "Avengers: Doomsday",
+   "venueId": "angelika",
+   "venue": "Angelika Pop-Up at Union Market",
+   "date": "2026-12-28",
+   "time": "10:30",
+   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/avengers-doomsday",
+   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
+  },
+  {
+   "film": "debut-2026",
+   "title": "The Debut",
+   "venueId": "angelika",
+   "venue": "Angelika Pop-Up at Union Market",
+   "date": "2026-12-28",
+   "time": "10:45",
+   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/the-debut",
+   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/30806-oj.jpg"
   },
   {
    "film": "werwulf-2026",
@@ -4284,10 +4061,20 @@
    "venueId": "angelika",
    "venue": "Angelika Pop-Up at Union Market",
    "date": "2026-12-28",
-   "time": "13:00",
+   "time": "13:10",
    "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/dune-part-three",
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/27754-oj.jpg",
    "note": "Open Captions"
+  },
+  {
+   "film": "debut-2026",
+   "title": "The Debut",
+   "venueId": "angelika",
+   "venue": "Angelika Pop-Up at Union Market",
+   "date": "2026-12-28",
+   "time": "13:25",
+   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/the-debut",
+   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/30806-oj.jpg"
   },
   {
    "film": "avengers-doomsday-2026",
@@ -4295,7 +4082,7 @@
    "venueId": "angelika",
    "venue": "Angelika Pop-Up at Union Market",
    "date": "2026-12-28",
-   "time": "13:30",
+   "time": "13:45",
    "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/avengers-doomsday",
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
   },
@@ -4349,6 +4136,16 @@
    "ticketLink": "https://silver.afi.com/movies/detail/0100005655",
    "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005655?referenceScheme=HeadOffice&allowPlaceHolder=true",
    "note": "70mm"
+  },
+  {
+   "film": "debut-2026",
+   "title": "The Debut",
+   "venueId": "angelika",
+   "venue": "Angelika Pop-Up at Union Market",
+   "date": "2026-12-28",
+   "time": "16:00",
+   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/the-debut",
+   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/30806-oj.jpg"
   },
   {
    "film": "werwulf-2026",
@@ -4409,6 +4206,16 @@
    "time": "18:00",
    "ticketLink": "https://silver.afi.com/movies/detail/0100005837",
    "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005837?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "debut-2026",
+   "title": "The Debut",
+   "venueId": "angelika",
+   "venue": "Angelika Pop-Up at Union Market",
+   "date": "2026-12-28",
+   "time": "18:30",
+   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/the-debut",
+   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/30806-oj.jpg"
   },
   {
    "film": "werwulf-2026",
@@ -4477,9 +4284,19 @@
    "venueId": "angelika",
    "venue": "Angelika Pop-Up at Union Market",
    "date": "2026-12-28",
-   "time": "20:30",
+   "time": "20:15",
    "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/avengers-doomsday",
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
+  },
+  {
+   "film": "debut-2026",
+   "title": "The Debut",
+   "venueId": "angelika",
+   "venue": "Angelika Pop-Up at Union Market",
+   "date": "2026-12-28",
+   "time": "21:00",
+   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/the-debut",
+   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/30806-oj.jpg"
   },
   {
    "film": "werwulf-2026",
@@ -4492,16 +4309,6 @@
    "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005834?referenceScheme=HeadOffice&allowPlaceHolder=true"
   },
   {
-   "film": "avengers-doomsday-2026",
-   "title": "Avengers: Doomsday",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
-   "date": "2026-12-29",
-   "time": "10:00",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/avengers-doomsday",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
-  },
-  {
    "film": "dune-part-three-2026",
    "title": "Dune: Part Three",
    "venueId": "angelika",
@@ -4510,6 +4317,26 @@
    "time": "10:15",
    "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/dune-part-three",
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/27754-oj.jpg"
+  },
+  {
+   "film": "avengers-doomsday-2026",
+   "title": "Avengers: Doomsday",
+   "venueId": "angelika",
+   "venue": "Angelika Pop-Up at Union Market",
+   "date": "2026-12-29",
+   "time": "10:30",
+   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/avengers-doomsday",
+   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
+  },
+  {
+   "film": "debut-2026",
+   "title": "The Debut",
+   "venueId": "angelika",
+   "venue": "Angelika Pop-Up at Union Market",
+   "date": "2026-12-29",
+   "time": "10:45",
+   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/the-debut",
+   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/30806-oj.jpg"
   },
   {
    "film": "werwulf-2026",
@@ -4566,9 +4393,19 @@
    "venueId": "angelika",
    "venue": "Angelika Pop-Up at Union Market",
    "date": "2026-12-29",
-   "time": "13:00",
+   "time": "13:10",
    "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/dune-part-three",
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/27754-oj.jpg"
+  },
+  {
+   "film": "debut-2026",
+   "title": "The Debut",
+   "venueId": "angelika",
+   "venue": "Angelika Pop-Up at Union Market",
+   "date": "2026-12-29",
+   "time": "13:25",
+   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/the-debut",
+   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/30806-oj.jpg"
   },
   {
    "film": "avengers-doomsday-2026",
@@ -4576,7 +4413,7 @@
    "venueId": "angelika",
    "venue": "Angelika Pop-Up at Union Market",
    "date": "2026-12-29",
-   "time": "13:30",
+   "time": "13:45",
    "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/avengers-doomsday",
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
   },
@@ -4630,6 +4467,16 @@
    "ticketLink": "https://silver.afi.com/movies/detail/0100005655",
    "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005655?referenceScheme=HeadOffice&allowPlaceHolder=true",
    "note": "70mm"
+  },
+  {
+   "film": "debut-2026",
+   "title": "The Debut",
+   "venueId": "angelika",
+   "venue": "Angelika Pop-Up at Union Market",
+   "date": "2026-12-29",
+   "time": "16:00",
+   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/the-debut",
+   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/30806-oj.jpg"
   },
   {
    "film": "werwulf-2026",
@@ -4691,6 +4538,16 @@
    "time": "18:00",
    "ticketLink": "https://silver.afi.com/movies/detail/0100005837",
    "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005837?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "debut-2026",
+   "title": "The Debut",
+   "venueId": "angelika",
+   "venue": "Angelika Pop-Up at Union Market",
+   "date": "2026-12-29",
+   "time": "18:30",
+   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/the-debut",
+   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/30806-oj.jpg"
   },
   {
    "film": "werwulf-2026",
@@ -4770,9 +4627,19 @@
    "venueId": "angelika",
    "venue": "Angelika Pop-Up at Union Market",
    "date": "2026-12-29",
-   "time": "20:30",
+   "time": "20:15",
    "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/avengers-doomsday",
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
+  },
+  {
+   "film": "debut-2026",
+   "title": "The Debut",
+   "venueId": "angelika",
+   "venue": "Angelika Pop-Up at Union Market",
+   "date": "2026-12-29",
+   "time": "21:00",
+   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/the-debut",
+   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/30806-oj.jpg"
   },
   {
    "film": "werwulf-2026",
@@ -4796,16 +4663,6 @@
    "soldOut": true
   },
   {
-   "film": "avengers-doomsday-2026",
-   "title": "Avengers: Doomsday",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
-   "date": "2026-12-30",
-   "time": "10:00",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/avengers-doomsday",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
-  },
-  {
    "film": "dune-part-three-2026",
    "title": "Dune: Part Three",
    "venueId": "angelika",
@@ -4815,6 +4672,26 @@
    "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/dune-part-three",
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/27754-oj.jpg",
    "note": "Crybaby Matinee"
+  },
+  {
+   "film": "avengers-doomsday-2026",
+   "title": "Avengers: Doomsday",
+   "venueId": "angelika",
+   "venue": "Angelika Pop-Up at Union Market",
+   "date": "2026-12-30",
+   "time": "10:30",
+   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/avengers-doomsday",
+   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
+  },
+  {
+   "film": "debut-2026",
+   "title": "The Debut",
+   "venueId": "angelika",
+   "venue": "Angelika Pop-Up at Union Market",
+   "date": "2026-12-30",
+   "time": "10:45",
+   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/the-debut",
+   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/30806-oj.jpg"
   },
   {
    "film": "werwulf-2026",
@@ -4871,9 +4748,19 @@
    "venueId": "angelika",
    "venue": "Angelika Pop-Up at Union Market",
    "date": "2026-12-30",
-   "time": "13:00",
+   "time": "13:10",
    "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/dune-part-three",
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/27754-oj.jpg"
+  },
+  {
+   "film": "debut-2026",
+   "title": "The Debut",
+   "venueId": "angelika",
+   "venue": "Angelika Pop-Up at Union Market",
+   "date": "2026-12-30",
+   "time": "13:25",
+   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/the-debut",
+   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/30806-oj.jpg"
   },
   {
    "film": "avengers-doomsday-2026",
@@ -4881,7 +4768,7 @@
    "venueId": "angelika",
    "venue": "Angelika Pop-Up at Union Market",
    "date": "2026-12-30",
-   "time": "13:30",
+   "time": "13:45",
    "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/avengers-doomsday",
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg",
    "note": "Open Captions"
@@ -4936,6 +4823,16 @@
    "ticketLink": "https://silver.afi.com/movies/detail/0100005655",
    "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005655?referenceScheme=HeadOffice&allowPlaceHolder=true",
    "note": "70mm"
+  },
+  {
+   "film": "debut-2026",
+   "title": "The Debut",
+   "venueId": "angelika",
+   "venue": "Angelika Pop-Up at Union Market",
+   "date": "2026-12-30",
+   "time": "16:00",
+   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/the-debut",
+   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/30806-oj.jpg"
   },
   {
    "film": "werwulf-2026",
@@ -4996,6 +4893,16 @@
    "time": "18:00",
    "ticketLink": "https://silver.afi.com/movies/detail/0100005837",
    "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005837?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "debut-2026",
+   "title": "The Debut",
+   "venueId": "angelika",
+   "venue": "Angelika Pop-Up at Union Market",
+   "date": "2026-12-30",
+   "time": "18:30",
+   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/the-debut",
+   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/30806-oj.jpg"
   },
   {
    "film": "werwulf-2026",
@@ -5075,9 +4982,19 @@
    "venueId": "angelika",
    "venue": "Angelika Pop-Up at Union Market",
    "date": "2026-12-30",
-   "time": "20:30",
+   "time": "20:15",
    "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/avengers-doomsday",
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
+  },
+  {
+   "film": "debut-2026",
+   "title": "The Debut",
+   "venueId": "angelika",
+   "venue": "Angelika Pop-Up at Union Market",
+   "date": "2026-12-30",
+   "time": "21:00",
+   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/the-debut",
+   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/30806-oj.jpg"
   },
   {
    "film": "werwulf-2026",
@@ -5096,9 +5013,19 @@
    "venue": "Suns Cinema",
    "date": "2026-12-30",
    "time": "21:30",
-   "ticketLink": "https://sunscinema.com/purchase/444234/",
-   "infoLink": "https://sunscinema.com/movies/strange-days/",
-   "venuePoster": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/197/2024/11/25130557/rY5BrDRcYAKE0BYmmT66YG6Uy5Q.jpg"
+   "ticketLink": "https://sunscinema.com/movies/strange-days/",
+   "venuePoster": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/197/2024/11/25130557/rY5BrDRcYAKE0BYmmT66YG6Uy5Q.jpg",
+   "soldOut": true
+  },
+  {
+   "film": "dune-part-three-2026",
+   "title": "Dune: Part Three",
+   "venueId": "angelika",
+   "venue": "Angelika Pop-Up at Union Market",
+   "date": "2026-12-31",
+   "time": "10:15",
+   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/dune-part-three",
+   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/27754-oj.jpg"
   },
   {
    "film": "avengers-doomsday-2026",
@@ -5106,9 +5033,19 @@
    "venueId": "angelika",
    "venue": "Angelika Pop-Up at Union Market",
    "date": "2026-12-31",
-   "time": "10:00",
+   "time": "10:30",
    "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/avengers-doomsday",
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
+  },
+  {
+   "film": "debut-2026",
+   "title": "The Debut",
+   "venueId": "angelika",
+   "venue": "Angelika Pop-Up at Union Market",
+   "date": "2026-12-31",
+   "time": "10:45",
+   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/the-debut",
+   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/30806-oj.jpg"
   },
   {
    "film": "elsinore-2026",
@@ -5160,14 +5097,24 @@
    "ticketLink": "https://silver.afi.com/movies/detail/0100005835"
   },
   {
-   "film": "avengers-doomsday-2026",
-   "title": "Avengers: Doomsday",
+   "film": "dune-part-three-2026",
+   "title": "Dune: Part Three",
    "venueId": "angelika",
    "venue": "Angelika Pop-Up at Union Market",
    "date": "2026-12-31",
-   "time": "13:30",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/avengers-doomsday",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
+   "time": "13:10",
+   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/dune-part-three",
+   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/27754-oj.jpg"
+  },
+  {
+   "film": "debut-2026",
+   "title": "The Debut",
+   "venueId": "angelika",
+   "venue": "Angelika Pop-Up at Union Market",
+   "date": "2026-12-31",
+   "time": "13:25",
+   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/the-debut",
+   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/30806-oj.jpg"
   },
   {
    "film": "werwulf-2026",
@@ -5178,6 +5125,16 @@
    "time": "13:30",
    "ticketLink": "https://silver.afi.com/movies/detail/0100005834",
    "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005834?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "avengers-doomsday-2026",
+   "title": "Avengers: Doomsday",
+   "venueId": "angelika",
+   "venue": "Angelika Pop-Up at Union Market",
+   "date": "2026-12-31",
+   "time": "13:45",
+   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/avengers-doomsday",
+   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
   },
   {
    "film": "tender-loving-care-2026",
@@ -5219,6 +5176,16 @@
    "ticketLink": "https://silver.afi.com/movies/detail/0100005835"
   },
   {
+   "film": "debut-2026",
+   "title": "The Debut",
+   "venueId": "angelika",
+   "venue": "Angelika Pop-Up at Union Market",
+   "date": "2026-12-31",
+   "time": "16:00",
+   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/the-debut",
+   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/30806-oj.jpg"
+  },
+  {
    "film": "werwulf-2026",
    "title": "Werwulf",
    "venueId": "afi",
@@ -5227,6 +5194,16 @@
    "time": "16:00",
    "ticketLink": "https://silver.afi.com/movies/detail/0100005834",
    "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005834?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "dune-part-three-2026",
+   "title": "Dune: Part Three",
+   "venueId": "angelika",
+   "venue": "Angelika Pop-Up at Union Market",
+   "date": "2026-12-31",
+   "time": "16:30",
+   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/dune-part-three",
+   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/27754-oj.jpg"
   },
   {
    "film": "tender-loving-care-2026",
@@ -5279,6 +5256,16 @@
    "ticketLink": "https://silver.afi.com/movies/detail/0100005835"
   },
   {
+   "film": "debut-2026",
+   "title": "The Debut",
+   "venueId": "angelika",
+   "venue": "Angelika Pop-Up at Union Market",
+   "date": "2026-12-31",
+   "time": "18:30",
+   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/the-debut",
+   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/30806-oj.jpg"
+  },
+  {
    "film": "werwulf-2026",
    "title": "Werwulf",
    "venueId": "afi",
@@ -5309,6 +5296,16 @@
    "infoLink": "https://www.theavalon.org/films/the-debut"
   },
   {
+   "film": "dune-part-three-2026",
+   "title": "Dune: Part Three",
+   "venueId": "angelika",
+   "venue": "Angelika Pop-Up at Union Market",
+   "date": "2026-12-31",
+   "time": "20:00",
+   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/dune-part-three",
+   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/27754-oj.jpg"
+  },
+  {
    "film": "all-of-a-sudden-2026",
    "title": "All of a Sudden",
    "venueId": "afi",
@@ -5324,7 +5321,7 @@
    "venueId": "angelika",
    "venue": "Angelika Pop-Up at Union Market",
    "date": "2026-12-31",
-   "time": "20:30",
+   "time": "20:15",
    "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/avengers-doomsday",
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
   },
@@ -5336,6 +5333,16 @@
    "date": "2026-12-31",
    "time": "21:00",
    "ticketLink": "https://silver.afi.com/movies/detail/0100005835"
+  },
+  {
+   "film": "debut-2026",
+   "title": "The Debut",
+   "venueId": "angelika",
+   "venue": "Angelika Pop-Up at Union Market",
+   "date": "2026-12-31",
+   "time": "21:00",
+   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/the-debut",
+   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/30806-oj.jpg"
   },
   {
    "film": "werwulf-2026",
