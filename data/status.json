@@ -1,60 +1,60 @@
 {
- "generatedAt": "2026-12-24T13:55:48.133Z",
+ "generatedAt": "2026-12-24T22:57:25.525Z",
  "venues": {
-  "suns": {
-   "status": "ok",
-   "count": 8,
-   "lastSuccess": "2026-12-24T13:54:58.665Z",
-   "seconds": 0.5
-  },
   "4eye": {
    "status": "ok",
    "count": 4,
-   "lastSuccess": "2026-12-24T13:54:58.740Z",
+   "lastSuccess": "2026-12-24T22:56:54.346Z",
+   "seconds": 0.3
+  },
+  "suns": {
+   "status": "ok",
+   "count": 8,
+   "lastSuccess": "2026-12-24T22:56:54.715Z",
    "seconds": 0.6
   },
   "miracle": {
    "status": "ok",
    "count": 3,
-   "lastSuccess": "2026-12-24T13:55:01.483Z",
-   "seconds": 3.3
+   "lastSuccess": "2026-12-24T22:56:55.948Z",
+   "seconds": 1.9
+  },
+  "loc": {
+   "status": "empty",
+   "count": 0,
+   "lastSuccess": "2026-12-24T22:56:58.091Z",
+   "seconds": 3.9,
+   "message": "no upcoming screenings listed"
   },
   "afi": {
    "status": "ok",
-   "count": 304,
-   "lastSuccess": "2026-12-24T13:55:02.815Z",
-   "seconds": 4.7
+   "count": 297,
+   "lastSuccess": "2026-12-24T22:56:58.746Z",
+   "seconds": 4.8
   },
   "angelika": {
    "status": "ok",
-   "count": 159,
-   "lastSuccess": "2026-12-24T13:55:09.296Z",
-   "seconds": 11.1
-  },
-  "landmark": {
-   "status": "ok",
-   "count": 174,
-   "lastSuccess": "2026-12-24T13:55:23.455Z",
-   "seconds": 25.2
+   "count": 150,
+   "lastSuccess": "2026-12-24T22:57:04.501Z",
+   "seconds": 10.4
   },
   "avalon": {
    "status": "ok",
-   "count": 75,
-   "lastSuccess": "2026-12-24T13:55:25.710Z",
-   "seconds": 27.5
+   "count": 69,
+   "lastSuccess": "2026-12-24T22:57:12.741Z",
+   "seconds": 18.7
+  },
+  "landmark": {
+   "status": "ok",
+   "count": 162,
+   "lastSuccess": "2026-12-24T22:57:19.659Z",
+   "seconds": 25.5
   },
   "nga": {
    "status": "blocked",
    "count": 0,
    "lastSuccess": "2026-12-06T20:33:28.479Z",
    "message": "nga.gov kept showing its browser check instead of the calendar"
-  },
-  "loc": {
-   "status": "empty",
-   "count": 0,
-   "lastSuccess": "2026-12-24T13:55:48.111Z",
-   "seconds": 49.9,
-   "message": "no upcoming screenings listed"
   }
  }
 }
