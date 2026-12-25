@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-25T06:02:19.322Z",
+ "lastUpdated": "2026-12-25T13:50:04.512Z",
  "films": {
   "all-of-a-sudden-2026": {
    "title": "All of a Sudden",
@@ -12,6 +12,12 @@
     "Drama"
    ],
    "tmdbId": 1476614
+  },
+  "american-michelangelo-finding-constantino-brumidi": {
+   "title": "American Michelangelo: Finding Constantino Brumidi",
+   "runtime": 55,
+   "overview": "Italian artist Constantino Brumidi had a unique ability to translate the values of a young American democracy using the highest traditions of Italian painting. This cinematic journey through Brumidi’s artistic legacy examines his remarkable body of work in the US Capitol and the White House, including majestic frescoes in the Capitol Rotunda and the Senate Corridors. Through a series of…",
+   "tmdbId": 1884194
   },
   "apartment-1960": {
    "title": "The Apartment",
@@ -97,6 +103,19 @@
     "Comedy"
    ],
    "tmdbId": 1088548
+  },
+  "black-art-in-the-absence-of-light-2021": {
+   "title": "Black Art: In the Absence of Light",
+   "year": 2021,
+   "director": "Sam Pollard",
+   "runtime": 85,
+   "poster": "https://image.tmdb.org/t/p/w342/uOOkEbOGSNiZLoDlzlKLpnSoi09.jpg",
+   "overview": "An introduction to the work of some of the foremost Black visual artists working today, inspired by the late David Driskell's landmark 1976 exhibition, \"Two Centuries of Black American Art.\"",
+   "genres": [
+    "Documentary"
+   ],
+   "tmdbId": 794227,
+   "rep": true
   },
   "chronovisor-2026": {
    "title": "Chronovisor",
@@ -238,6 +257,12 @@
    ],
    "tmdbId": 1417935
   },
+  "films-for-children-big-kid-flicks-ages-8": {
+   "title": "Films for Children: Big Kid Flicks, Ages 8+"
+  },
+  "films-for-children-little-kid-flicks-ages-5": {
+   "title": "Films for Children: Little Kid Flicks, Ages 5+"
+  },
   "following-1998": {
    "title": "Following",
    "year": 1998,
@@ -265,6 +290,9 @@
     "Comedy"
    ],
    "tmdbId": 1457866
+  },
+  "guy-maddins-careful": {
+   "title": "Guy Maddin's Careful"
   },
   "hay-fever-2027": {
    "title": "Hay Fever",
@@ -416,6 +444,18 @@
    "tmdbId": 1585,
    "rep": true
   },
+  "james-mcneill-whistler-2026": {
+   "title": "James McNeill Whistler",
+   "year": 2026,
+   "director": "David Bickerstaff",
+   "runtime": 90,
+   "poster": "https://image.tmdb.org/t/p/w342/wMVPRZGPL9DhyZHtSJvAkzhcp0E.jpg",
+   "overview": "Tate Britain is now holding the first major retrospective of Whistler in three decades. This blockbuster exhibition promises to reawaken the world to just how important Whistler is to art history, uniting world-famous masterpieces with rarely seen works. Exhibition on Screen will bring these stunning works and the incredible story behind them to cinemas around the world while the exhibition is…",
+   "genres": [
+    "Documentary"
+   ],
+   "tmdbId": 1739735
+  },
   "jumanji-open-world-2026": {
    "title": "Jumanji: Open World",
    "year": 2026,
@@ -483,6 +523,19 @@
    ],
    "tmdbId": 1154730
   },
+  "leonora-in-the-morning-light-2025": {
+   "title": "Leonora in the Morning Light",
+   "year": 2025,
+   "director": "Thor Klein, Lena Vurma",
+   "runtime": 103,
+   "poster": "https://image.tmdb.org/t/p/w342/oi0i7alntRT5BwrWVB5pO3UVU1V.jpg",
+   "overview": "Leonora Carrington, an outstanding figure of surrealism, along with Frida Kahlo, was one of Mexico's most famous painters. As the long-time partner of Max Ernst and close friend of André Breton and Jean Miró, she continually struggles with her visionary imagination, which often triggers serious psychological crises.",
+   "genres": [
+    "Drama",
+    "History"
+   ],
+   "tmdbId": 1207627
+  },
   "little-thief-2026": {
    "title": "Little Thief",
    "year": 2026,
@@ -496,6 +549,15 @@
     "Comedy"
    ],
    "tmdbId": 1620912
+  },
+  "lorraine-2026": {
+   "title": "The Lorraine",
+   "year": 2026,
+   "director": "Sam Pollard",
+   "runtime": 84,
+   "poster": "https://image.tmdb.org/t/p/w342/lzqTa2JV0i9xKsWWfdCw0hw8fCG.jpg",
+   "overview": "Renowned documentarian Sam Pollard tells the astonishing, inspiring story of the Lorraine Motel in Memphis, Tennessee, site of the assassination of Reverend Martin Luther King, Jr., and its remarkable owners, Walter and Loree Bailey.",
+   "tmdbId": 1674132
   },
   "man-who-fell-to-earth-1976": {
    "title": "The Man Who Fell to Earth",
@@ -511,6 +573,17 @@
    ],
    "tmdbId": 991,
    "rep": true
+  },
+  "march-forth-2026": {
+   "title": "March Forth",
+   "year": 2026,
+   "director": "Robe Imbriano, Valerie Hong",
+   "runtime": 95,
+   "overview": "This documentary is a powerful exploration into the life of Reginald Dwayne Betts, Yale Law School graduate and award-winning author, who transformed his time in prison into purpose.",
+   "genres": [
+    "Documentary"
+   ],
+   "tmdbId": 1675225
   },
   "memento-2000": {
    "title": "Memento",
@@ -579,6 +652,18 @@
    ],
    "tmdbId": 1567522
   },
+  "once-upon-a-time-in-harlem-2026": {
+   "title": "Once Upon a Time in Harlem",
+   "year": 2026,
+   "director": "David Greaves, William Greaves",
+   "runtime": 100,
+   "poster": "https://image.tmdb.org/t/p/w342/9eukk5gby8NZCwraiC7mloZmasP.jpg",
+   "overview": "A decade after his death, genre-defying filmmaker William Greaves has one last trick up his sleeve with what he considered the most important event he captured on film: a 1972 party he engineered with the living luminaries of the Harlem Renaissance.",
+   "genres": [
+    "Documentary"
+   ],
+   "tmdbId": 1596300
+  },
   "paper-tiger-2026": {
    "title": "Paper Tiger",
    "year": 2026,
@@ -593,6 +678,19 @@
     "Thriller"
    ],
    "tmdbId": 1381273
+  },
+  "paris-was-a-woman-1996": {
+   "title": "Paris Was a Woman",
+   "year": 1996,
+   "director": "Greta Schiller",
+   "runtime": 75,
+   "poster": "https://image.tmdb.org/t/p/w342/zOk93EjUmjlMor7dLvMYHCPBdqK.jpg",
+   "overview": "Women (many of them lesbian) artists, writers, photographers, designers, and adventurers settled in Paris between the wars. They embraced France, some developed an ex-pat culture, and most cherished a way of life quite different than the one left behind.",
+   "genres": [
+    "Documentary"
+   ],
+   "tmdbId": 96288,
+   "rep": true
   },
   "polar-express-2004": {
    "title": "The Polar Express",
@@ -734,6 +832,20 @@
    ],
    "tmdbId": 1301421
   },
+  "soul-patrol-2026": {
+   "title": "Soul Patrol",
+   "year": 2026,
+   "director": "J.M. Harper",
+   "runtime": 100,
+   "poster": "https://image.tmdb.org/t/p/w342/7WhGAnfaJEGFuhJIqWiHUBSUcMT.jpg",
+   "overview": "From deep behind enemy lines, a hidden chapter of American military history is uncovered, prompting the question of whether reckoning with the past can bring peace to those who lived it. The Vietnam War’s first Black special operations team reunites to tell their story.",
+   "genres": [
+    "Documentary",
+    "History",
+    "War"
+   ],
+   "tmdbId": 1591604
+  },
   "strange-days-1995": {
    "title": "Strange Days",
    "year": 1995,
@@ -747,6 +859,9 @@
    ],
    "tmdbId": 281,
    "rep": true
+  },
+  "sunrise-a-song-of-two-humans-preceded-by-the-stars-watch-from-long-ago": {
+   "title": "Sunrise: A Song of Two Humans preceded by The Stars Watch from Long Ago"
   },
   "teenage-sex-and-death-at-camp-miasma-2026": {
    "title": "Teenage Sex and Death at Camp Miasma",
@@ -789,6 +904,9 @@
    ],
    "tmdbId": 374475,
    "rep": true
+  },
+  "we-were-here-the-untold-story-of-black-africans-in-renaissance-europe": {
+   "title": "We Were Here: The Untold Story of Black Africans in Renaissance Europe"
   },
   "werwulf-2026": {
    "title": "Werwulf",
@@ -1408,6 +1526,16 @@
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
   },
   {
+   "film": "films-for-children-little-kid-flicks-ages-5",
+   "title": "Films for Children: Little Kid Flicks, Ages 5+",
+   "venueId": "nga",
+   "venue": "National Gallery of Art",
+   "date": "2026-12-26",
+   "time": "10:15",
+   "ticketLink": "https://www.nga.gov/calendar/films-children-little-kid-flicks-ages-5?evd=202612261515",
+   "note": "Free"
+  },
+  {
    "film": "hundreds-of-beavers-2024",
    "title": "Hundreds of Beavers",
    "venueId": "avalon",
@@ -1437,6 +1565,16 @@
    "ticketLink": "https://silver.afi.com/movies/detail/0100005655",
    "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005655?referenceScheme=HeadOffice&allowPlaceHolder=true",
    "note": "70mm"
+  },
+  {
+   "film": "films-for-children-big-kid-flicks-ages-8",
+   "title": "Films for Children: Big Kid Flicks, Ages 8+",
+   "venueId": "nga",
+   "venue": "National Gallery of Art",
+   "date": "2026-12-26",
+   "time": "11:15",
+   "ticketLink": "https://www.nga.gov/calendar/films-children-big-kid-flicks-ages-8?evd=202612261615",
+   "note": "Free"
   },
   {
    "film": "werwulf-2026",
@@ -1612,6 +1750,17 @@
    "time": "14:00",
    "ticketLink": "https://themiracletheatre.com/events/elf-19/",
    "venuePoster": "https://themiracletheatre.com/wp-content/uploads/2026/11/elf-17.jpg"
+  },
+  {
+   "film": "guy-maddins-careful",
+   "title": "Guy Maddin's Careful",
+   "venueId": "nga",
+   "venue": "National Gallery of Art",
+   "date": "2026-12-26",
+   "time": "14:00",
+   "ticketLink": "https://www.nga.gov/calendar/vaults-recent-film-restorations/guy-maddins-careful?evd=202612261900",
+   "series": "Vaults Recent Film Restorations",
+   "note": "Free · Registration required"
   },
   {
    "film": "tender-loving-care-2026",
@@ -2204,6 +2353,17 @@
    "time": "14:00",
    "ticketLink": "https://4eyefilmcenter.org/events/bitter-christmas/",
    "venuePoster": "https://4eyefilmcenter.org/wp-content/uploads/event-posters/9d4f3ee7f4545f530391496d91a7da28-large.jpg"
+  },
+  {
+   "film": "once-upon-a-time-in-harlem-2026",
+   "title": "Once Upon a Time in Harlem",
+   "venueId": "nga",
+   "venue": "National Gallery of Art",
+   "date": "2026-12-27",
+   "time": "14:00",
+   "ticketLink": "https://www.nga.gov/calendar/vaults-recent-film-restorations/once-upon-time-harlem?evd=202612271900",
+   "series": "Vaults Recent Film Restorations",
+   "note": "Free · Registration required"
   },
   {
    "film": "tender-loving-care-2026",
@@ -4989,6 +5149,16 @@
    "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005834?referenceScheme=HeadOffice&allowPlaceHolder=true"
   },
   {
+   "film": "leonora-in-the-morning-light-2025",
+   "title": "Leonora in the Morning Light",
+   "venueId": "nga",
+   "venue": "National Gallery of Art",
+   "date": "2027-01-02",
+   "time": "14:00",
+   "ticketLink": "https://www.nga.gov/calendar/leonora-morning-light?evd=202701021900",
+   "note": "Free"
+  },
+  {
    "film": "all-of-a-sudden-2026",
    "title": "All of a Sudden",
    "venueId": "afi",
@@ -5150,6 +5320,16 @@
    "time": "13:30",
    "ticketLink": "https://silver.afi.com/movies/detail/0100005834",
    "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005834?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "paris-was-a-woman-1996",
+   "title": "Paris Was a Woman",
+   "venueId": "nga",
+   "venue": "National Gallery of Art",
+   "date": "2027-01-03",
+   "time": "14:00",
+   "ticketLink": "https://www.nga.gov/calendar/paris-was-woman?evd=202701031900",
+   "note": "Free"
   },
   {
    "film": "all-of-a-sudden-2026",
@@ -6067,6 +6247,16 @@
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
   },
   {
+   "film": "sunrise-a-song-of-two-humans-preceded-by-the-stars-watch-from-long-ago",
+   "title": "Sunrise: A Song of Two Humans preceded by The Stars Watch from Long Ago",
+   "venueId": "nga",
+   "venue": "National Gallery of Art",
+   "date": "2027-01-09",
+   "time": "14:00",
+   "ticketLink": "https://www.nga.gov/calendar/sunrise-song-two-humans-preceded-stars-watch-long-ago?evd=202701091900",
+   "note": "Free"
+  },
+  {
    "film": "artificial-2026",
    "title": "Artificial",
    "venueId": "afi",
@@ -6654,6 +6844,17 @@
    "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005848?referenceScheme=HeadOffice&allowPlaceHolder=true"
   },
   {
+   "film": "james-mcneill-whistler-2026",
+   "title": "James McNeill Whistler",
+   "venueId": "nga",
+   "venue": "National Gallery of Art",
+   "date": "2027-01-23",
+   "time": "14:00",
+   "ticketLink": "https://www.nga.gov/calendar/exhibition-screen-new-titles/james-mcneill-whistler?evd=202701231900",
+   "series": "Exhibition Screen New Titles",
+   "note": "Free · Registration required"
+  },
+  {
    "film": "nuns-vs-the-vatican-2025",
    "title": "Nuns vs. The Vatican",
    "venueId": "afi",
@@ -6945,6 +7146,16 @@
    "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100001086?referenceScheme=HeadOffice&allowPlaceHolder=true"
   },
   {
+   "film": "american-michelangelo-finding-constantino-brumidi",
+   "title": "American Michelangelo: Finding Constantino Brumidi",
+   "venueId": "nga",
+   "venue": "National Gallery of Art",
+   "date": "2027-01-30",
+   "time": "14:00",
+   "ticketLink": "https://www.nga.gov/calendar/american-michelangelo-finding-constantino-brumidi?evd=202701301900",
+   "note": "Free"
+  },
+  {
    "film": "ken-russells-the-devils-1971",
    "title": "Ken Russell's the Devils",
    "venueId": "afi",
@@ -7123,6 +7334,16 @@
    "note": "35mm · Two 2027 Golden Globes nominations: Best Motion Picture – Animated and Best Original Song"
   },
   {
+   "film": "soul-patrol-2026",
+   "title": "Soul Patrol",
+   "venueId": "nga",
+   "venue": "National Gallery of Art",
+   "date": "2027-02-07",
+   "time": "14:00",
+   "ticketLink": "https://www.nga.gov/calendar/soul-patrol?evd=202702071900",
+   "note": "Free"
+  },
+  {
    "film": "if-i-go-will-they-miss-me-2026",
    "title": "If I Go Will They Miss Me",
    "venueId": "afi",
@@ -7244,6 +7465,16 @@
    "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100004468?referenceScheme=HeadOffice&allowPlaceHolder=true"
   },
   {
+   "film": "march-forth-2026",
+   "title": "March Forth",
+   "venueId": "nga",
+   "venue": "National Gallery of Art",
+   "date": "2027-02-13",
+   "time": "14:00",
+   "ticketLink": "https://www.nga.gov/calendar/march-forth?evd=202702131900",
+   "note": "Free"
+  },
+  {
    "film": "invite-2026",
    "title": "The Invite",
    "venueId": "afi",
@@ -7285,6 +7516,17 @@
    "ticketLink": "https://silver.afi.com/movies/detail/0100005730",
    "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005730?referenceScheme=HeadOffice&allowPlaceHolder=true",
    "note": "2027 Oscar® Selection, Spain"
+  },
+  {
+   "film": "renoir-and-love-2027",
+   "title": "Renoir & Love",
+   "venueId": "nga",
+   "venue": "National Gallery of Art",
+   "date": "2027-02-14",
+   "time": "14:00",
+   "ticketLink": "https://www.nga.gov/calendar/exhibition-screen-new-titles/renoir-and-love?evd=202702141900",
+   "series": "Exhibition Screen New Titles",
+   "note": "Free · Registration required"
   },
   {
    "film": "invite-2026",
@@ -7423,6 +7665,17 @@
    "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100004304?referenceScheme=HeadOffice&allowPlaceHolder=true"
   },
   {
+   "film": "black-art-in-the-absence-of-light-2021",
+   "title": "Black Art: In the Absence of Light",
+   "venueId": "nga",
+   "venue": "National Gallery of Art",
+   "date": "2027-02-20",
+   "time": "14:00",
+   "ticketLink": "https://www.nga.gov/calendar/focus-sam-pollard/black-art-absence-light?evd=202702201900",
+   "series": "Focus Sam Pollard",
+   "note": "Free · Registration required"
+  },
+  {
    "film": "i-play-rocky-2026",
    "title": "I Play Rocky",
    "venueId": "afi",
@@ -7431,6 +7684,17 @@
    "time": "18:30",
    "ticketLink": "https://silver.afi.com/movies/detail/0100005855",
    "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005855?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "lorraine-2026",
+   "title": "The Lorraine",
+   "venueId": "nga",
+   "venue": "National Gallery of Art",
+   "date": "2027-02-21",
+   "time": "14:00",
+   "ticketLink": "https://www.nga.gov/calendar/focus-sam-pollard/lorraine?evd=202702211900",
+   "series": "Focus Sam Pollard",
+   "note": "Free · Registration required"
   },
   {
    "film": "you-can-see-everything-2026",
@@ -7534,6 +7798,16 @@
    "ticketLink": "https://silver.afi.com/movies/detail/0100005857",
    "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005857?referenceScheme=HeadOffice&allowPlaceHolder=true",
    "series": "In Memoriam: Jorrybell Agoto (1994–2026)"
+  },
+  {
+   "film": "we-were-here-the-untold-story-of-black-africans-in-renaissance-europe",
+   "title": "We Were Here: The Untold Story of Black Africans in Renaissance Europe",
+   "venueId": "nga",
+   "venue": "National Gallery of Art",
+   "date": "2027-02-27",
+   "time": "14:00",
+   "ticketLink": "https://www.nga.gov/calendar/we-were-here-untold-story-black-africans-renaissance-europe?evd=202702271900",
+   "note": "Free"
   },
   {
    "film": "batman-begins-2005",

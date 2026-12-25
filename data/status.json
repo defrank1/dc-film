@@ -1,60 +1,60 @@
 {
- "generatedAt": "2026-12-25T06:02:19.322Z",
+ "generatedAt": "2026-12-25T13:50:04.512Z",
  "venues": {
-  "suns": {
-   "status": "ok",
-   "count": 8,
-   "lastSuccess": "2026-12-25T06:01:48.315Z",
-   "seconds": 0.6
-  },
   "4eye": {
    "status": "ok",
    "count": 4,
-   "lastSuccess": "2026-12-25T06:01:48.410Z",
-   "seconds": 0.6
+   "lastSuccess": "2026-12-25T13:49:39.131Z",
+   "seconds": 0.5
   },
-  "miracle": {
+  "suns": {
    "status": "ok",
-   "count": 3,
-   "lastSuccess": "2026-12-25T06:01:49.741Z",
-   "seconds": 2
-  },
-  "afi": {
-   "status": "ok",
-   "count": 293,
-   "lastSuccess": "2026-12-25T06:01:53.149Z",
-   "seconds": 5.5
-  },
-  "angelika": {
-   "status": "ok",
-   "count": 147,
-   "lastSuccess": "2026-12-25T06:01:59.080Z",
-   "seconds": 11.3
+   "count": 8,
+   "lastSuccess": "2026-12-25T13:49:39.203Z",
+   "seconds": 0.5
   },
   "loc": {
    "status": "empty",
    "count": 0,
-   "lastSuccess": "2026-12-25T06:02:01.555Z",
-   "seconds": 13.7,
+   "lastSuccess": "2026-12-25T13:49:39.498Z",
+   "seconds": 0.8,
    "message": "no upcoming screenings listed"
+  },
+  "miracle": {
+   "status": "ok",
+   "count": 3,
+   "lastSuccess": "2026-12-25T13:49:40.513Z",
+   "seconds": 1.9
+  },
+  "afi": {
+   "status": "ok",
+   "count": 293,
+   "lastSuccess": "2026-12-25T13:49:43.165Z",
+   "seconds": 4.6
+  },
+  "angelika": {
+   "status": "ok",
+   "count": 147,
+   "lastSuccess": "2026-12-25T13:49:48.914Z",
+   "seconds": 10.3
+  },
+  "nga": {
+   "status": "ok",
+   "count": 15,
+   "lastSuccess": "2026-12-25T13:49:50.908Z",
+   "seconds": 12.2
   },
   "avalon": {
    "status": "ok",
    "count": 66,
-   "lastSuccess": "2026-12-25T06:02:05.488Z",
-   "seconds": 17.7
+   "lastSuccess": "2026-12-25T13:49:55.638Z",
+   "seconds": 17
   },
   "landmark": {
    "status": "ok",
    "count": 156,
-   "lastSuccess": "2026-12-25T06:02:14.947Z",
-   "seconds": 27.1
-  },
-  "nga": {
-   "status": "blocked",
-   "count": 0,
-   "lastSuccess": "2026-12-06T20:33:28.479Z",
-   "message": "nga.gov kept showing its browser check instead of the calendar"
+   "lastSuccess": "2026-12-25T13:50:02.652Z",
+   "seconds": 23.9
   }
  }
 }
