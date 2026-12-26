@@ -1,59 +1,59 @@
 {
- "generatedAt": "2026-12-26T05:56:04.251Z",
+ "generatedAt": "2026-12-26T13:06:42.305Z",
  "venues": {
   "suns": {
    "status": "ok",
    "count": 5,
-   "lastSuccess": "2026-12-26T05:55:01.701Z",
-   "seconds": 0.7
+   "lastSuccess": "2026-12-26T13:06:09.528Z",
+   "seconds": 0.4
   },
-  "afi": {
+  "4eye": {
    "status": "ok",
-   "count": 280,
-   "lastSuccess": "2026-12-26T05:55:05.319Z",
-   "seconds": 4.4
+   "count": 4,
+   "lastSuccess": "2026-12-26T13:06:09.592Z",
+   "seconds": 0.5
   },
   "miracle": {
    "status": "ok",
    "count": 3,
-   "lastSuccess": "2026-12-26T05:55:06.830Z",
-   "seconds": 5.8
+   "lastSuccess": "2026-12-26T13:06:11.164Z",
+   "seconds": 2.1
+  },
+  "afi": {
+   "status": "ok",
+   "count": 280,
+   "lastSuccess": "2026-12-26T13:06:13.979Z",
+   "seconds": 5
   },
   "angelika": {
    "status": "ok",
    "count": 134,
-   "lastSuccess": "2026-12-26T05:55:08.630Z",
-   "seconds": 7.6
-  },
-  "nga": {
-   "status": "ok",
-   "count": 15,
-   "lastSuccess": "2026-12-26T05:55:14.914Z",
-   "seconds": 13.9
-  },
-  "avalon": {
-   "status": "ok",
-   "count": 61,
-   "lastSuccess": "2026-12-26T05:55:17.401Z",
-   "seconds": 16.4
+   "lastSuccess": "2026-12-26T13:06:18.834Z",
+   "seconds": 9.7
   },
   "loc": {
    "status": "error",
    "count": 0,
    "lastSuccess": "2026-12-25T22:57:01.765Z",
-   "message": "Request failed with status code 520"
+   "message": "Request failed with status code 503"
+  },
+  "avalon": {
+   "status": "ok",
+   "count": 61,
+   "lastSuccess": "2026-12-26T13:06:25.852Z",
+   "seconds": 16.8
   },
   "landmark": {
    "status": "ok",
    "count": 133,
-   "lastSuccess": "2026-12-26T05:55:27.130Z",
-   "seconds": 26
+   "lastSuccess": "2026-12-26T13:06:33.774Z",
+   "seconds": 24.6
   },
-  "4eye": {
-   "status": "error",
-   "count": 4,
-   "lastSuccess": "2026-12-25T22:57:02.082Z",
-   "message": "timeout of 30000ms exceeded",
+  "nga": {
+   "status": "blocked",
+   "count": 15,
+   "lastSuccess": "2026-12-26T05:55:14.914Z",
+   "message": "nga.gov kept showing its browser check instead of the calendar",
    "keptStale": true
   }
  }
