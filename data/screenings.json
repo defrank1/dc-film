@@ -1,12 +1,12 @@
 {
- "lastUpdated": "2026-12-25T22:57:28.329Z",
+ "lastUpdated": "2026-12-26T05:56:04.251Z",
  "films": {
   "all-of-a-sudden-2026": {
    "title": "All of a Sudden",
    "year": 2026,
    "director": "Ryūsuke Hamaguchi",
-   "runtime": 196,
-   "poster": "https://image.tmdb.org/t/p/w342/fgxhBo4elwt89J5k9wzhHSXGQmY.jpg",
+   "runtime": 197,
+   "poster": "https://image.tmdb.org/t/p/w342/8G7NkGFbUzsdngfDTYU3tlgKkVp.jpg",
    "overview": "Director of a care facility for the elderly, Marie-Lou strives to introduce an innovative care philosophy based on listening and respecting residents’ dignity, despite resistance from part of her staff. Her encounter with Mari, a Japanese theater director battling cancer, will profoundly reshape her path. By forming a deep, supportive friendship, the two women join forces in a shared struggle to…",
    "genres": [
     "Drama"
@@ -52,8 +52,8 @@
    "title": "Avengers: Doomsday",
    "year": 2026,
    "director": "Anthony Russo, Joe Russo",
-   "runtime": 165,
-   "poster": "https://image.tmdb.org/t/p/w342/9jlZ59UALLLOE279HMT19rP9XQs.jpg",
+   "runtime": 152,
+   "poster": "https://image.tmdb.org/t/p/w342/3DSrNTHvf7Kiaz6yCqx1665pm9T.jpg",
    "overview": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
    "genres": [
     "Science Fiction",
@@ -193,12 +193,13 @@
    "title": "Dune: Part Three",
    "year": 2026,
    "director": "Denis Villeneuve",
-   "runtime": 150,
-   "poster": "https://image.tmdb.org/t/p/w342/glt0v4I89rMWstDNCaFXc5SNyO1.jpg",
+   "runtime": 151,
+   "poster": "https://image.tmdb.org/t/p/w342/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
    "overview": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its…",
    "genres": [
     "Science Fiction",
-    "Adventure"
+    "Drama",
+    "Action"
    ],
    "tmdbId": 1170608
   },
@@ -235,14 +236,6 @@
     "Drama"
    ],
    "tmdbId": 1599230
-  },
-  "fanny-and-alexander-theatrical-version-1982": {
-   "title": "Fanny and Alexander: Theatrical Version",
-   "year": 1982,
-   "director": "Ingmar Bergman",
-   "runtime": 188,
-   "poster": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/197/2026/11/27130332/hINIehr41DPZ4jB0aKoymGJML4.jpg",
-   "rep": true
   },
   "filipinana-2026": {
    "title": "Filipiñana",
@@ -499,11 +492,11 @@
    "rep": true
   },
   "la-bola-negra-2026": {
-   "title": "La Bola Negra",
+   "title": "LA BOLA NEGRA",
    "year": 2026,
    "director": "Javier Ambrossi, Javier Calvo",
    "runtime": 159,
-   "poster": "https://image.tmdb.org/t/p/w342/7HwFQTMghL6HOvzEnXYUvyuZXeh.jpg",
+   "poster": "https://image.tmdb.org/t/p/w342/jT5SR5qc9KvVg7HUEmjMWEUYMce.jpg",
    "overview": "The intertwined lives of three men in three different eras, three lives intimately linked by sexuality and desire, pain, and legacy.",
    "genres": [
     "Drama",
@@ -657,7 +650,7 @@
    "year": 2026,
    "director": "David Greaves, William Greaves",
    "runtime": 100,
-   "poster": "https://image.tmdb.org/t/p/w342/9eukk5gby8NZCwraiC7mloZmasP.jpg",
+   "poster": "https://image.tmdb.org/t/p/w342/s0RPxj5uZ13TjTPfJaSebgxtbmF.jpg",
    "overview": "A decade after his death, genre-defying filmmaker William Greaves has one last trick up his sleeve with what he considered the most important event he captured on film: a 1972 party he engineered with the living luminaries of the Harlem Renaissance.",
    "genres": [
     "Documentary"
@@ -790,31 +783,15 @@
    "tmdbId": 523,
    "rep": true
   },
-  "rex-a-dinosaurs-story-1993": {
-   "title": "Rex: A Dinosaur's Story",
-   "year": 1993,
-   "director": "Haruki Kadokawa",
-   "runtime": 106,
-   "poster": "https://image.tmdb.org/t/p/w342/f7EsJ9YCIslx2pf4AGOGe8GfqgJ.jpg",
-   "overview": "A young girl befriends an infant T-rex after her paleontologist father nurtures a lair of lost dinosaur eggs.",
-   "genres": [
-    "Family",
-    "Adventure"
-   ],
-   "tmdbId": 627110,
-   "rep": true
-  },
   "rose-2026": {
    "title": "Rose",
    "year": 2026,
    "director": "Markus Schleinzer",
    "runtime": 94,
    "poster": "https://image.tmdb.org/t/p/w342/4k3ph6BoeZr7IMiQx8ioEV8d9cJ.jpg",
-   "overview": "In the early 17th century, a soldier arrives at an isolated Protestant village in Germany claiming to be the heir to an abandoned farmstead. Even though he proves to be a good man, the villagers’ suspicions about his identity grow and they force a reckoning.",
+   "overview": "In the early 17th century, a soldier arrives at an isolated Protestant village in Germany claiming to be the heir to an abandoned farmstead. Even though he proves to be a good man, the villagers' suspicions about his identity grow and they force a reckoning.",
    "genres": [
-    "Drama",
-    "History",
-    "War"
+    "Drama"
    ],
    "tmdbId": 1176962
   },
@@ -990,233 +967,6 @@
   }
  },
  "screenings": [
-  {
-   "film": "debut-2026",
-   "title": "The Debut",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2026-12-25",
-   "time": "17:00",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=676002~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/the-debut"
-  },
-  {
-   "film": "elsinore-2026",
-   "title": "Elsinore",
-   "venueId": "afi",
-   "venue": "AFI Silver Theatre",
-   "date": "2026-12-25",
-   "time": "17:45",
-   "ticketLink": "https://silver.afi.com/movies/detail/0100005837",
-   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005837?referenceScheme=HeadOffice&allowPlaceHolder=true"
-  },
-  {
-   "film": "werwulf-2026",
-   "title": "Werwulf",
-   "venueId": "afi",
-   "venue": "AFI Silver Theatre",
-   "date": "2026-12-25",
-   "time": "18:15",
-   "ticketLink": "https://silver.afi.com/movies/detail/0100005834",
-   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005834?referenceScheme=HeadOffice&allowPlaceHolder=true"
-  },
-  {
-   "film": "dune-part-three-2026",
-   "title": "Dune: Part Three",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-25",
-   "time": "18:30",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "dune-part-three-digital-2026",
-   "title": "DUNE: PART THREE (Digital)",
-   "venueId": "afi",
-   "venue": "AFI Silver Theatre",
-   "date": "2026-12-25",
-   "time": "18:30",
-   "ticketLink": "https://silver.afi.com/movies/detail/0100005835"
-  },
-  {
-   "film": "debut-2026",
-   "title": "The Debut",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
-   "date": "2026-12-25",
-   "time": "18:30",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/the-debut",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/30806-oj.jpg"
-  },
-  {
-   "film": "jumanji-open-world-2026",
-   "title": "Jumanji: Open World",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-25",
-   "time": "18:45",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "avengers-doomsday-2026",
-   "title": "Avengers: Doomsday",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-25",
-   "time": "19:00",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "dune-part-three-2026",
-   "title": "Dune: Part Three",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-25",
-   "time": "19:10",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "tender-loving-care-2026",
-   "title": "Tender Loving Care",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2026-12-25",
-   "time": "19:15",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=676046~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/tender-loving-care"
-  },
-  {
-   "film": "werwulf-2026",
-   "title": "Werwulf",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-25",
-   "time": "19:20",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "debut-2026",
-   "title": "The Debut",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2026-12-25",
-   "time": "19:45",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=676004~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/the-debut"
-  },
-  {
-   "film": "all-of-a-sudden-2026",
-   "title": "All of a Sudden",
-   "venueId": "afi",
-   "venue": "AFI Silver Theatre",
-   "date": "2026-12-25",
-   "time": "20:00",
-   "ticketLink": "https://silver.afi.com/movies/detail/0100005786",
-   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005786?referenceScheme=HeadOffice&allowPlaceHolder=true"
-  },
-  {
-   "film": "avengers-doomsday-2026",
-   "title": "Avengers: Doomsday",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-25",
-   "time": "20:00",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "dune-part-three-2026",
-   "title": "Dune: Part Three",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
-   "date": "2026-12-25",
-   "time": "20:00",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/dune-part-three",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/27754-oj.jpg"
-  },
-  {
-   "film": "avengers-doomsday-2026",
-   "title": "Avengers: Doomsday",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
-   "date": "2026-12-25",
-   "time": "20:30",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/avengers-doomsday",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
-  },
-  {
-   "film": "dune-part-three-digital-2026",
-   "title": "DUNE: PART THREE (Digital)",
-   "venueId": "afi",
-   "venue": "AFI Silver Theatre",
-   "date": "2026-12-25",
-   "time": "20:45",
-   "ticketLink": "https://silver.afi.com/movies/detail/0100005835"
-  },
-  {
-   "film": "debut-2026",
-   "title": "The Debut",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
-   "date": "2026-12-25",
-   "time": "21:00",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/the-debut",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/30806-oj.jpg"
-  },
-  {
-   "film": "jumanji-open-world-2026",
-   "title": "Jumanji: Open World",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-25",
-   "time": "21:30",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "werwulf-2026",
-   "title": "Werwulf",
-   "venueId": "afi",
-   "venue": "AFI Silver Theatre",
-   "date": "2026-12-25",
-   "time": "21:30",
-   "ticketLink": "https://silver.afi.com/movies/detail/0100005834",
-   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005834?referenceScheme=HeadOffice&allowPlaceHolder=true"
-  },
-  {
-   "film": "la-bola-negra-2026",
-   "title": "La Bola Negra",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-25",
-   "time": "21:40",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "werwulf-2026",
-   "title": "Werwulf",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-25",
-   "time": "21:55",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "avengers-doomsday-2026",
-   "title": "Avengers: Doomsday",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-25",
-   "time": "22:05",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "dune-part-three-2026",
-   "title": "Dune: Part Three",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-25",
-   "time": "22:15",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
   {
    "film": "dune-part-three-2026",
    "title": "Dune: Part Three",
@@ -1650,16 +1400,6 @@
    "note": "70mm"
   },
   {
-   "film": "fanny-and-alexander-theatrical-version-1982",
-   "title": "Fanny and Alexander: Theatrical Version",
-   "venueId": "suns",
-   "venue": "Suns Cinema",
-   "date": "2026-12-26",
-   "time": "18:00",
-   "ticketLink": "https://sunscinema.com/movies/fanny-and-alexander-theatrical-version/",
-   "soldOut": true
-  },
-  {
    "film": "dune-part-three-2026",
    "title": "Dune: Part Three",
    "venueId": "landmark",
@@ -1860,17 +1600,6 @@
    "date": "2026-12-26",
    "time": "21:55",
    "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "rex-a-dinosaurs-story-1993",
-   "title": "Rex: A Dinosaur's Story",
-   "venueId": "suns",
-   "venue": "Suns Cinema",
-   "date": "2026-12-26",
-   "time": "22:00",
-   "ticketLink": "https://sunscinema.com/purchase/444232/",
-   "infoLink": "https://sunscinema.com/movies/rex-a-dinosaurs-story/",
-   "venuePoster": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/197/2026/11/27130643/f7EsJ9YCIslx2pf4AGOGe8GfqgJ.jpg"
   },
   {
    "film": "avengers-doomsday-2026",
@@ -2109,7 +1838,7 @@
   },
   {
    "film": "la-bola-negra-2026",
-   "title": "La Bola Negra",
+   "title": "LA BOLA NEGRA",
    "venueId": "landmark",
    "venue": "Landmark Atlantic Plumbing Cinema",
    "date": "2026-12-27",
@@ -2970,7 +2699,7 @@
   },
   {
    "film": "la-bola-negra-2026",
-   "title": "La Bola Negra",
+   "title": "LA BOLA NEGRA",
    "venueId": "landmark",
    "venue": "Landmark Atlantic Plumbing Cinema",
    "date": "2026-12-28",
@@ -3209,7 +2938,7 @@
   },
   {
    "film": "la-bola-negra-2026",
-   "title": "La Bola Negra",
+   "title": "LA BOLA NEGRA",
    "venueId": "landmark",
    "venue": "Landmark Atlantic Plumbing Cinema",
    "date": "2026-12-29",
@@ -3647,7 +3376,7 @@
   },
   {
    "film": "la-bola-negra-2026",
-   "title": "La Bola Negra",
+   "title": "LA BOLA NEGRA",
    "venueId": "landmark",
    "venue": "Landmark Atlantic Plumbing Cinema",
    "date": "2026-12-30",
@@ -3951,17 +3680,6 @@
    "date": "2026-12-30",
    "time": "19:00",
    "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "rex-a-dinosaurs-story-1993",
-   "title": "Rex: A Dinosaur's Story",
-   "venueId": "suns",
-   "venue": "Suns Cinema",
-   "date": "2026-12-30",
-   "time": "19:00",
-   "ticketLink": "https://sunscinema.com/movies/rex-a-dinosaurs-story/",
-   "venuePoster": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/197/2026/11/27130643/f7EsJ9YCIslx2pf4AGOGe8GfqgJ.jpg",
-   "soldOut": true
   },
   {
    "film": "dune-part-three-2026",
@@ -4495,7 +4213,7 @@
   },
   {
    "film": "la-bola-negra-2026",
-   "title": "La Bola Negra",
+   "title": "LA BOLA NEGRA",
    "venueId": "landmark",
    "venue": "Landmark Atlantic Plumbing Cinema",
    "date": "2026-12-31",
@@ -7220,7 +6938,7 @@
   },
   {
    "film": "la-bola-negra-2026",
-   "title": "La Bola Negra",
+   "title": "LA BOLA NEGRA",
    "venueId": "afi",
    "venue": "AFI Silver Theatre",
    "date": "2027-02-14",
@@ -7274,7 +6992,7 @@
   },
   {
    "film": "la-bola-negra-2026",
-   "title": "La Bola Negra",
+   "title": "LA BOLA NEGRA",
    "venueId": "afi",
    "venue": "AFI Silver Theatre",
    "date": "2027-02-15",
