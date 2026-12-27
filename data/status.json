@@ -1,17 +1,24 @@
 {
- "generatedAt": "2026-12-27T05:49:05.962Z",
+ "generatedAt": "2026-12-27T13:20:12.691Z",
  "venues": {
   "suns": {
    "status": "ok",
    "count": 3,
-   "lastSuccess": "2026-12-27T05:47:26.211Z",
-   "seconds": 0.7
+   "lastSuccess": "2026-12-27T13:19:50.016Z",
+   "seconds": 0.5
+  },
+  "miracle": {
+   "status": "empty",
+   "count": 0,
+   "lastSuccess": "2026-12-27T13:19:50.030Z",
+   "seconds": 0.5,
+   "message": "no upcoming screenings listed"
   },
   "4eye": {
    "status": "ok",
    "count": 3,
-   "lastSuccess": "2026-12-27T05:47:26.329Z",
-   "seconds": 0.8
+   "lastSuccess": "2026-12-27T13:19:50.237Z",
+   "seconds": 0.7
   },
   "afi": {
    "status": "stale",
@@ -19,43 +26,36 @@
    "lastSuccess": "2026-12-26T13:06:13.979Z",
    "message": "scraper returned nothing where there used to be listings — the page layout may have changed"
   },
-  "miracle": {
+  "loc": {
    "status": "empty",
    "count": 0,
-   "lastSuccess": "2026-12-27T05:47:27.341Z",
-   "seconds": 1.8,
+   "lastSuccess": "2026-12-27T13:19:52.077Z",
+   "seconds": 2.4,
    "message": "no upcoming screenings listed"
-  },
-  "angelika": {
-   "status": "ok",
-   "count": 116,
-   "lastSuccess": "2026-12-27T05:47:35.961Z",
-   "seconds": 10.4
   },
   "nga": {
    "status": "ok",
    "count": 12,
-   "lastSuccess": "2026-12-27T05:47:37.921Z",
-   "seconds": 12.4
+   "lastSuccess": "2026-12-27T13:19:58.774Z",
+   "seconds": 9.2
   },
-  "landmark": {
+  "angelika": {
    "status": "ok",
-   "count": 110,
-   "lastSuccess": "2026-12-27T05:47:49.509Z",
-   "seconds": 23.9
-  },
-  "loc": {
-   "status": "empty",
-   "count": 0,
-   "lastSuccess": "2026-12-27T05:47:54.512Z",
-   "seconds": 28.9,
-   "message": "no upcoming screenings listed"
+   "count": 116,
+   "lastSuccess": "2026-12-27T13:19:59.837Z",
+   "seconds": 10.3
   },
   "avalon": {
    "status": "ok",
    "count": 107,
-   "lastSuccess": "2026-12-27T05:49:05.941Z",
-   "seconds": 100.4
+   "lastSuccess": "2026-12-27T13:20:12.133Z",
+   "seconds": 22.6
+  },
+  "landmark": {
+   "status": "ok",
+   "count": 110,
+   "lastSuccess": "2026-12-27T13:20:12.674Z",
+   "seconds": 23
   }
  }
 }
