@@ -1,61 +1,61 @@
 {
- "generatedAt": "2026-12-27T13:20:12.691Z",
+ "generatedAt": "2026-12-27T22:18:15.719Z",
  "venues": {
-  "suns": {
-   "status": "ok",
-   "count": 3,
-   "lastSuccess": "2026-12-27T13:19:50.016Z",
-   "seconds": 0.5
-  },
   "miracle": {
    "status": "empty",
    "count": 0,
-   "lastSuccess": "2026-12-27T13:19:50.030Z",
-   "seconds": 0.5,
+   "lastSuccess": "2026-12-27T22:17:47.859Z",
+   "seconds": 0.2,
    "message": "no upcoming screenings listed"
+  },
+  "suns": {
+   "status": "ok",
+   "count": 3,
+   "lastSuccess": "2026-12-27T22:17:48.029Z",
+   "seconds": 0.3
   },
   "4eye": {
    "status": "ok",
    "count": 3,
-   "lastSuccess": "2026-12-27T13:19:50.237Z",
-   "seconds": 0.7
+   "lastSuccess": "2026-12-27T22:17:48.061Z",
+   "seconds": 0.4
   },
   "afi": {
-   "status": "stale",
-   "count": 267,
-   "lastSuccess": "2026-12-26T13:06:13.979Z",
-   "message": "scraper returned nothing where there used to be listings — the page layout may have changed"
+   "status": "ok",
+   "count": 261,
+   "lastSuccess": "2026-12-27T22:17:52.175Z",
+   "seconds": 4.6
   },
   "loc": {
    "status": "empty",
    "count": 0,
-   "lastSuccess": "2026-12-27T13:19:52.077Z",
-   "seconds": 2.4,
+   "lastSuccess": "2026-12-27T22:17:53.498Z",
+   "seconds": 5.7,
    "message": "no upcoming screenings listed"
+  },
+  "angelika": {
+   "status": "ok",
+   "count": 107,
+   "lastSuccess": "2026-12-27T22:17:57.726Z",
+   "seconds": 10
   },
   "nga": {
    "status": "ok",
    "count": 12,
-   "lastSuccess": "2026-12-27T13:19:58.774Z",
-   "seconds": 9.2
-  },
-  "angelika": {
-   "status": "ok",
-   "count": 116,
-   "lastSuccess": "2026-12-27T13:19:59.837Z",
-   "seconds": 10.3
+   "lastSuccess": "2026-12-27T22:17:59.037Z",
+   "seconds": 11.3
   },
   "avalon": {
    "status": "ok",
-   "count": 107,
-   "lastSuccess": "2026-12-27T13:20:12.133Z",
+   "count": 103,
+   "lastSuccess": "2026-12-27T22:18:10.262Z",
    "seconds": 22.6
   },
   "landmark": {
    "status": "ok",
-   "count": 110,
-   "lastSuccess": "2026-12-27T13:20:12.674Z",
-   "seconds": 23
+   "count": 98,
+   "lastSuccess": "2026-12-27T22:18:12.663Z",
+   "seconds": 24.9
   }
  }
 }
