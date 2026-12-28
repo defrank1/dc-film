@@ -1,61 +1,61 @@
 {
- "generatedAt": "2026-12-27T22:18:15.719Z",
+ "generatedAt": "2026-12-28T06:38:28.107Z",
  "venues": {
   "miracle": {
    "status": "empty",
    "count": 0,
-   "lastSuccess": "2026-12-27T22:17:47.859Z",
-   "seconds": 0.2,
+   "lastSuccess": "2026-12-28T06:38:02.711Z",
+   "seconds": 0.5,
    "message": "no upcoming screenings listed"
   },
   "suns": {
    "status": "ok",
    "count": 3,
-   "lastSuccess": "2026-12-27T22:17:48.029Z",
-   "seconds": 0.3
+   "lastSuccess": "2026-12-28T06:38:03.152Z",
+   "seconds": 0.9
   },
   "4eye": {
    "status": "ok",
-   "count": 3,
-   "lastSuccess": "2026-12-27T22:17:48.061Z",
-   "seconds": 0.4
+   "count": 2,
+   "lastSuccess": "2026-12-28T06:38:03.216Z",
+   "seconds": 1
   },
   "afi": {
    "status": "ok",
-   "count": 261,
-   "lastSuccess": "2026-12-27T22:17:52.175Z",
-   "seconds": 4.6
+   "count": 256,
+   "lastSuccess": "2026-12-28T06:38:07.605Z",
+   "seconds": 5.5
+  },
+  "angelika": {
+   "status": "ok",
+   "count": 103,
+   "lastSuccess": "2026-12-28T06:38:10.856Z",
+   "seconds": 8.6
   },
   "loc": {
    "status": "empty",
    "count": 0,
-   "lastSuccess": "2026-12-27T22:17:53.498Z",
-   "seconds": 5.7,
+   "lastSuccess": "2026-12-28T06:38:14.961Z",
+   "seconds": 12.6,
    "message": "no upcoming screenings listed"
-  },
-  "angelika": {
-   "status": "ok",
-   "count": 107,
-   "lastSuccess": "2026-12-27T22:17:57.726Z",
-   "seconds": 10
   },
   "nga": {
    "status": "ok",
-   "count": 12,
-   "lastSuccess": "2026-12-27T22:17:59.037Z",
-   "seconds": 11.3
-  },
-  "avalon": {
-   "status": "ok",
-   "count": 103,
-   "lastSuccess": "2026-12-27T22:18:10.262Z",
-   "seconds": 22.6
+   "count": 11,
+   "lastSuccess": "2026-12-28T06:38:16.051Z",
+   "seconds": 13.8
   },
   "landmark": {
    "status": "ok",
-   "count": 98,
-   "lastSuccess": "2026-12-27T22:18:12.663Z",
-   "seconds": 24.9
+   "count": 87,
+   "lastSuccess": "2026-12-28T06:38:25.630Z",
+   "seconds": 23.3
+  },
+  "avalon": {
+   "status": "ok",
+   "count": 99,
+   "lastSuccess": "2026-12-28T06:38:28.087Z",
+   "seconds": 25.8
   }
  }
 }
