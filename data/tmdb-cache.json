@@ -17,6 +17,24 @@
    ]
   }
  },
+ "39-steps|1935": {
+  "at": "2026-12-28",
+  "q": "The 39 Steps",
+  "sig": "1935|Alfred Hitchcock||",
+  "data": {
+   "tmdbId": 260,
+   "title": "The 39 Steps",
+   "year": 1935,
+   "poster": "https://image.tmdb.org/t/p/w342/oC81jK6aAug4MA0xzYVngHmjsZS.jpg",
+   "director": "Alfred Hitchcock",
+   "runtime": 86,
+   "overview": "Richard Hanney has a rude awakening when a glamorous female spy falls into his bed - with a knife in her back. Having a bit of trouble explaining it all to Scotland Yard, he heads for the hills of Scotland to try to clear his name by locating the spy ring known as The 39 Steps.",
+   "genres": [
+    "Mystery",
+    "Thriller"
+   ]
+  }
+ },
  "48-hour-film-holiday-project|": {
   "at": "2026-11-16",
   "q": "The 48 Hour Film Holiday Project",
@@ -107,6 +125,25 @@
    ]
   }
  },
+ "alphaville|1965": {
+  "at": "2026-12-28",
+  "q": "Alphaville",
+  "sig": "1965|Jean-Luc Godard||",
+  "data": {
+   "tmdbId": 8072,
+   "title": "Alphaville",
+   "year": 1965,
+   "poster": "https://image.tmdb.org/t/p/w342/fFJP3D5fJDFxN7ChqSye1DZ0fTL.jpg",
+   "director": "Jean-Luc Godard",
+   "runtime": 99,
+   "overview": "Lemmy Caution is on a mission to eliminate Professor Von Braun, the creator of a malevolent computer that rules the city of Alphaville. Befriended by the scientist’s daughter Natasha, Lemmy must unravel the mysteries of the strictly logical Alpha 60 and teach Natasha the meaning of the word “love.”",
+   "genres": [
+    "Drama",
+    "Science Fiction",
+    "Mystery"
+   ]
+  }
+ },
  "american-doctor|2026": {
   "at": "2026-11-11",
   "q": "American Doctor",
@@ -157,6 +194,12 @@
     "Comedy"
    ]
   }
+ },
+ "angelika-members-exclusive-mystery-screening-january-6|": {
+  "at": "2026-12-28",
+  "q": "Angelika Members Exclusive Mystery Screening: January 6",
+  "sig": "|N/A||",
+  "data": null
  },
  "annual-raji-vaidya-memorial-lecture-beginning-and-beginning-again-by-robert-beavers|": {
   "at": "2026-12-06",
@@ -240,6 +283,61 @@
    "genres": [
     "Drama",
     "Comedy"
+   ]
+  }
+ },
+ "austin-powers-in-goldmember|2002": {
+  "at": "2026-12-28",
+  "q": "Austin Powers in Goldmember",
+  "sig": "2002|Jay Roach||",
+  "data": {
+   "tmdbId": 818,
+   "title": "Austin Powers in Goldmember",
+   "year": 2002,
+   "poster": "https://image.tmdb.org/t/p/w342/n8V61f1v7idya4WJzGEJNoIp9iL.jpg",
+   "director": "Jay Roach",
+   "runtime": 94,
+   "overview": "The world's most shagadelic spy continues his fight against Dr. Evil. This time, the diabolical doctor and his clone, Mini-Me, team up with a new foe—'70s kingpin Goldmember. While pursuing the team of villains to stop them from world domination, Austin gets help from his dad and an old girlfriend.",
+   "genres": [
+    "Comedy",
+    "Crime"
+   ]
+  }
+ },
+ "austin-powers-international-man-of-mystery|1997": {
+  "at": "2026-12-28",
+  "q": "Austin Powers: International Man of Mystery",
+  "sig": "1997|Jay Roach||",
+  "data": {
+   "tmdbId": 816,
+   "title": "Austin Powers: International Man of Mystery",
+   "year": 1997,
+   "poster": "https://image.tmdb.org/t/p/w342/5uD4dxNX8JKFjWKYMHyOsqhi5pN.jpg",
+   "director": "Jay Roach",
+   "runtime": 89,
+   "overview": "As a swinging fashion photographer by day and a groovy British superagent by night, Austin Powers is the '60s' most shagadelic spy. But can he stop megalomaniac Dr. Evil after the bald villain freezes himself and unthaws in the '90s? With the help of sexy sidekick Vanessa Kensington, he just might.",
+   "genres": [
+    "Comedy",
+    "Crime"
+   ]
+  }
+ },
+ "austin-powers-the-spy-who-shagged-me|1999": {
+  "at": "2026-12-28",
+  "q": "Austin Powers: The Spy Who Shagged Me",
+  "sig": "1999|Jay Roach||",
+  "data": {
+   "tmdbId": 817,
+   "title": "Austin Powers: The Spy Who Shagged Me",
+   "year": 1999,
+   "poster": "https://image.tmdb.org/t/p/w342/jiF7UShERJFn5RtgfBK2lIJrOTc.jpg",
+   "director": "Jay Roach",
+   "runtime": 95,
+   "overview": "When diabolical genius Dr. Evil travels back in time to steal superspy Austin Powers's ‘mojo,’ Austin must return to the swingin' '60s himself - with the help of American agent, Felicity Shagwell - to stop the dastardly plan. Once there, Austin faces off against Dr. Evil's army of minions to try to save the world in his own unbelievably groovy way.",
+   "genres": [
+    "Comedy",
+    "Adventure",
+    "Crime"
    ]
   }
  },
@@ -537,6 +635,24 @@
   "q": "Big Night",
   "sig": "|||",
   "data": null
+ },
+ "bird|1988": {
+  "at": "2026-12-28",
+  "q": "Bird",
+  "sig": "1988|Clint Eastwood||",
+  "data": {
+   "tmdbId": 24679,
+   "title": "Bird",
+   "year": 1988,
+   "poster": "https://image.tmdb.org/t/p/w342/rTCp6M98RQAxRl0x0guU9GlH7HS.jpg",
+   "director": "Clint Eastwood",
+   "runtime": 161,
+   "overview": "Saxophone player Charlie ‘Bird’ Parker comes to New York in 1940 and is quickly noticed for his remarkable way of playing. He becomes a drug addict but his loving wife Chan tries to help him.",
+   "genres": [
+    "Drama",
+    "Music"
+   ]
+  }
  },
  "bitter-christmas|": {
   "at": "2026-12-22",
@@ -1448,6 +1564,25 @@
    ]
   }
  },
+ "dressed-to-kill|1980": {
+  "at": "2026-12-28",
+  "q": "Dressed to Kill",
+  "sig": "1980|Brian De Palma||",
+  "data": {
+   "tmdbId": 11033,
+   "title": "Dressed to Kill",
+   "year": 1980,
+   "poster": "https://image.tmdb.org/t/p/w342/oy1m5dd44foNrxV8U9l6Walx82V.jpg",
+   "director": "Brian De Palma",
+   "runtime": 105,
+   "overview": "After witnessing a mysterious woman brutally slay a homemaker, prostitute Liz Blake finds herself trapped in a dangerous situation. While the police thinks she is the murderer, the real killer is intent on silencing her only witness.",
+   "genres": [
+    "Thriller",
+    "Mystery",
+    "Horror"
+   ]
+  }
+ },
  "dune-part-three-digital|2026": {
   "at": "2026-12-27",
   "q": "DUNE: PART THREE (Digital)",
@@ -1772,6 +1907,25 @@
    ]
   }
  },
+ "filibus|1915": {
+  "at": "2026-12-28",
+  "q": "Filibus",
+  "sig": "1915|Mario Roncoroni||",
+  "data": {
+   "tmdbId": 207036,
+   "title": "Filibus",
+   "year": 1915,
+   "poster": "https://image.tmdb.org/t/p/w342/jLIHytkdr4MX2YRD8pvZsDIk0Iw.jpg",
+   "director": "Mario Roncoroni",
+   "runtime": 79,
+   "overview": "The mysterious air pirate Filibus steals from the rich and then retreats to the safety of her airship, which is manned by a staff of mask-wearing lackeys who instantly obey her every command. When an esteemed detective sets out to investigate the thefts, Filibus attempts to frame him as the burglar, while also slipping between male and female disguises to romance the detective's sister.",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery"
+   ]
+  }
+ },
  "filipinana|2026": {
   "at": "2026-12-27",
   "q": "Filipiñana",
@@ -1964,6 +2118,24 @@
    "overview": "A documentary exploring the life and art of the most important woman artist of the 20th century, Georgia O'Keeffe, who became famous for her paintings of flowers and emerged as an iconic role model for women.",
    "genres": [
     "Documentary"
+   ]
+  }
+ },
+ "get-carter|1971": {
+  "at": "2026-12-28",
+  "q": "Get Carter",
+  "sig": "1971|Mike Hodges||",
+  "data": {
+   "tmdbId": 1485,
+   "title": "Get Carter",
+   "year": 1971,
+   "poster": "https://image.tmdb.org/t/p/w342/suvNK1hd7LnVhsumteyflDGlrgL.jpg",
+   "director": "Mike Hodges",
+   "runtime": 112,
+   "overview": "Jack Carter is a small-time hood working in London. When word reaches him of his brother's death, he travels to Newcastle to attend the funeral. Refusing to accept the police report of suicide, Carter seeks out his brother’s friends and acquaintances to learn who murdered his sibling and why.",
+   "genres": [
+    "Crime",
+    "Thriller"
    ]
   }
  },
@@ -2884,6 +3056,23 @@
    ]
   }
  },
+ "ipcress-file|1965": {
+  "at": "2026-12-28",
+  "q": "The Ipcress File",
+  "sig": "1965|Sidney J. Furie||",
+  "data": {
+   "tmdbId": 15247,
+   "title": "The Ipcress File",
+   "year": 1965,
+   "poster": "https://image.tmdb.org/t/p/w342/iCNRK7NVhBvNpiyMRmCpTBFNoLO.jpg",
+   "director": "Sidney J. Furie",
+   "runtime": 109,
+   "overview": "Sly and dry intelligence agent Harry Palmer is tasked with investigating British Intelligence security, and is soon enmeshed in a world of double-dealing, kidnap and murder when he finds a traitor operating at the heart of the secret service.",
+   "genres": [
+    "Thriller"
+   ]
+  }
+ },
  "iron-boy|": {
   "at": "2026-11-11",
   "q": "Iron Boy",
@@ -3208,6 +3397,24 @@
    ]
   }
  },
+ "le-petit-soldat|1963": {
+  "at": "2026-12-28",
+  "q": "Le Petit Soldat",
+  "sig": "1963|Jean-Luc Godard||",
+  "data": {
+   "tmdbId": 50785,
+   "title": "Le Petit Soldat",
+   "year": 1963,
+   "poster": "https://image.tmdb.org/t/p/w342/xgPe4sQBi3ST45kIcP9GEaGHxyq.jpg",
+   "director": "Jean-Luc Godard",
+   "runtime": 87,
+   "overview": "Despite his lack of political convictions, photojournalist Bruno Forestier is roped into a paramilitary group waging a shadow war in Geneva against the Algerian independence movement.",
+   "genres": [
+    "Drama",
+    "Romance"
+   ]
+  }
+ },
  "leonora-in-the-morning-light|": {
   "at": "2026-12-25",
   "q": "Leonora in the Morning Light",
@@ -3525,6 +3732,25 @@
    ]
   }
  },
+ "lust-caution|2007": {
+  "at": "2026-12-28",
+  "q": "Lust, Caution",
+  "sig": "2007|Ang Lee||",
+  "data": {
+   "tmdbId": 4588,
+   "title": "Lust, Caution",
+   "year": 2007,
+   "poster": "https://image.tmdb.org/t/p/w342/6c1tqfJEBuIyhQC19SLlLQAUAvJ.jpg",
+   "director": "Ang Lee",
+   "runtime": 158,
+   "overview": "During World War II, a secret agent must seduce, then assassinate an official  who works for the Japanese puppet government in Shanghai. Her mission becomes clouded when she finds herself falling in love with the man she is assigned to kill.",
+   "genres": [
+    "Action",
+    "Drama",
+    "Romance"
+   ]
+  }
+ },
  "man-of-his-time|2026": {
   "at": "2026-11-11",
   "q": "A Man of His Time",
@@ -3596,6 +3822,24 @@
     "Science Fiction",
     "Drama",
     "Fantasy"
+   ]
+  }
+ },
+ "man-who-would-be-king|1975": {
+  "at": "2026-12-28",
+  "q": "The Man Who Would Be King",
+  "sig": "1975|John Huston||",
+  "data": {
+   "tmdbId": 983,
+   "title": "The Man Who Would Be King",
+   "year": 1975,
+   "poster": "https://image.tmdb.org/t/p/w342/1FCpHiZSez9iaLpDmvyrNt9lBua.jpg",
+   "director": "John Huston",
+   "runtime": 129,
+   "overview": "Tired of life as soldiers, Peachy Carnehan and Danny Dravot travel to the isolated land of Kafiristan, where they are ultimately embraced by the people and revered as rulers. After a series of misunderstandings, the natives come to believe that Dravot is a god, but he and Carnehan can't keep up their deception forever.",
+   "genres": [
+    "Adventure",
+    "Drama"
    ]
   }
  },
@@ -3684,6 +3928,24 @@
    "genres": [
     "Comedy",
     "Horror"
+   ]
+  }
+ },
+ "metropolis|1927": {
+  "at": "2026-12-28",
+  "q": "Metropolis",
+  "sig": "1927|Fritz Lang||",
+  "data": {
+   "tmdbId": 19,
+   "title": "Metropolis",
+   "year": 1927,
+   "poster": "https://image.tmdb.org/t/p/w342/kr9wXRN23zLuWJIelahas1mtnYj.jpg",
+   "director": "Fritz Lang",
+   "runtime": 148,
+   "overview": "In a futuristic city sharply divided between the rich and the poor, the son of the city's mastermind meets a prophet who predicts the coming of a savior to mediate their differences.",
+   "genres": [
+    "Drama",
+    "Science Fiction"
    ]
   }
  },
@@ -4320,6 +4582,23 @@
    "overview": "The inspiring journey of Estonian track bicycle racer Erika Salumäe, as she navigates the pressures of fame, personal sacrifice, and national pride, redefining resilience in the pursuit of her Olympic dreams.",
    "genres": [
     "Drama"
+   ]
+  }
+ },
+ "outlaw-josey-wales|1976": {
+  "at": "2026-12-28",
+  "q": "The Outlaw Josey Wales",
+  "sig": "1976|Clint Eastwood||",
+  "data": {
+   "tmdbId": 10747,
+   "title": "The Outlaw Josey Wales",
+   "year": 1976,
+   "poster": "https://image.tmdb.org/t/p/w342/92BZIFPbyCPNhExyFScxA3xF1dy.jpg",
+   "director": "Clint Eastwood",
+   "runtime": 135,
+   "overview": "After avenging his family's brutal murder, Wales is pursued by a pack of soldiers. He prefers to travel alone, but ragtag outcasts are drawn to him - and Wales can't bring himself to leave them unprotected.",
+   "genres": [
+    "Western"
    ]
   }
  },
@@ -5007,6 +5286,23 @@
    ]
   }
  },
+ "rate-it-x|1986": {
+  "at": "2026-12-28",
+  "q": "Rate It X",
+  "sig": "1986|Lucy Winer, Paula de Koenigsberg||",
+  "data": {
+   "tmdbId": 276786,
+   "title": "Rate It X",
+   "year": 1986,
+   "poster": "https://image.tmdb.org/t/p/w342/pvQ7Ii7OEjvB1D7w0wgglpuHYbS.jpg",
+   "director": "Lucy Winer, Paula de Koenigsberg",
+   "runtime": 93,
+   "overview": "Rate It X is a bitingly funny and disarming journey through the landscape of American sexism. Men only are interviewed by the two filmmakers in a witty montage of free-wheeling encounters. Pornographers, corporate executives, a funeral parlor director and Santa Claus are among those who reveal more than they intended. A surprisingly candid view of men's feelings towards women 15 years after the…",
+   "genres": [
+    "Documentary"
+   ]
+  }
+ },
  "ray-gunn|": {
   "at": "2026-12-16",
   "q": "Ray Gunn",
@@ -5063,21 +5359,10 @@
   }
  },
  "renoir-and-love|": {
-  "at": "2026-11-24",
-  "q": "Renoir & Love",
-  "sig": "||tt43754565|",
-  "data": {
-   "tmdbId": 1747216,
-   "title": "Renoir & Love",
-   "year": 2027,
-   "poster": "https://image.tmdb.org/t/p/w342/50h9zwCwzrTgnaHJ1GZwT5UyuMV.jpg",
-   "director": "Ali Ray",
-   "runtime": 90,
-   "overview": "Pierre-Auguste Renoir is one of the world’s favourite artists, a founding member of the Impressionist movement and a constantly evolving artist. With exclusive access to the National Gallery’s new exciting show of the same name (3 October 2026 – 31 January 2027), Exhibition on Screen will bring Renoir’s world class works to cinema audiences. Be transported back to a Parisian summer of love…",
-   "genres": [
-    "Documentary"
-   ]
-  }
+  "at": "2026-12-28",
+  "q": "Renoir and Love",
+  "sig": "|||",
+  "data": null
  },
  "renoir-and-love|2027": {
   "at": "2026-12-26",
@@ -5433,6 +5718,25 @@
     "Comedy",
     "Drama",
     "Romance"
+   ]
+  }
+ },
+ "sneakers|1992": {
+  "at": "2026-12-28",
+  "q": "Sneakers",
+  "sig": "1992|Phil Alden Robinson||",
+  "data": {
+   "tmdbId": 2322,
+   "title": "Sneakers",
+   "year": 1992,
+   "poster": "https://image.tmdb.org/t/p/w342/l2pIGwCvpZEpBuMb55YBl6A04Jv.jpg",
+   "director": "Phil Alden Robinson",
+   "runtime": 125,
+   "overview": "When shadowy U.S. intelligence agents blackmail a reformed computer hacker and his eccentric team of security experts into stealing a code-breaking 'black box' from a Soviet-funded genius, they uncover a bigger conspiracy. Now, he and his 'sneakers' must save themselves and the world economy by retrieving the box from their blackmailers.",
+   "genres": [
+    "Comedy",
+    "Crime",
+    "Drama"
    ]
   }
  },
@@ -6413,6 +6717,24 @@
    ]
   }
  },
+ "white-hunter-black-heart|1990": {
+  "at": "2026-12-28",
+  "q": "White Hunter, Black Heart",
+  "sig": "1990|Clint Eastwood||",
+  "data": {
+   "tmdbId": 28761,
+   "title": "White Hunter, Black Heart",
+   "year": 1990,
+   "poster": "https://image.tmdb.org/t/p/w342/ppO7yFEqxuYqauKKJy43BLmiKGs.jpg",
+   "director": "Clint Eastwood",
+   "runtime": 112,
+   "overview": "Renowned filmmaker John Wilson travels to Africa to direct a new movie, but constantly leaves to hunt elephants and other game, to the dismay of his cast and crew. He eventually becomes obsessed with hunting down and killing one specific elephant.",
+   "genres": [
+    "Adventure",
+    "Drama"
+   ]
+  }
+ },
  "who-is-still-alive|2026": {
   "at": "2026-11-28",
   "q": "Who Is Still Alive",
@@ -6518,6 +6840,25 @@
     "Romance",
     "Fantasy",
     "Comedy"
+   ]
+  }
+ },
+ "wife-of-a-spy|2020": {
+  "at": "2026-12-28",
+  "q": "Wife of a Spy",
+  "sig": "2020|Kiyoshi Kurosawa||",
+  "data": {
+   "tmdbId": 688301,
+   "title": "Wife of a Spy",
+   "year": 2020,
+   "poster": "https://image.tmdb.org/t/p/w342/A3lmLpCmeYiZQMP4ZzlmrDDKeE8.jpg",
+   "director": "Kiyoshi Kurosawa",
+   "runtime": 114,
+   "overview": "It’s 1940, and the population of Japan is divided over its entry into World War II. Satoko, the wife of a fabric merchant, is devoted to her husband but is beginning to suspect he’s up to something. Soon she allows herself to be drawn into a game in which she enigmatically conceals her intentions.",
+   "genres": [
+    "Drama",
+    "War",
+    "Thriller"
    ]
   }
  },

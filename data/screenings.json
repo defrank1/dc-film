@@ -1,6 +1,20 @@
 {
- "lastUpdated": "2026-12-28T06:38:28.107Z",
+ "lastUpdated": "2026-12-28T22:30:21.649Z",
  "films": {
+  "39-steps-1935": {
+   "title": "The 39 Steps",
+   "year": 1935,
+   "director": "Alfred Hitchcock",
+   "runtime": 86,
+   "poster": "https://image.tmdb.org/t/p/w342/oC81jK6aAug4MA0xzYVngHmjsZS.jpg",
+   "overview": "Richard Hanney has a rude awakening when a glamorous female spy falls into his bed - with a knife in her back. Having a bit of trouble explaining it all to Scotland Yard, he heads for the hills of Scotland to try to clear his name by locating the spy ring known as The 39 Steps.",
+   "genres": [
+    "Mystery",
+    "Thriller"
+   ],
+   "tmdbId": 260,
+   "rep": true
+  },
   "all-of-a-sudden-2026": {
    "title": "All of a Sudden",
    "year": 2026,
@@ -13,11 +27,32 @@
    ],
    "tmdbId": 1476614
   },
+  "alphaville-1965": {
+   "title": "Alphaville",
+   "year": 1965,
+   "director": "Jean-Luc Godard",
+   "runtime": 99,
+   "poster": "https://image.tmdb.org/t/p/w342/fFJP3D5fJDFxN7ChqSye1DZ0fTL.jpg",
+   "overview": "Lemmy Caution is on a mission to eliminate Professor Von Braun, the creator of a malevolent computer that rules the city of Alphaville. Befriended by the scientist’s daughter Natasha, Lemmy must unravel the mysteries of the strictly logical Alpha 60 and teach Natasha the meaning of the word “love.”",
+   "genres": [
+    "Drama",
+    "Science Fiction",
+    "Mystery"
+   ],
+   "tmdbId": 8072,
+   "rep": true
+  },
   "american-michelangelo-finding-constantino-brumidi": {
    "title": "American Michelangelo: Finding Constantino Brumidi",
    "runtime": 55,
    "overview": "Italian artist Constantino Brumidi had a unique ability to translate the values of a young American democracy using the highest traditions of Italian painting. This cinematic journey through Brumidi’s artistic legacy examines his remarkable body of work in the US Capitol and the White House, including majestic frescoes in the Capitol Rotunda and the Senate Corridors. Through a series of…",
    "tmdbId": 1884194
+  },
+  "angelika-members-exclusive-mystery-screening-january-6": {
+   "title": "Angelika Members Exclusive Mystery Screening: January 6",
+   "director": "N/A",
+   "runtime": 107,
+   "poster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/32178-oj.jpg"
   },
   "apartment-1960": {
    "title": "The Apartment",
@@ -46,6 +81,49 @@
     "Comedy"
    ],
    "tmdbId": 1492198
+  },
+  "austin-powers-in-goldmember-2002": {
+   "title": "Austin Powers in Goldmember",
+   "year": 2002,
+   "director": "Jay Roach",
+   "runtime": 94,
+   "poster": "https://image.tmdb.org/t/p/w342/n8V61f1v7idya4WJzGEJNoIp9iL.jpg",
+   "overview": "The world's most shagadelic spy continues his fight against Dr. Evil. This time, the diabolical doctor and his clone, Mini-Me, team up with a new foe—'70s kingpin Goldmember. While pursuing the team of villains to stop them from world domination, Austin gets help from his dad and an old girlfriend.",
+   "genres": [
+    "Comedy",
+    "Crime"
+   ],
+   "tmdbId": 818,
+   "rep": true
+  },
+  "austin-powers-international-man-of-mystery-1997": {
+   "title": "Austin Powers: International Man of Mystery",
+   "year": 1997,
+   "director": "Jay Roach",
+   "runtime": 89,
+   "poster": "https://image.tmdb.org/t/p/w342/5uD4dxNX8JKFjWKYMHyOsqhi5pN.jpg",
+   "overview": "As a swinging fashion photographer by day and a groovy British superagent by night, Austin Powers is the '60s' most shagadelic spy. But can he stop megalomaniac Dr. Evil after the bald villain freezes himself and unthaws in the '90s? With the help of sexy sidekick Vanessa Kensington, he just might.",
+   "genres": [
+    "Comedy",
+    "Crime"
+   ],
+   "tmdbId": 816,
+   "rep": true
+  },
+  "austin-powers-the-spy-who-shagged-me-1999": {
+   "title": "Austin Powers: The Spy Who Shagged Me",
+   "year": 1999,
+   "director": "Jay Roach",
+   "runtime": 95,
+   "poster": "https://image.tmdb.org/t/p/w342/jiF7UShERJFn5RtgfBK2lIJrOTc.jpg",
+   "overview": "When diabolical genius Dr. Evil travels back in time to steal superspy Austin Powers's ‘mojo,’ Austin must return to the swingin' '60s himself - with the help of American agent, Felicity Shagwell - to stop the dastardly plan. Once there, Austin faces off against Dr. Evil's army of minions to try to save the world in his own unbelievably groovy way.",
+   "genres": [
+    "Comedy",
+    "Adventure",
+    "Crime"
+   ],
+   "tmdbId": 817,
+   "rep": true
   },
   "avengers-doomsday-2026": {
    "title": "Avengers: Doomsday",
@@ -89,6 +167,20 @@
     "History"
    ],
    "tmdbId": 1050981
+  },
+  "bird-1988": {
+   "title": "Bird",
+   "year": 1988,
+   "director": "Clint Eastwood",
+   "runtime": 161,
+   "poster": "https://image.tmdb.org/t/p/w342/rTCp6M98RQAxRl0x0guU9GlH7HS.jpg",
+   "overview": "Saxophone player Charlie ‘Bird’ Parker comes to New York in 1940 and is quickly noticed for his remarkable way of playing. He becomes a drug addict but his loving wife Chan tries to help him.",
+   "genres": [
+    "Drama",
+    "Music"
+   ],
+   "tmdbId": 24679,
+   "rep": true
   },
   "black-art-in-the-absence-of-light-2021": {
    "title": "Black Art: In the Absence of Light",
@@ -144,21 +236,6 @@
    ],
    "tmdbId": 1165366
   },
-  "de-gaulle-part-ii-liberty-2026": {
-   "title": "De Gaulle – Part II: Liberty",
-   "year": 2026,
-   "director": "Antonin Baudry",
-   "runtime": 159,
-   "poster": "https://image.tmdb.org/t/p/w342/297x0HIqSCp19pN9wlduK9PONRv.jpg",
-   "still": "https://www.theavalon.org/wp-content/uploads/2026/12/degaullepart2FEATURED2web-300x162.jpg",
-   "overview": "While World War II is raging, General De Gaulle seeks to convince the world that the battle for France not lost. Reality seems determined to prove him wrong. Yet, little by little, resistance fighters, rebellious students and determined soldiers rise up. Their faith, audacity and thirst for freedom defy what history seemed to have written in advance.",
-   "genres": [
-    "Drama",
-    "War",
-    "History"
-   ],
-   "tmdbId": 1165369
-  },
   "debut-2026": {
    "title": "The Debut",
    "year": 2026,
@@ -173,6 +250,21 @@
     "Drama"
    ],
    "tmdbId": 1391239
+  },
+  "dressed-to-kill-1980": {
+   "title": "Dressed to Kill",
+   "year": 1980,
+   "director": "Brian De Palma",
+   "runtime": 105,
+   "poster": "https://image.tmdb.org/t/p/w342/oy1m5dd44foNrxV8U9l6Walx82V.jpg",
+   "overview": "After witnessing a mysterious woman brutally slay a homemaker, prostitute Liz Blake finds herself trapped in a dangerous situation. While the police thinks she is the murderer, the real killer is intent on silencing her only witness.",
+   "genres": [
+    "Thriller",
+    "Mystery",
+    "Horror"
+   ],
+   "tmdbId": 11033,
+   "rep": true
   },
   "dune-part-three-2026": {
    "title": "Dune: Part Three",
@@ -206,6 +298,21 @@
     "Drama"
    ],
    "tmdbId": 1599230
+  },
+  "filibus-1915": {
+   "title": "Filibus",
+   "year": 1915,
+   "director": "Mario Roncoroni",
+   "runtime": 79,
+   "poster": "https://image.tmdb.org/t/p/w342/jLIHytkdr4MX2YRD8pvZsDIk0Iw.jpg",
+   "overview": "The mysterious air pirate Filibus steals from the rich and then retreats to the safety of her airship, which is manned by a staff of mask-wearing lackeys who instantly obey her every command. When an esteemed detective sets out to investigate the thefts, Filibus attempts to frame him as the burglar, while also slipping between male and female disguises to romance the detective's sister.",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery"
+   ],
+   "tmdbId": 207036,
+   "rep": true
   },
   "filipinana-2026": {
    "title": "Filipiñana",
@@ -247,6 +354,20 @@
     "Comedy"
    ],
    "tmdbId": 1457866
+  },
+  "get-carter-1971": {
+   "title": "Get Carter",
+   "year": 1971,
+   "director": "Mike Hodges",
+   "runtime": 112,
+   "poster": "https://image.tmdb.org/t/p/w342/suvNK1hd7LnVhsumteyflDGlrgL.jpg",
+   "overview": "Jack Carter is a small-time hood working in London. When word reaches him of his brother's death, he travels to Newcastle to attend the funeral. Refusing to accept the police report of suicide, Carter seeks out his brother’s friends and acquaintances to learn who murdered his sibling and why.",
+   "genres": [
+    "Crime",
+    "Thriller"
+   ],
+   "tmdbId": 1485,
+   "rep": true
   },
   "hay-fever-2027": {
    "title": "Hay Fever",
@@ -343,6 +464,19 @@
    ],
    "tmdbId": 950028
   },
+  "ipcress-file-1965": {
+   "title": "The Ipcress File",
+   "year": 1965,
+   "director": "Sidney J. Furie",
+   "runtime": 109,
+   "poster": "https://image.tmdb.org/t/p/w342/iCNRK7NVhBvNpiyMRmCpTBFNoLO.jpg",
+   "overview": "Sly and dry intelligence agent Harry Palmer is tasked with investigating British Intelligence security, and is soon enmeshed in a world of double-dealing, kidnap and murder when he finds a traitor operating at the heart of the secret service.",
+   "genres": [
+    "Thriller"
+   ],
+   "tmdbId": 15247,
+   "rep": true
+  },
   "is-god-is-2026": {
    "title": "Is God Is",
    "year": 2026,
@@ -435,6 +569,20 @@
    ],
    "tmdbId": 1154730
   },
+  "le-petit-soldat-1963": {
+   "title": "Le Petit Soldat",
+   "year": 1963,
+   "director": "Jean-Luc Godard",
+   "runtime": 87,
+   "poster": "https://image.tmdb.org/t/p/w342/xgPe4sQBi3ST45kIcP9GEaGHxyq.jpg",
+   "overview": "Despite his lack of political convictions, photojournalist Bruno Forestier is roped into a paramilitary group waging a shadow war in Geneva against the Algerian independence movement.",
+   "genres": [
+    "Drama",
+    "Romance"
+   ],
+   "tmdbId": 50785,
+   "rep": true
+  },
   "leonora-in-the-morning-light-2025": {
    "title": "Leonora in the Morning Light",
    "year": 2025,
@@ -471,6 +619,21 @@
    "overview": "Renowned documentarian Sam Pollard tells the astonishing, inspiring story of the Lorraine Motel in Memphis, Tennessee, site of the assassination of Reverend Martin Luther King, Jr., and its remarkable owners, Walter and Loree Bailey.",
    "tmdbId": 1674132
   },
+  "lust-caution-2007": {
+   "title": "Lust, Caution",
+   "year": 2007,
+   "director": "Ang Lee",
+   "runtime": 158,
+   "poster": "https://image.tmdb.org/t/p/w342/6c1tqfJEBuIyhQC19SLlLQAUAvJ.jpg",
+   "overview": "During World War II, a secret agent must seduce, then assassinate an official  who works for the Japanese puppet government in Shanghai. Her mission becomes clouded when she finds herself falling in love with the man she is assigned to kill.",
+   "genres": [
+    "Action",
+    "Drama",
+    "Romance"
+   ],
+   "tmdbId": 4588,
+   "rep": true
+  },
   "man-who-fell-to-earth-1976": {
    "title": "The Man Who Fell to Earth",
    "year": 1976,
@@ -484,6 +647,20 @@
     "Fantasy"
    ],
    "tmdbId": 991,
+   "rep": true
+  },
+  "man-who-would-be-king-1975": {
+   "title": "The Man Who Would Be King",
+   "year": 1975,
+   "director": "John Huston",
+   "runtime": 129,
+   "poster": "https://image.tmdb.org/t/p/w342/1FCpHiZSez9iaLpDmvyrNt9lBua.jpg",
+   "overview": "Tired of life as soldiers, Peachy Carnehan and Danny Dravot travel to the isolated land of Kafiristan, where they are ultimately embraced by the people and revered as rulers. After a series of misunderstandings, the natives come to believe that Dravot is a god, but he and Carnehan can't keep up their deception forever.",
+   "genres": [
+    "Adventure",
+    "Drama"
+   ],
+   "tmdbId": 983,
    "rep": true
   },
   "march-forth-2026": {
@@ -509,6 +686,20 @@
     "Thriller"
    ],
    "tmdbId": 77,
+   "rep": true
+  },
+  "metropolis-1927": {
+   "title": "Metropolis",
+   "year": 1927,
+   "director": "Fritz Lang",
+   "runtime": 148,
+   "poster": "https://image.tmdb.org/t/p/w342/kr9wXRN23zLuWJIelahas1mtnYj.jpg",
+   "overview": "In a futuristic city sharply divided between the rich and the poor, the son of the city's mastermind meets a prophet who predicts the coming of a savior to mediate their differences.",
+   "genres": [
+    "Drama",
+    "Science Fiction"
+   ],
+   "tmdbId": 19,
    "rep": true
   },
   "metropolitan-1990": {
@@ -538,20 +729,18 @@
    ],
    "tmdbId": 1526134
   },
-  "paper-tiger-2026": {
-   "title": "Paper Tiger",
-   "year": 2026,
-   "director": "James Gray",
-   "runtime": 115,
-   "poster": "https://image.tmdb.org/t/p/w342/p6oLmq5KmuWY6uRXBQBL2q30jia.jpg",
-   "still": "https://www.theavalon.org/wp-content/uploads/2026/12/papertigerFEATUREDweb-300x155.jpg",
-   "overview": "Two brothers become entangled in a scheme that turns out to be too good to be true. As they try to navigate their way through the dangerous world of the Russian mafia, family bonds begin to fray with life-altering consequences.",
+  "outlaw-josey-wales-1976": {
+   "title": "The Outlaw Josey Wales",
+   "year": 1976,
+   "director": "Clint Eastwood",
+   "runtime": 135,
+   "poster": "https://image.tmdb.org/t/p/w342/92BZIFPbyCPNhExyFScxA3xF1dy.jpg",
+   "overview": "After avenging his family's brutal murder, Wales is pursued by a pack of soldiers. He prefers to travel alone, but ragtag outcasts are drawn to him - and Wales can't bring himself to leave them unprotected.",
    "genres": [
-    "Crime",
-    "Drama",
-    "Thriller"
+    "Western"
    ],
-   "tmdbId": 1381273
+   "tmdbId": 10747,
+   "rep": true
   },
   "paris-was-a-woman-1996": {
    "title": "Paris Was a Woman",
@@ -608,6 +797,19 @@
    "tmdbId": 2493,
    "rep": true
   },
+  "rate-it-x-1986": {
+   "title": "Rate It X",
+   "year": 1986,
+   "director": "Lucy Winer, Paula de Koenigsberg",
+   "runtime": 93,
+   "poster": "https://image.tmdb.org/t/p/w342/pvQ7Ii7OEjvB1D7w0wgglpuHYbS.jpg",
+   "overview": "Rate It X is a bitingly funny and disarming journey through the landscape of American sexism. Men only are interviewed by the two filmmakers in a witty montage of free-wheeling encounters. Pornographers, corporate executives, a funeral parlor director and Santa Claus are among those who reveal more than they intended. A surprisingly candid view of men's feelings towards women 15 years after the…",
+   "genres": [
+    "Documentary"
+   ],
+   "tmdbId": 276786,
+   "rep": true
+  },
   "remembering-diane-keaton-1977": {
    "title": "Remembering Diane Keaton",
    "year": 1977,
@@ -624,18 +826,8 @@
    "tmdbId": 703,
    "rep": true
   },
-  "renoir-and-love-2027": {
-   "title": "Renoir & Love",
-   "year": 2027,
-   "director": "Ali Ray",
-   "runtime": 90,
-   "poster": "https://image.tmdb.org/t/p/w342/50h9zwCwzrTgnaHJ1GZwT5UyuMV.jpg",
-   "still": "https://www.theavalon.org/wp-content/uploads/2026/11/renoirloveFEATUREDweb-300x177.jpg",
-   "overview": "Pierre-Auguste Renoir is one of the world’s favourite artists, a founding member of the Impressionist movement and a constantly evolving artist. With exclusive access to the National Gallery’s new exciting show of the same name (3 October 2026 – 31 January 2027), Exhibition on Screen will bring Renoir’s world class works to cinema audiences. Be transported back to a Parisian summer of love…",
-   "genres": [
-    "Documentary"
-   ],
-   "tmdbId": 1747216
+  "renoir-and-love": {
+   "title": "Renoir and Love"
   },
   "requiem-2006": {
    "title": "Requiem",
@@ -675,6 +867,21 @@
     "Family"
    ],
    "tmdbId": 1301421
+  },
+  "sneakers-1992": {
+   "title": "Sneakers",
+   "year": 1992,
+   "director": "Phil Alden Robinson",
+   "runtime": 125,
+   "poster": "https://image.tmdb.org/t/p/w342/l2pIGwCvpZEpBuMb55YBl6A04Jv.jpg",
+   "overview": "When shadowy U.S. intelligence agents blackmail a reformed computer hacker and his eccentric team of security experts into stealing a code-breaking 'black box' from a Soviet-funded genius, they uncover a bigger conspiracy. Now, he and his 'sneakers' must save themselves and the world economy by retrieving the box from their blackmailers.",
+   "genres": [
+    "Comedy",
+    "Crime",
+    "Drama"
+   ],
+   "tmdbId": 2322,
+   "rep": true
   },
   "soul-patrol-2026": {
    "title": "Soul Patrol",
@@ -779,6 +986,20 @@
    "tmdbId": 639,
    "rep": true
   },
+  "white-hunter-black-heart-1990": {
+   "title": "White Hunter, Black Heart",
+   "year": 1990,
+   "director": "Clint Eastwood",
+   "runtime": 112,
+   "poster": "https://image.tmdb.org/t/p/w342/ppO7yFEqxuYqauKKJy43BLmiKGs.jpg",
+   "overview": "Renowned filmmaker John Wilson travels to Africa to direct a new movie, but constantly leaves to hunt elephants and other game, to the dismay of his cast and crew. He eventually becomes obsessed with hunting down and killing one specific elephant.",
+   "genres": [
+    "Adventure",
+    "Drama"
+   ],
+   "tmdbId": 28761,
+   "rep": true
+  },
   "wicker-2026": {
    "title": "Wicker",
    "year": 2026,
@@ -792,6 +1013,21 @@
     "Comedy"
    ],
    "tmdbId": 1195803
+  },
+  "wife-of-a-spy-2020": {
+   "title": "Wife of a Spy",
+   "year": 2020,
+   "director": "Kiyoshi Kurosawa",
+   "runtime": 114,
+   "poster": "https://image.tmdb.org/t/p/w342/A3lmLpCmeYiZQMP4ZzlmrDDKeE8.jpg",
+   "overview": "It’s 1940, and the population of Japan is divided over its entry into World War II. Satoko, the wife of a fabric merchant, is devoted to her husband but is beginning to suspect he’s up to something. Soon she allows herself to be drawn into a game in which she enigmatically conceals her intentions.",
+   "genres": [
+    "Drama",
+    "War",
+    "Thriller"
+   ],
+   "tmdbId": 688301,
+   "rep": true
   },
   "wildwood-2026": {
    "title": "Wildwood",
@@ -851,296 +1087,6 @@
  },
  "screenings": [
   {
-   "film": "dune-part-three-2026",
-   "title": "Dune: Part Three",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
-   "date": "2026-12-28",
-   "time": "10:15",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/dune-part-three",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/27754-oj.jpg"
-  },
-  {
-   "film": "avengers-doomsday-2026",
-   "title": "Avengers: Doomsday",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
-   "date": "2026-12-28",
-   "time": "10:30",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/avengers-doomsday",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
-  },
-  {
-   "film": "debut-2026",
-   "title": "The Debut",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
-   "date": "2026-12-28",
-   "time": "10:45",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/the-debut",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/30806-oj.jpg"
-  },
-  {
-   "film": "werwulf-2026",
-   "title": "Werwulf",
-   "venueId": "afi",
-   "venue": "AFI Silver Theatre",
-   "date": "2026-12-28",
-   "time": "11:15",
-   "ticketLink": "https://silver.afi.com/movies/detail/0100005834",
-   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005834?referenceScheme=HeadOffice&allowPlaceHolder=true"
-  },
-  {
-   "film": "tender-loving-care-2026",
-   "title": "Tender Loving Care",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2026-12-28",
-   "time": "11:30",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=676067~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/tender-loving-care"
-  },
-  {
-   "film": "elsinore-2026",
-   "title": "Elsinore",
-   "venueId": "afi",
-   "venue": "AFI Silver Theatre",
-   "date": "2026-12-28",
-   "time": "11:50",
-   "ticketLink": "https://silver.afi.com/movies/detail/0100005837",
-   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005837?referenceScheme=HeadOffice&allowPlaceHolder=true"
-  },
-  {
-   "film": "debut-2026",
-   "title": "The Debut",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2026-12-28",
-   "time": "12:00",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=676024~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/the-debut"
-  },
-  {
-   "film": "dune-part-three-digital-2026",
-   "title": "DUNE: PART THREE (Digital)",
-   "venueId": "afi",
-   "venue": "AFI Silver Theatre",
-   "date": "2026-12-28",
-   "time": "12:15",
-   "ticketLink": "https://silver.afi.com/movies/detail/0100005835"
-  },
-  {
-   "film": "possible-love-2026",
-   "title": "Possible Love",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-28",
-   "time": "12:25",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "avengers-doomsday-2026",
-   "title": "Avengers: Doomsday",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-28",
-   "time": "12:40",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "dune-part-three-2026",
-   "title": "Dune: Part Three",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-28",
-   "time": "12:50",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "dune-part-three-2026",
-   "title": "Dune: Part Three",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
-   "date": "2026-12-28",
-   "time": "13:10",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/dune-part-three",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/27754-oj.jpg",
-   "note": "Open Captions"
-  },
-  {
-   "film": "jumanji-open-world-2026",
-   "title": "Jumanji: Open World",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-28",
-   "time": "13:10",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "werwulf-2026",
-   "title": "Werwulf",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-28",
-   "time": "13:20",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "debut-2026",
-   "title": "The Debut",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
-   "date": "2026-12-28",
-   "time": "13:25",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/the-debut",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/30806-oj.jpg"
-  },
-  {
-   "film": "avengers-doomsday-2026",
-   "title": "Avengers: Doomsday",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-28",
-   "time": "13:40",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "avengers-doomsday-2026",
-   "title": "Avengers: Doomsday",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
-   "date": "2026-12-28",
-   "time": "13:45",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/avengers-doomsday",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
-  },
-  {
-   "film": "werwulf-2026",
-   "title": "Werwulf",
-   "venueId": "afi",
-   "venue": "AFI Silver Theatre",
-   "date": "2026-12-28",
-   "time": "13:45",
-   "ticketLink": "https://silver.afi.com/movies/detail/0100005834",
-   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005834?referenceScheme=HeadOffice&allowPlaceHolder=true"
-  },
-  {
-   "film": "tender-loving-care-2026",
-   "title": "Tender Loving Care",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2026-12-28",
-   "time": "14:00",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=676068~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/tender-loving-care"
-  },
-  {
-   "film": "all-of-a-sudden-2026",
-   "title": "All of a Sudden",
-   "venueId": "afi",
-   "venue": "AFI Silver Theatre",
-   "date": "2026-12-28",
-   "time": "14:15",
-   "ticketLink": "https://silver.afi.com/movies/detail/0100005786",
-   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005786?referenceScheme=HeadOffice&allowPlaceHolder=true"
-  },
-  {
-   "film": "debut-2026",
-   "title": "The Debut",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2026-12-28",
-   "time": "14:30",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=676025~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/the-debut"
-  },
-  {
-   "film": "further-mis-adventures-of-cliff-booth-2026",
-   "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-28",
-   "time": "15:40",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "dune-part-three-2026",
-   "title": "Dune: Part Three",
-   "venueId": "afi",
-   "venue": "AFI Silver Theatre",
-   "date": "2026-12-28",
-   "time": "15:45",
-   "ticketLink": "https://silver.afi.com/movies/detail/0100005655",
-   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005655?referenceScheme=HeadOffice&allowPlaceHolder=true",
-   "note": "70mm"
-  },
-  {
-   "film": "avengers-doomsday-2026",
-   "title": "Avengers: Doomsday",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-28",
-   "time": "15:50",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "dune-part-three-2026",
-   "title": "Dune: Part Three",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-28",
-   "time": "16:00",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "debut-2026",
-   "title": "The Debut",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
-   "date": "2026-12-28",
-   "time": "16:00",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/the-debut",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/30806-oj.jpg"
-  },
-  {
-   "film": "jumanji-open-world-2026",
-   "title": "Jumanji: Open World",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-28",
-   "time": "16:10",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "werwulf-2026",
-   "title": "Werwulf",
-   "venueId": "afi",
-   "venue": "AFI Silver Theatre",
-   "date": "2026-12-28",
-   "time": "16:15",
-   "ticketLink": "https://silver.afi.com/movies/detail/0100005834",
-   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005834?referenceScheme=HeadOffice&allowPlaceHolder=true"
-  },
-  {
-   "film": "werwulf-2026",
-   "title": "Werwulf",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-28",
-   "time": "16:20",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "dune-part-three-2026",
-   "title": "Dune: Part Three",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
-   "date": "2026-12-28",
-   "time": "16:30",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/dune-part-three",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/27754-oj.jpg"
-  },
-  {
    "film": "tender-loving-care-2026",
    "title": "Tender Loving Care",
    "venueId": "avalon",
@@ -1149,25 +1095,6 @@
    "time": "16:30",
    "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=676070~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
    "infoLink": "https://www.theavalon.org/films/tender-loving-care"
-  },
-  {
-   "film": "avengers-doomsday-2026",
-   "title": "Avengers: Doomsday",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-28",
-   "time": "16:50",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "avengers-doomsday-2026",
-   "title": "Avengers: Doomsday",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
-   "date": "2026-12-28",
-   "time": "17:00",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/avengers-doomsday",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
   },
   {
    "film": "debut-2026",
@@ -3003,6 +2930,16 @@
   {
    "film": "werwulf-2026",
    "title": "Werwulf",
+   "venueId": "angelika",
+   "venue": "Angelika Pop-Up at Union Market",
+   "date": "2027-01-01",
+   "time": "11:00",
+   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/werwulf",
+   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/26124-oj.jpg"
+  },
+  {
+   "film": "werwulf-2026",
+   "title": "Werwulf",
    "venueId": "afi",
    "venue": "AFI Silver Theatre",
    "date": "2027-01-01",
@@ -3029,6 +2966,16 @@
    "time": "11:30",
    "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=679084~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
    "infoLink": "https://www.theavalon.org/films/tender-loving-care"
+  },
+  {
+   "film": "debut-2026",
+   "title": "The Debut",
+   "venueId": "angelika",
+   "venue": "Angelika Pop-Up at Union Market",
+   "date": "2027-01-01",
+   "time": "11:30",
+   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/the-debut",
+   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/30806-oj.jpg"
   },
   {
    "film": "avengers-doomsday-2026",
@@ -3064,6 +3011,16 @@
   {
    "film": "werwulf-2026",
    "title": "Werwulf",
+   "venueId": "angelika",
+   "venue": "Angelika Pop-Up at Union Market",
+   "date": "2027-01-01",
+   "time": "13:40",
+   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/werwulf",
+   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/26124-oj.jpg"
+  },
+  {
+   "film": "werwulf-2026",
+   "title": "Werwulf",
    "venueId": "afi",
    "venue": "AFI Silver Theatre",
    "date": "2027-01-01",
@@ -3090,6 +3047,16 @@
    "time": "14:00",
    "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=679085~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
    "infoLink": "https://www.theavalon.org/films/tender-loving-care"
+  },
+  {
+   "film": "debut-2026",
+   "title": "The Debut",
+   "venueId": "angelika",
+   "venue": "Angelika Pop-Up at Union Market",
+   "date": "2027-01-01",
+   "time": "14:05",
+   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/the-debut",
+   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/30806-oj.jpg"
   },
   {
    "film": "debut-2026",
@@ -3133,6 +3100,16 @@
    "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005834?referenceScheme=HeadOffice&allowPlaceHolder=true"
   },
   {
+   "film": "werwulf-2026",
+   "title": "Werwulf",
+   "venueId": "angelika",
+   "venue": "Angelika Pop-Up at Union Market",
+   "date": "2027-01-01",
+   "time": "16:25",
+   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/werwulf",
+   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/26124-oj.jpg"
+  },
+  {
    "film": "tender-loving-care-2026",
    "title": "Tender Loving Care",
    "venueId": "avalon",
@@ -3141,6 +3118,16 @@
    "time": "16:30",
    "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=679086~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
    "infoLink": "https://www.theavalon.org/films/tender-loving-care"
+  },
+  {
+   "film": "debut-2026",
+   "title": "The Debut",
+   "venueId": "angelika",
+   "venue": "Angelika Pop-Up at Union Market",
+   "date": "2027-01-01",
+   "time": "16:30",
+   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/the-debut",
+   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/30806-oj.jpg"
   },
   {
    "film": "when-harry-met-sally-1989",
@@ -3173,6 +3160,17 @@
    "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005837?referenceScheme=HeadOffice&allowPlaceHolder=true"
   },
   {
+   "film": "austin-powers-international-man-of-mystery-1997",
+   "title": "Austin Powers: International Man of Mystery",
+   "venueId": "suns",
+   "venue": "Suns Cinema",
+   "date": "2027-01-01",
+   "time": "18:00",
+   "ticketLink": "https://sunscinema.com/purchase/452025/",
+   "infoLink": "https://sunscinema.com/movies/austin-powers-international-man-of-mystery/",
+   "venuePoster": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/197/2026/12/26131609/5uD4dxNX8JKFjWKYMHyOsqhi5pN.jpg"
+  },
+  {
    "film": "avengers-doomsday-2026",
    "title": "Avengers: Doomsday",
    "venueId": "angelika",
@@ -3193,6 +3191,16 @@
    "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005834?referenceScheme=HeadOffice&allowPlaceHolder=true"
   },
   {
+   "film": "debut-2026",
+   "title": "The Debut",
+   "venueId": "angelika",
+   "venue": "Angelika Pop-Up at Union Market",
+   "date": "2027-01-01",
+   "time": "19:00",
+   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/the-debut",
+   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/30806-oj.jpg"
+  },
+  {
    "film": "tender-loving-care-2026",
    "title": "Tender Loving Care",
    "venueId": "avalon",
@@ -3201,6 +3209,16 @@
    "time": "19:15",
    "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=679087~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
    "infoLink": "https://www.theavalon.org/films/tender-loving-care"
+  },
+  {
+   "film": "werwulf-2026",
+   "title": "Werwulf",
+   "venueId": "angelika",
+   "venue": "Angelika Pop-Up at Union Market",
+   "date": "2027-01-01",
+   "time": "19:15",
+   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/werwulf",
+   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/26124-oj.jpg"
   },
   {
    "film": "dune-part-three-2026",
@@ -3234,6 +3252,17 @@
    "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005786?referenceScheme=HeadOffice&allowPlaceHolder=true"
   },
   {
+   "film": "austin-powers-the-spy-who-shagged-me-1999",
+   "title": "Austin Powers: The Spy Who Shagged Me",
+   "venueId": "suns",
+   "venue": "Suns Cinema",
+   "date": "2027-01-01",
+   "time": "20:15",
+   "ticketLink": "https://sunscinema.com/purchase/452026/",
+   "infoLink": "https://sunscinema.com/movies/austin-powers-the-spy-who-shagged-me/",
+   "venuePoster": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/197/2026/12/26131646/jiF7UShERJFn5RtgfBK2lIJrOTc.jpg"
+  },
+  {
    "film": "werwulf-2026",
    "title": "Werwulf",
    "venueId": "afi",
@@ -3249,9 +3278,40 @@
    "venueId": "angelika",
    "venue": "Angelika Pop-Up at Union Market",
    "date": "2027-01-01",
-   "time": "21:45",
+   "time": "21:30",
    "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/avengers-doomsday",
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
+  },
+  {
+   "film": "debut-2026",
+   "title": "The Debut",
+   "venueId": "angelika",
+   "venue": "Angelika Pop-Up at Union Market",
+   "date": "2027-01-01",
+   "time": "21:45",
+   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/the-debut",
+   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/30806-oj.jpg"
+  },
+  {
+   "film": "werwulf-2026",
+   "title": "Werwulf",
+   "venueId": "angelika",
+   "venue": "Angelika Pop-Up at Union Market",
+   "date": "2027-01-01",
+   "time": "22:00",
+   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/werwulf",
+   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/26124-oj.jpg"
+  },
+  {
+   "film": "austin-powers-in-goldmember-2002",
+   "title": "Austin Powers in Goldmember",
+   "venueId": "suns",
+   "venue": "Suns Cinema",
+   "date": "2027-01-01",
+   "time": "22:35",
+   "ticketLink": "https://sunscinema.com/purchase/452027/",
+   "infoLink": "https://sunscinema.com/movies/austin-powers-in-goldmember/",
+   "venuePoster": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/197/2026/12/26131724/n8V61f1v7idya4WJzGEJNoIp9iL.jpg"
   },
   {
    "film": "hundreds-of-beavers-2024",
@@ -3262,6 +3322,16 @@
    "time": "10:15",
    "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=671946~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
    "infoLink": "https://www.theavalon.org/films/hundreds-of-beavers"
+  },
+  {
+   "film": "werwulf-2026",
+   "title": "Werwulf",
+   "venueId": "angelika",
+   "venue": "Angelika Pop-Up at Union Market",
+   "date": "2027-01-02",
+   "time": "11:00",
+   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/werwulf",
+   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/26124-oj.jpg"
   },
   {
    "film": "elsinore-2026",
@@ -3293,6 +3363,16 @@
    "time": "11:30",
    "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=679088~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
    "infoLink": "https://www.theavalon.org/films/tender-loving-care"
+  },
+  {
+   "film": "debut-2026",
+   "title": "The Debut",
+   "venueId": "angelika",
+   "venue": "Angelika Pop-Up at Union Market",
+   "date": "2027-01-02",
+   "time": "11:30",
+   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/the-debut",
+   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/30806-oj.jpg"
   },
   {
    "film": "werwulf-2026",
@@ -3335,6 +3415,16 @@
    "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005834?referenceScheme=HeadOffice&allowPlaceHolder=true"
   },
   {
+   "film": "werwulf-2026",
+   "title": "Werwulf",
+   "venueId": "angelika",
+   "venue": "Angelika Pop-Up at Union Market",
+   "date": "2027-01-02",
+   "time": "13:40",
+   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/werwulf",
+   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/26124-oj.jpg"
+  },
+  {
    "film": "leonora-in-the-morning-light-2025",
    "title": "Leonora in the Morning Light",
    "venueId": "nga",
@@ -3353,6 +3443,16 @@
    "time": "14:00",
    "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=679089~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
    "infoLink": "https://www.theavalon.org/films/tender-loving-care"
+  },
+  {
+   "film": "debut-2026",
+   "title": "The Debut",
+   "venueId": "angelika",
+   "venue": "Angelika Pop-Up at Union Market",
+   "date": "2027-01-02",
+   "time": "14:00",
+   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/the-debut",
+   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/30806-oj.jpg"
   },
   {
    "film": "all-of-a-sudden-2026",
@@ -3406,6 +3506,16 @@
    "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005834?referenceScheme=HeadOffice&allowPlaceHolder=true"
   },
   {
+   "film": "werwulf-2026",
+   "title": "Werwulf",
+   "venueId": "angelika",
+   "venue": "Angelika Pop-Up at Union Market",
+   "date": "2027-01-02",
+   "time": "16:25",
+   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/werwulf",
+   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/26124-oj.jpg"
+  },
+  {
    "film": "tender-loving-care-2026",
    "title": "Tender Loving Care",
    "venueId": "avalon",
@@ -3414,6 +3524,16 @@
    "time": "16:30",
    "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=679090~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
    "infoLink": "https://www.theavalon.org/films/tender-loving-care"
+  },
+  {
+   "film": "debut-2026",
+   "title": "The Debut",
+   "venueId": "angelika",
+   "venue": "Angelika Pop-Up at Union Market",
+   "date": "2027-01-02",
+   "time": "16:30",
+   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/the-debut",
+   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/30806-oj.jpg"
   },
   {
    "film": "debut-2026",
@@ -3477,6 +3597,16 @@
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
   },
   {
+   "film": "debut-2026",
+   "title": "The Debut",
+   "venueId": "angelika",
+   "venue": "Angelika Pop-Up at Union Market",
+   "date": "2027-01-02",
+   "time": "19:00",
+   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/the-debut",
+   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/30806-oj.jpg"
+  },
+  {
    "film": "tender-loving-care-2026",
    "title": "Tender Loving Care",
    "venueId": "avalon",
@@ -3485,6 +3615,16 @@
    "time": "19:15",
    "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=679091~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
    "infoLink": "https://www.theavalon.org/films/tender-loving-care"
+  },
+  {
+   "film": "werwulf-2026",
+   "title": "Werwulf",
+   "venueId": "angelika",
+   "venue": "Angelika Pop-Up at Union Market",
+   "date": "2027-01-02",
+   "time": "19:15",
+   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/werwulf",
+   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/26124-oj.jpg"
   },
   {
    "film": "debut-2026",
@@ -3516,6 +3656,16 @@
    "ticketLink": "https://silver.afi.com/movies/detail/0100005835"
   },
   {
+   "film": "avengers-doomsday-2026",
+   "title": "Avengers: Doomsday",
+   "venueId": "angelika",
+   "venue": "Angelika Pop-Up at Union Market",
+   "date": "2027-01-02",
+   "time": "21:30",
+   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/avengers-doomsday",
+   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
+  },
+  {
    "film": "werwulf-2026",
    "title": "Werwulf",
    "venueId": "afi",
@@ -3526,14 +3676,24 @@
    "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005834?referenceScheme=HeadOffice&allowPlaceHolder=true"
   },
   {
-   "film": "avengers-doomsday-2026",
-   "title": "Avengers: Doomsday",
+   "film": "debut-2026",
+   "title": "The Debut",
    "venueId": "angelika",
    "venue": "Angelika Pop-Up at Union Market",
    "date": "2027-01-02",
    "time": "21:45",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/avengers-doomsday",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
+   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/the-debut",
+   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/30806-oj.jpg"
+  },
+  {
+   "film": "werwulf-2026",
+   "title": "Werwulf",
+   "venueId": "angelika",
+   "venue": "Angelika Pop-Up at Union Market",
+   "date": "2027-01-02",
+   "time": "22:00",
+   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/werwulf",
+   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/26124-oj.jpg"
   },
   {
    "film": "tender-loving-care-2026",
@@ -3544,6 +3704,16 @@
    "time": "11:30",
    "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=679093~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
    "infoLink": "https://www.theavalon.org/films/tender-loving-care"
+  },
+  {
+   "film": "debut-2026",
+   "title": "The Debut",
+   "venueId": "angelika",
+   "venue": "Angelika Pop-Up at Union Market",
+   "date": "2027-01-03",
+   "time": "11:30",
+   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/the-debut",
+   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/30806-oj.jpg"
   },
   {
    "film": "elsinore-2026",
@@ -3589,6 +3759,16 @@
   {
    "film": "werwulf-2026",
    "title": "Werwulf",
+   "venueId": "angelika",
+   "venue": "Angelika Pop-Up at Union Market",
+   "date": "2027-01-03",
+   "time": "13:15",
+   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/werwulf",
+   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/26124-oj.jpg"
+  },
+  {
+   "film": "werwulf-2026",
+   "title": "Werwulf",
    "venueId": "afi",
    "venue": "AFI Silver Theatre",
    "date": "2027-01-03",
@@ -3615,6 +3795,16 @@
    "time": "14:00",
    "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=679094~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
    "infoLink": "https://www.theavalon.org/films/tender-loving-care"
+  },
+  {
+   "film": "debut-2026",
+   "title": "The Debut",
+   "venueId": "angelika",
+   "venue": "Angelika Pop-Up at Union Market",
+   "date": "2027-01-03",
+   "time": "14:00",
+   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/the-debut",
+   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/30806-oj.jpg"
   },
   {
    "film": "all-of-a-sudden-2026",
@@ -3658,6 +3848,16 @@
    "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005834?referenceScheme=HeadOffice&allowPlaceHolder=true"
   },
   {
+   "film": "werwulf-2026",
+   "title": "Werwulf",
+   "venueId": "angelika",
+   "venue": "Angelika Pop-Up at Union Market",
+   "date": "2027-01-03",
+   "time": "16:00",
+   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/werwulf",
+   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/26124-oj.jpg"
+  },
+  {
    "film": "dune-part-three-2026",
    "title": "Dune: Part Three",
    "venueId": "afi",
@@ -3677,6 +3877,16 @@
    "time": "16:30",
    "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=679095~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
    "infoLink": "https://www.theavalon.org/films/tender-loving-care"
+  },
+  {
+   "film": "debut-2026",
+   "title": "The Debut",
+   "venueId": "angelika",
+   "venue": "Angelika Pop-Up at Union Market",
+   "date": "2027-01-03",
+   "time": "16:30",
+   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/the-debut",
+   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/30806-oj.jpg"
   },
   {
    "film": "debut-2026",
@@ -3717,6 +3927,27 @@
    "time": "18:35",
    "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/avengers-doomsday",
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
+  },
+  {
+   "film": "werwulf-2026",
+   "title": "Werwulf",
+   "venueId": "angelika",
+   "venue": "Angelika Pop-Up at Union Market",
+   "date": "2027-01-03",
+   "time": "18:45",
+   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/werwulf",
+   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/26124-oj.jpg"
+  },
+  {
+   "film": "debut-2026",
+   "title": "The Debut",
+   "venueId": "angelika",
+   "venue": "Angelika Pop-Up at Union Market",
+   "date": "2027-01-03",
+   "time": "19:00",
+   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/the-debut",
+   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/30806-oj.jpg",
+   "note": "Open Captions"
   },
   {
    "film": "tender-loving-care-2026",
@@ -3770,6 +4001,16 @@
    "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005834?referenceScheme=HeadOffice&allowPlaceHolder=true"
   },
   {
+   "film": "werwulf-2026",
+   "title": "Werwulf",
+   "venueId": "angelika",
+   "venue": "Angelika Pop-Up at Union Market",
+   "date": "2027-01-04",
+   "time": "11:00",
+   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/werwulf",
+   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/26124-oj.jpg"
+  },
+  {
    "film": "elsinore-2026",
    "title": "Elsinore",
    "venueId": "afi",
@@ -3788,6 +4029,16 @@
    "time": "11:30",
    "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=679106~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
    "infoLink": "https://www.theavalon.org/films/tender-loving-care"
+  },
+  {
+   "film": "debut-2026",
+   "title": "The Debut",
+   "venueId": "angelika",
+   "venue": "Angelika Pop-Up at Union Market",
+   "date": "2027-01-04",
+   "time": "11:30",
+   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/the-debut",
+   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/30806-oj.jpg"
   },
   {
    "film": "werwulf-2026",
@@ -3839,6 +4090,16 @@
    "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005834?referenceScheme=HeadOffice&allowPlaceHolder=true"
   },
   {
+   "film": "werwulf-2026",
+   "title": "Werwulf",
+   "venueId": "angelika",
+   "venue": "Angelika Pop-Up at Union Market",
+   "date": "2027-01-04",
+   "time": "13:40",
+   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/werwulf",
+   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/26124-oj.jpg"
+  },
+  {
    "film": "tender-loving-care-2026",
    "title": "Tender Loving Care",
    "venueId": "avalon",
@@ -3847,6 +4108,16 @@
    "time": "14:00",
    "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=679107~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
    "infoLink": "https://www.theavalon.org/films/tender-loving-care"
+  },
+  {
+   "film": "debut-2026",
+   "title": "The Debut",
+   "venueId": "angelika",
+   "venue": "Angelika Pop-Up at Union Market",
+   "date": "2027-01-04",
+   "time": "14:00",
+   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/the-debut",
+   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/30806-oj.jpg"
   },
   {
    "film": "all-of-a-sudden-2026",
@@ -3899,6 +4170,16 @@
    "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005834?referenceScheme=HeadOffice&allowPlaceHolder=true"
   },
   {
+   "film": "werwulf-2026",
+   "title": "Werwulf",
+   "venueId": "angelika",
+   "venue": "Angelika Pop-Up at Union Market",
+   "date": "2027-01-04",
+   "time": "16:25",
+   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/werwulf",
+   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/26124-oj.jpg"
+  },
+  {
    "film": "tender-loving-care-2026",
    "title": "Tender Loving Care",
    "venueId": "avalon",
@@ -3907,6 +4188,16 @@
    "time": "16:30",
    "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=679108~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
    "infoLink": "https://www.theavalon.org/films/tender-loving-care"
+  },
+  {
+   "film": "debut-2026",
+   "title": "The Debut",
+   "venueId": "angelika",
+   "venue": "Angelika Pop-Up at Union Market",
+   "date": "2027-01-04",
+   "time": "16:30",
+   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/the-debut",
+   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/30806-oj.jpg"
   },
   {
    "film": "debut-2026",
@@ -3927,6 +4218,17 @@
    "time": "18:00",
    "ticketLink": "https://silver.afi.com/movies/detail/0100005837",
    "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005837?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "outlaw-josey-wales-1976",
+   "title": "The Outlaw Josey Wales",
+   "venueId": "suns",
+   "venue": "Suns Cinema",
+   "date": "2027-01-04",
+   "time": "18:00",
+   "ticketLink": "https://sunscinema.com/purchase/452031/",
+   "infoLink": "https://sunscinema.com/movies/the-outlaw-josey-wales/",
+   "venuePoster": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/197/2026/12/26131911/92BZIFPbyCPNhExyFScxA3xF1dy.jpg"
   },
   {
    "film": "dune-part-three-2026",
@@ -3960,6 +4262,16 @@
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
   },
   {
+   "film": "debut-2026",
+   "title": "The Debut",
+   "venueId": "angelika",
+   "venue": "Angelika Pop-Up at Union Market",
+   "date": "2027-01-04",
+   "time": "19:00",
+   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/the-debut",
+   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/30806-oj.jpg"
+  },
+  {
    "film": "remembering-diane-keaton-1977",
    "title": "Remembering Diane Keaton",
    "venueId": "avalon",
@@ -3968,6 +4280,16 @@
    "time": "19:15",
    "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=679109~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
    "infoLink": "https://www.theavalon.org/films/remembering-diane-keaton"
+  },
+  {
+   "film": "werwulf-2026",
+   "title": "Werwulf",
+   "venueId": "angelika",
+   "venue": "Angelika Pop-Up at Union Market",
+   "date": "2027-01-04",
+   "time": "19:15",
+   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/werwulf",
+   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/26124-oj.jpg"
   },
   {
    "film": "debut-2026",
@@ -4009,6 +4331,16 @@
    "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005834?referenceScheme=HeadOffice&allowPlaceHolder=true"
   },
   {
+   "film": "werwulf-2026",
+   "title": "Werwulf",
+   "venueId": "angelika",
+   "venue": "Angelika Pop-Up at Union Market",
+   "date": "2027-01-05",
+   "time": "11:00",
+   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/werwulf",
+   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/26124-oj.jpg"
+  },
+  {
    "film": "elsinore-2026",
    "title": "Elsinore",
    "venueId": "afi",
@@ -4027,6 +4359,16 @@
    "time": "11:30",
    "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=679121~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
    "infoLink": "https://www.theavalon.org/films/tender-loving-care"
+  },
+  {
+   "film": "debut-2026",
+   "title": "The Debut",
+   "venueId": "angelika",
+   "venue": "Angelika Pop-Up at Union Market",
+   "date": "2027-01-05",
+   "time": "11:30",
+   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/the-debut",
+   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/30806-oj.jpg"
   },
   {
    "film": "werwulf-2026",
@@ -4078,6 +4420,16 @@
    "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005834?referenceScheme=HeadOffice&allowPlaceHolder=true"
   },
   {
+   "film": "werwulf-2026",
+   "title": "Werwulf",
+   "venueId": "angelika",
+   "venue": "Angelika Pop-Up at Union Market",
+   "date": "2027-01-05",
+   "time": "13:40",
+   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/werwulf",
+   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/26124-oj.jpg"
+  },
+  {
    "film": "tender-loving-care-2026",
    "title": "Tender Loving Care",
    "venueId": "avalon",
@@ -4086,6 +4438,17 @@
    "time": "14:00",
    "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=679124~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
    "infoLink": "https://www.theavalon.org/films/tender-loving-care"
+  },
+  {
+   "film": "debut-2026",
+   "title": "The Debut",
+   "venueId": "angelika",
+   "venue": "Angelika Pop-Up at Union Market",
+   "date": "2027-01-05",
+   "time": "14:00",
+   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/the-debut",
+   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/30806-oj.jpg",
+   "note": "Open Captions"
   },
   {
    "film": "all-of-a-sudden-2026",
@@ -4137,6 +4500,16 @@
    "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005834?referenceScheme=HeadOffice&allowPlaceHolder=true"
   },
   {
+   "film": "werwulf-2026",
+   "title": "Werwulf",
+   "venueId": "angelika",
+   "venue": "Angelika Pop-Up at Union Market",
+   "date": "2027-01-05",
+   "time": "16:25",
+   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/werwulf",
+   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/26124-oj.jpg"
+  },
+  {
    "film": "tender-loving-care-2026",
    "title": "Tender Loving Care",
    "venueId": "avalon",
@@ -4145,6 +4518,16 @@
    "time": "16:30",
    "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=679127~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
    "infoLink": "https://www.theavalon.org/films/tender-loving-care"
+  },
+  {
+   "film": "debut-2026",
+   "title": "The Debut",
+   "venueId": "angelika",
+   "venue": "Angelika Pop-Up at Union Market",
+   "date": "2027-01-05",
+   "time": "16:30",
+   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/the-debut",
+   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/30806-oj.jpg"
   },
   {
    "film": "debut-2026",
@@ -4198,6 +4581,27 @@
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
   },
   {
+   "film": "le-petit-soldat-1963",
+   "title": "Le Petit Soldat",
+   "venueId": "suns",
+   "venue": "Suns Cinema",
+   "date": "2027-01-05",
+   "time": "19:00",
+   "ticketLink": "https://sunscinema.com/purchase/452033/",
+   "infoLink": "https://sunscinema.com/movies/le-petit-soldat/",
+   "venuePoster": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/197/2026/12/26132307/11948c7be1efba236faa29df9349a8cd.jpeg"
+  },
+  {
+   "film": "debut-2026",
+   "title": "The Debut",
+   "venueId": "angelika",
+   "venue": "Angelika Pop-Up at Union Market",
+   "date": "2027-01-05",
+   "time": "19:00",
+   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/the-debut",
+   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/30806-oj.jpg"
+  },
+  {
    "film": "tender-loving-care-2026",
    "title": "Tender Loving Care",
    "venueId": "avalon",
@@ -4206,6 +4610,16 @@
    "time": "19:15",
    "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=679130~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
    "infoLink": "https://www.theavalon.org/films/tender-loving-care"
+  },
+  {
+   "film": "werwulf-2026",
+   "title": "Werwulf",
+   "venueId": "angelika",
+   "venue": "Angelika Pop-Up at Union Market",
+   "date": "2027-01-05",
+   "time": "19:15",
+   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/werwulf",
+   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/26124-oj.jpg"
   },
   {
    "film": "debut-2026",
@@ -4237,6 +4651,17 @@
    "ticketLink": "https://silver.afi.com/movies/detail/0100005835"
   },
   {
+   "film": "alphaville-1965",
+   "title": "Alphaville",
+   "venueId": "suns",
+   "venue": "Suns Cinema",
+   "date": "2027-01-05",
+   "time": "21:15",
+   "ticketLink": "https://sunscinema.com/purchase/452034/",
+   "infoLink": "https://sunscinema.com/movies/alphaville/",
+   "venuePoster": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/197/2023/10/19141453/fFJP3D5fJDFxN7ChqSye1DZ0fTL.jpg"
+  },
+  {
    "film": "werwulf-2026",
    "title": "Werwulf",
    "venueId": "afi",
@@ -4245,6 +4670,16 @@
    "time": "21:20",
    "ticketLink": "https://silver.afi.com/movies/detail/0100005834",
    "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005834?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "werwulf-2026",
+   "title": "Werwulf",
+   "venueId": "angelika",
+   "venue": "Angelika Pop-Up at Union Market",
+   "date": "2027-01-06",
+   "time": "11:00",
+   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/werwulf",
+   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/26124-oj.jpg"
   },
   {
    "film": "elsinore-2026",
@@ -4265,6 +4700,17 @@
    "time": "11:30",
    "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=679122~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
    "infoLink": "https://www.theavalon.org/films/tender-loving-care"
+  },
+  {
+   "film": "debut-2026",
+   "title": "The Debut",
+   "venueId": "angelika",
+   "venue": "Angelika Pop-Up at Union Market",
+   "date": "2027-01-06",
+   "time": "11:30",
+   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/the-debut",
+   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/30806-oj.jpg",
+   "note": "Crybaby Matinee"
   },
   {
    "film": "werwulf-2026",
@@ -4316,6 +4762,16 @@
    "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005834?referenceScheme=HeadOffice&allowPlaceHolder=true"
   },
   {
+   "film": "werwulf-2026",
+   "title": "Werwulf",
+   "venueId": "angelika",
+   "venue": "Angelika Pop-Up at Union Market",
+   "date": "2027-01-06",
+   "time": "13:40",
+   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/werwulf",
+   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/26124-oj.jpg"
+  },
+  {
    "film": "tender-loving-care-2026",
    "title": "Tender Loving Care",
    "venueId": "avalon",
@@ -4324,6 +4780,16 @@
    "time": "14:00",
    "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=679125~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
    "infoLink": "https://www.theavalon.org/films/tender-loving-care"
+  },
+  {
+   "film": "debut-2026",
+   "title": "The Debut",
+   "venueId": "angelika",
+   "venue": "Angelika Pop-Up at Union Market",
+   "date": "2027-01-06",
+   "time": "14:00",
+   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/the-debut",
+   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/30806-oj.jpg"
   },
   {
    "film": "all-of-a-sudden-2026",
@@ -4375,6 +4841,16 @@
    "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005834?referenceScheme=HeadOffice&allowPlaceHolder=true"
   },
   {
+   "film": "werwulf-2026",
+   "title": "Werwulf",
+   "venueId": "angelika",
+   "venue": "Angelika Pop-Up at Union Market",
+   "date": "2027-01-06",
+   "time": "16:25",
+   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/werwulf",
+   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/26124-oj.jpg"
+  },
+  {
    "film": "tender-loving-care-2026",
    "title": "Tender Loving Care",
    "venueId": "avalon",
@@ -4383,6 +4859,17 @@
    "time": "16:30",
    "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=679128~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
    "infoLink": "https://www.theavalon.org/films/tender-loving-care"
+  },
+  {
+   "film": "debut-2026",
+   "title": "The Debut",
+   "venueId": "angelika",
+   "venue": "Angelika Pop-Up at Union Market",
+   "date": "2027-01-06",
+   "time": "16:30",
+   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/the-debut",
+   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/30806-oj.jpg",
+   "note": "Open Captions"
   },
   {
    "film": "debut-2026",
@@ -4434,6 +4921,25 @@
    "time": "18:45",
    "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/avengers-doomsday",
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
+  },
+  {
+   "film": "debut-2026",
+   "title": "The Debut",
+   "venueId": "angelika",
+   "venue": "Angelika Pop-Up at Union Market",
+   "date": "2027-01-06",
+   "time": "19:00",
+   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/the-debut",
+   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/30806-oj.jpg"
+  },
+  {
+   "film": "angelika-members-exclusive-mystery-screening-january-6",
+   "title": "Angelika Members Exclusive Mystery Screening: January 6",
+   "venueId": "angelika",
+   "venue": "Angelika Pop-Up at Union Market",
+   "date": "2027-01-06",
+   "time": "19:15",
+   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/angelika-members-exclusive-mystery-screening-january-6"
   },
   {
    "film": "debut-2026",
@@ -4505,6 +5011,26 @@
    "infoLink": "https://www.theavalon.org/films/tender-loving-care"
   },
   {
+   "film": "debut-2026",
+   "title": "The Debut",
+   "venueId": "angelika",
+   "venue": "Angelika Pop-Up at Union Market",
+   "date": "2027-01-07",
+   "time": "11:30",
+   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/the-debut",
+   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/30806-oj.jpg"
+  },
+  {
+   "film": "werwulf-2026",
+   "title": "Werwulf",
+   "venueId": "angelika",
+   "venue": "Angelika Pop-Up at Union Market",
+   "date": "2027-01-07",
+   "time": "11:40",
+   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/werwulf",
+   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/26124-oj.jpg"
+  },
+  {
    "film": "werwulf-2026",
    "title": "Werwulf",
    "venueId": "afi",
@@ -4564,6 +5090,16 @@
    "infoLink": "https://www.theavalon.org/films/tender-loving-care"
   },
   {
+   "film": "debut-2026",
+   "title": "The Debut",
+   "venueId": "angelika",
+   "venue": "Angelika Pop-Up at Union Market",
+   "date": "2027-01-07",
+   "time": "14:00",
+   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/the-debut",
+   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/30806-oj.jpg"
+  },
+  {
    "film": "all-of-a-sudden-2026",
    "title": "All of a Sudden",
    "venueId": "afi",
@@ -4572,6 +5108,16 @@
    "time": "14:15",
    "ticketLink": "https://silver.afi.com/movies/detail/0100005786",
    "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005786?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "werwulf-2026",
+   "title": "Werwulf",
+   "venueId": "angelika",
+   "venue": "Angelika Pop-Up at Union Market",
+   "date": "2027-01-07",
+   "time": "14:20",
+   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/werwulf",
+   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/26124-oj.jpg"
   },
   {
    "film": "debut-2026",
@@ -4625,12 +5171,32 @@
   {
    "film": "debut-2026",
    "title": "The Debut",
+   "venueId": "angelika",
+   "venue": "Angelika Pop-Up at Union Market",
+   "date": "2027-01-07",
+   "time": "16:30",
+   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/the-debut",
+   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/30806-oj.jpg"
+  },
+  {
+   "film": "debut-2026",
+   "title": "The Debut",
    "venueId": "avalon",
    "venue": "Avalon Theatre",
    "date": "2027-01-07",
    "time": "17:00",
    "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=679118~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
    "infoLink": "https://www.theavalon.org/films/the-debut"
+  },
+  {
+   "film": "werwulf-2026",
+   "title": "Werwulf",
+   "venueId": "angelika",
+   "venue": "Angelika Pop-Up at Union Market",
+   "date": "2027-01-07",
+   "time": "17:00",
+   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/werwulf",
+   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/26124-oj.jpg"
   },
   {
    "film": "elsinore-2026",
@@ -4672,6 +5238,16 @@
    "time": "18:45",
    "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/avengers-doomsday",
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
+  },
+  {
+   "film": "debut-2026",
+   "title": "The Debut",
+   "venueId": "angelika",
+   "venue": "Angelika Pop-Up at Union Market",
+   "date": "2027-01-07",
+   "time": "19:00",
+   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/the-debut",
+   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/30806-oj.jpg"
   },
   {
    "film": "tender-loving-care-2026",
@@ -5135,6 +5711,17 @@
    "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005839?referenceScheme=HeadOffice&allowPlaceHolder=true"
   },
   {
+   "film": "filibus-1915",
+   "title": "Filibus",
+   "venueId": "suns",
+   "venue": "Suns Cinema",
+   "date": "2027-01-12",
+   "time": "19:00",
+   "ticketLink": "https://sunscinema.com/purchase/452062/",
+   "infoLink": "https://sunscinema.com/movies/filibus/",
+   "venuePoster": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/197/2026/12/26133741/jLIHytkdr4MX2YRD8pvZsDIk0Iw.jpg"
+  },
+  {
    "film": "avengers-doomsday-2026",
    "title": "Avengers: Doomsday",
    "venueId": "angelika",
@@ -5213,6 +5800,17 @@
    "time": "18:20",
    "ticketLink": "https://silver.afi.com/movies/detail/0100005839",
    "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005839?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "get-carter-1971",
+   "title": "Get Carter",
+   "venueId": "suns",
+   "venue": "Suns Cinema",
+   "date": "2027-01-13",
+   "time": "19:00",
+   "ticketLink": "https://sunscinema.com/purchase/452057/",
+   "infoLink": "https://sunscinema.com/movies/get-carter/",
+   "venuePoster": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/197/2026/12/26133902/suvNK1hd7LnVhsumteyflDGlrgL.jpg"
   },
   {
    "film": "little-thief-2026",
@@ -5245,6 +5843,17 @@
    "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005839?referenceScheme=HeadOffice&allowPlaceHolder=true"
   },
   {
+   "film": "dressed-to-kill-1980",
+   "title": "Dressed to Kill",
+   "venueId": "suns",
+   "venue": "Suns Cinema",
+   "date": "2027-01-13",
+   "time": "21:35",
+   "ticketLink": "https://sunscinema.com/purchase/452058/",
+   "infoLink": "https://sunscinema.com/movies/dressed-to-kill/",
+   "venuePoster": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/197/2022/07/27142246/images-7.jpeg"
+  },
+  {
    "film": "avengers-doomsday-2026",
    "title": "Avengers: Doomsday",
    "venueId": "angelika",
@@ -5303,6 +5912,17 @@
    "time": "18:20",
    "ticketLink": "https://silver.afi.com/movies/detail/0100005839",
    "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005839?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "39-steps-1935",
+   "title": "The 39 Steps",
+   "venueId": "suns",
+   "venue": "Suns Cinema",
+   "date": "2027-01-14",
+   "time": "19:00",
+   "ticketLink": "https://sunscinema.com/purchase/452055/",
+   "infoLink": "https://sunscinema.com/movies/the-39-steps/",
+   "venuePoster": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/197/2026/12/26134001/oC81jK6aAug4MA0xzYVngHmjsZS.jpg"
   },
   {
    "film": "avengers-doomsday-2026",
@@ -5378,6 +5998,50 @@
    "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100000429?referenceScheme=HeadOffice&allowPlaceHolder=true"
   },
   {
+   "film": "bird-1988",
+   "title": "Bird",
+   "venueId": "suns",
+   "venue": "Suns Cinema",
+   "date": "2027-01-18",
+   "time": "18:00",
+   "ticketLink": "https://sunscinema.com/purchase/452068/",
+   "infoLink": "https://sunscinema.com/movies/bird-2/",
+   "venuePoster": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/197/2026/12/26135705/rTCp6M98RQAxRl0x0guU9GlH7HS.jpg"
+  },
+  {
+   "film": "rate-it-x-1986",
+   "title": "Rate It X",
+   "venueId": "suns",
+   "venue": "Suns Cinema",
+   "date": "2027-01-19",
+   "time": "19:00",
+   "ticketLink": "https://sunscinema.com/purchase/452105/",
+   "infoLink": "https://sunscinema.com/movies/rate-it-x/",
+   "venuePoster": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/197/2026/12/26144735/pvQ7Ii7OEjvB1D7w0wgglpuHYbS.jpg"
+  },
+  {
+   "film": "metropolis-1927",
+   "title": "Metropolis",
+   "venueId": "suns",
+   "venue": "Suns Cinema",
+   "date": "2027-01-19",
+   "time": "21:15",
+   "ticketLink": "https://sunscinema.com/purchase/452106/",
+   "infoLink": "https://sunscinema.com/movies/metropolis/",
+   "venuePoster": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/197/2026/12/26144359/kr9wXRN23zLuWJIelahas1mtnYj.jpg"
+  },
+  {
+   "film": "ipcress-file-1965",
+   "title": "The Ipcress File",
+   "venueId": "suns",
+   "venue": "Suns Cinema",
+   "date": "2027-01-20",
+   "time": "19:00",
+   "ticketLink": "https://sunscinema.com/purchase/452101/",
+   "infoLink": "https://sunscinema.com/movies/the-ipcress-file/",
+   "venuePoster": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/197/2026/12/26142850/iCNRK7NVhBvNpiyMRmCpTBFNoLO.jpg"
+  },
+  {
    "film": "de-gaulle-part-i-resistance-2026",
    "title": "De Gaulle – Part I: Resistance",
    "venueId": "avalon",
@@ -5398,6 +6062,17 @@
    "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005840?referenceScheme=HeadOffice&allowPlaceHolder=true",
    "series": "Twists & Turns: Christopher Nolan and Emma Thomas",
    "note": "Tickets $8"
+  },
+  {
+   "film": "man-who-would-be-king-1975",
+   "title": "The Man Who Would Be King",
+   "venueId": "suns",
+   "venue": "Suns Cinema",
+   "date": "2027-01-20",
+   "time": "21:35",
+   "ticketLink": "https://sunscinema.com/purchase/452102/",
+   "infoLink": "https://sunscinema.com/movies/the-man-who-would-be-king/",
+   "venuePoster": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/197/2026/12/26142929/1FCpHiZSez9iaLpDmvyrNt9lBua.jpg"
   },
   {
    "film": "sheep-detectives-2026",
@@ -5566,6 +6241,17 @@
    "note": "35mm · 25th Anniversary"
   },
   {
+   "film": "white-hunter-black-heart-1990",
+   "title": "White Hunter, Black Heart",
+   "venueId": "suns",
+   "venue": "Suns Cinema",
+   "date": "2027-01-25",
+   "time": "21:00",
+   "ticketLink": "https://sunscinema.com/purchase/452153/",
+   "infoLink": "https://sunscinema.com/movies/white-hunter-black-heart/",
+   "venuePoster": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/197/2026/12/26145135/ppO7yFEqxuYqauKKJy43BLmiKGs.jpg"
+  },
+  {
    "film": "hay-fever-2027",
    "title": "Hay Fever",
    "venueId": "avalon",
@@ -5649,16 +6335,6 @@
    "note": "35mm · 25th Anniversary"
   },
   {
-   "film": "paper-tiger-2026",
-   "title": "Paper Tiger",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2027-01-27",
-   "time": "20:00",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=678848~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/paper-tiger"
-  },
-  {
    "film": "chronovisor-2026",
    "title": "Chronovisor",
    "venueId": "afi",
@@ -5667,6 +6343,17 @@
    "time": "21:15",
    "ticketLink": "https://silver.afi.com/movies/detail/0100005847",
    "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005847?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "sneakers-1992",
+   "title": "Sneakers",
+   "venueId": "suns",
+   "venue": "Suns Cinema",
+   "date": "2027-01-27",
+   "time": "21:50",
+   "ticketLink": "https://sunscinema.com/purchase/452142/",
+   "infoLink": "https://sunscinema.com/movies/sneakers/",
+   "venuePoster": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/197/2025/12/23122744/l2pIGwCvpZEpBuMb55YBl6A04Jv.jpg"
   },
   {
    "film": "possible-love-2026",
@@ -5722,6 +6409,17 @@
    "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100001086?referenceScheme=HeadOffice&allowPlaceHolder=true"
   },
   {
+   "film": "wife-of-a-spy-2020",
+   "title": "Wife of a Spy",
+   "venueId": "suns",
+   "venue": "Suns Cinema",
+   "date": "2027-01-29",
+   "time": "18:00",
+   "ticketLink": "https://sunscinema.com/purchase/452137/",
+   "infoLink": "https://sunscinema.com/movies/wife-of-a-spy/",
+   "venuePoster": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/197/2026/12/26145455/A3lmLpCmeYiZQMP4ZzlmrDDKeE8-scaled.jpg"
+  },
+  {
    "film": "club-kid-2026",
    "title": "Club Kid",
    "venueId": "afi",
@@ -5731,6 +6429,16 @@
    "ticketLink": "https://silver.afi.com/movies/detail/0100005850",
    "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005850?referenceScheme=HeadOffice&allowPlaceHolder=true",
    "note": "Nominee, Best Motion Picture – Drama, 2026 Golden Globes"
+  },
+  {
+   "film": "lust-caution-2007",
+   "title": "Lust, Caution",
+   "venueId": "suns",
+   "venue": "Suns Cinema",
+   "date": "2027-01-29",
+   "time": "20:45",
+   "ticketLink": "https://sunscinema.com/purchase/452138/",
+   "infoLink": "https://sunscinema.com/movies/lust-caution/"
   },
   {
    "film": "is-god-is-2026",
@@ -5920,16 +6628,6 @@
    "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005853?referenceScheme=HeadOffice&allowPlaceHolder=true"
   },
   {
-   "film": "renoir-and-love-2027",
-   "title": "Renoir & Love",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2027-02-07",
-   "time": "10:30",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=671889~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/renoir-love"
-  },
-  {
    "film": "wildwood-2026",
    "title": "Wildwood",
    "venueId": "afi",
@@ -5979,16 +6677,6 @@
    "time": "21:00",
    "ticketLink": "https://silver.afi.com/movies/detail/0100005853",
    "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005853?referenceScheme=HeadOffice&allowPlaceHolder=true"
-  },
-  {
-   "film": "renoir-and-love-2027",
-   "title": "Renoir & Love",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2027-02-09",
-   "time": "10:30",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=671890~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/renoir-love"
   },
   {
    "film": "your-mother-your-mother-your-mother-2026",
@@ -6104,16 +6792,6 @@
    "note": "35mm"
   },
   {
-   "film": "renoir-and-love-2027",
-   "title": "Renoir & Love",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2027-02-14",
-   "time": "10:30",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=671892~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/renoir-love"
-  },
-  {
    "film": "la-bola-negra-2026",
    "title": "LA BOLA NEGRA",
    "venueId": "afi",
@@ -6125,8 +6803,8 @@
    "note": "2027 Oscar® Selection, Spain"
   },
   {
-   "film": "renoir-and-love-2027",
-   "title": "Renoir & Love",
+   "film": "renoir-and-love",
+   "title": "Renoir and Love",
    "venueId": "nga",
    "venue": "National Gallery of Art",
    "date": "2027-02-14",
@@ -6218,16 +6896,6 @@
    "ticketLink": "https://silver.afi.com/movies/detail/0100005621",
    "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005621?referenceScheme=HeadOffice&allowPlaceHolder=true",
    "note": "35mm"
-  },
-  {
-   "film": "de-gaulle-part-ii-liberty-2026",
-   "title": "De Gaulle – Part II: Liberty",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2027-02-17",
-   "time": "20:00",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=676824~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/de-gaulle-part-ii-liberty"
   },
   {
    "film": "teenage-sex-and-death-at-camp-miasma-2026",
