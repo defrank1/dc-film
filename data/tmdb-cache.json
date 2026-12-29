@@ -451,6 +451,24 @@
    ]
   }
  },
+ "before-sunrise|": {
+  "at": "2026-12-29",
+  "q": "Before Sunrise",
+  "sig": "|||",
+  "data": {
+   "tmdbId": 76,
+   "title": "Before Sunrise",
+   "year": 1995,
+   "poster": "https://image.tmdb.org/t/p/w342/kf1Jb1c2JAOqjuzA3H4oDM263uB.jpg",
+   "director": "Richard Linklater",
+   "runtime": 101,
+   "overview": "An unexpected meeting on a train leads two travelers to spend an evening wandering through Vienna. As the night unfolds, they share stories and conversations about life and love, exploring new ideas while a quiet intimacy grows between them, knowing it may be their only night together.",
+   "genres": [
+    "Drama",
+    "Romance"
+   ]
+  }
+ },
  "beginning-and-beginning-again-by-robert-beavers|": {
   "at": "2026-12-05",
   "q": "Beginning and Beginning Again by Robert Beavers",
@@ -2325,6 +2343,25 @@
    ]
   }
  },
+ "groundhog-day|": {
+  "at": "2026-12-29",
+  "q": "Groundhog Day",
+  "sig": "|||",
+  "data": {
+   "tmdbId": 137,
+   "title": "Groundhog Day",
+   "year": 1993,
+   "poster": "https://image.tmdb.org/t/p/w342/gCgt1WARPZaXnq523ySQEUKinCs.jpg",
+   "director": "Harold Ramis",
+   "runtime": 101,
+   "overview": "A cynical TV weatherman, along with his idealistic producer and his sardonic cameraman, is sent to report on Groundhog Day in the small town of Punxsutawney, where he finds himself repeating the same day over and over.",
+   "genres": [
+    "Romance",
+    "Fantasy",
+    "Comedy"
+   ]
+  }
+ },
  "growth-of-the-soil|": {
   "at": "2026-11-11",
   "q": "Growth of the Soil",
@@ -2410,6 +2447,24 @@
   "q": "Hay Fever",
   "sig": "2027|||",
   "data": null
+ },
+ "hereafter|2010": {
+  "at": "2026-12-29",
+  "q": "Hereafter",
+  "sig": "2010|Clint Eastwood||",
+  "data": {
+   "tmdbId": 44603,
+   "title": "Hereafter",
+   "year": 2010,
+   "poster": "https://image.tmdb.org/t/p/w342/nOy0X8XSmSDOuwV8pqT70WoWHwT.jpg",
+   "director": "Clint Eastwood",
+   "runtime": 129,
+   "overview": "Three people — a blue-collar American, a French journalist and a London school boy — are touched by death in different ways.",
+   "genres": [
+    "Drama",
+    "Fantasy"
+   ]
+  }
  },
  "heysel-85|2026": {
   "at": "2026-11-11",
@@ -4699,6 +4754,25 @@
    ]
   }
  },
+ "parallax-view|1974": {
+  "at": "2026-12-29",
+  "q": "The Parallax View",
+  "sig": "1974|Alan J. Pakula||",
+  "data": {
+   "tmdbId": 17365,
+   "title": "The Parallax View",
+   "year": 1974,
+   "poster": "https://image.tmdb.org/t/p/w342/5ClPRox438lwK2Eze7X5xySDaYC.jpg",
+   "director": "Alan J. Pakula",
+   "runtime": 102,
+   "overview": "An ambitious reporter gets in trouble while investigating a senator's assassination which leads to a vast conspiracy involving a multinational corporation behind every event in the world's headlines.",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Thriller"
+   ]
+  }
+ },
  "parallel-tales|": {
   "at": "2026-11-11",
   "q": "Parallel Tales",
@@ -4768,6 +4842,42 @@
    "overview": "Women (many of them lesbian) artists, writers, photographers, designers, and adventurers settled in Paris between the wars. They embraced France, some developed an ex-pat culture, and most cherished a way of life quite different than the one left behind.",
    "genres": [
     "Documentary"
+   ]
+  }
+ },
+ "past-lives|": {
+  "at": "2026-12-29",
+  "q": "Past Lives",
+  "sig": "|||",
+  "data": {
+   "tmdbId": 666277,
+   "title": "Past Lives",
+   "year": 2023,
+   "poster": "https://image.tmdb.org/t/p/w342/k3waqVXSnvCZWfJYNtdamTgTtTA.jpg",
+   "director": "Celine Song",
+   "runtime": 106,
+   "overview": "After decades apart, childhood friends Nora and Hae Sung are reunited in New York for one fateful weekend as they confront notions of destiny, love, and the choices that make a life.",
+   "genres": [
+    "Drama",
+    "Romance"
+   ]
+  }
+ },
+ "perfect-world|1993": {
+  "at": "2026-12-29",
+  "q": "A Perfect World",
+  "sig": "1993|Clint Eastwood||",
+  "data": {
+   "tmdbId": 9559,
+   "title": "A Perfect World",
+   "year": 1993,
+   "poster": "https://image.tmdb.org/t/p/w342/kWX2CYM5TbWaZwll4ysh7OjVUmJ.jpg",
+   "director": "Clint Eastwood",
+   "runtime": 138,
+   "overview": "A kidnapped boy strikes up a friendship with his captor: an escaped convict on the run from the law, headed by an honorable U.S. Marshal.",
+   "genres": [
+    "Drama",
+    "Crime"
    ]
   }
  },
@@ -5068,6 +5178,24 @@
    ]
   }
  },
+ "pride-and-prejudice|": {
+  "at": "2026-12-29",
+  "q": "Pride & Prejudice",
+  "sig": "|||",
+  "data": {
+   "tmdbId": 4348,
+   "title": "Pride & Prejudice",
+   "year": 2005,
+   "poster": "https://image.tmdb.org/t/p/w342/o8UhmEbWPHmTUxP0lMuCoqNkbB3.jpg",
+   "director": "Joe Wright",
+   "runtime": 128,
+   "overview": "A story of love and life among the landed English gentry during the Georgian era. Mr. Bennet is a gentleman living in Hertfordshire with his overbearing wife and five daughters, but if he dies their house will be inherited by a distant cousin whom they have never met, so the family's future happiness and security is dependent on the daughters making good marriages.",
+   "genres": [
+    "Drama",
+    "Romance"
+   ]
+  }
+ },
  "prince-3121-las-vegas-live|": {
   "at": "2026-11-23",
   "q": "Prince 3121 Las Vegas Live",
@@ -5162,6 +5290,25 @@
   "q": "The Promised Land",
   "sig": "|||",
   "data": null
+ },
+ "proposal|": {
+  "at": "2026-12-29",
+  "q": "The Proposal",
+  "sig": "|||",
+  "data": {
+   "tmdbId": 18240,
+   "title": "The Proposal",
+   "year": 2009,
+   "poster": "https://image.tmdb.org/t/p/w342/6stnAm1wSek8ZrislwK4xGTyCnt.jpg",
+   "director": "Anne Fletcher",
+   "runtime": 108,
+   "overview": "When she learns she's in danger of losing her visa status and being deported, overbearing book editor Margaret Tate forces her put-upon assistant, Andrew Paxton, to marry her.",
+   "genres": [
+    "Comedy",
+    "Romance",
+    "Drama"
+   ]
+  }
  },
  "prosecution|2026": {
   "at": "2026-11-11",
@@ -5359,10 +5506,21 @@
   }
  },
  "renoir-and-love|": {
-  "at": "2026-12-28",
+  "at": "2026-12-29",
   "q": "Renoir and Love",
-  "sig": "|||",
-  "data": null
+  "sig": "||tt43754565|",
+  "data": {
+   "tmdbId": 1747216,
+   "title": "Renoir & Love",
+   "year": 2027,
+   "poster": "https://image.tmdb.org/t/p/w342/50h9zwCwzrTgnaHJ1GZwT5UyuMV.jpg",
+   "director": "Ali Ray",
+   "runtime": 90,
+   "overview": "Pierre-Auguste Renoir is one of the world’s favourite artists, a founding member of the Impressionist movement and a constantly evolving artist. With exclusive access to the National Gallery’s new exciting show of the same name (3 October 2026 – 31 January 2027), Exhibition on Screen will bring Renoir’s world class works to cinema audiences. Be transported back to a Parisian summer of love…",
+   "genres": [
+    "Documentary"
+   ]
+  }
  },
  "renoir-and-love|2027": {
   "at": "2026-12-26",
@@ -6050,6 +6208,24 @@
    "genres": [
     "Drama",
     "Thriller"
+   ]
+  }
+ },
+ "sully|2016": {
+  "at": "2026-12-29",
+  "q": "Sully",
+  "sig": "2016|Clint Eastwood||",
+  "data": {
+   "tmdbId": 363676,
+   "title": "Sully",
+   "year": 2016,
+   "poster": "https://image.tmdb.org/t/p/w342/4vs83YcJ8TsabADDtaeCJ6ZTjYY.jpg",
+   "director": "Clint Eastwood",
+   "runtime": 96,
+   "overview": "On 15 January 2009, the world witnessed the 'Miracle on the Hudson' when Captain 'Sully' Sullenberger glided his disabled plane onto the Hudson River, saving the lives of all 155 souls aboard. However, even as Sully was being heralded by the public and the media for his unprecedented feat of aviation skill, an investigation was unfolding that threatened to destroy his reputation and career.",
+   "genres": [
+    "Drama",
+    "History"
    ]
   }
  },
