@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-29T07:10:11.724Z",
+ "lastUpdated": "2026-12-29T19:59:23.753Z",
  "films": {
   "39-steps-1935": {
    "title": "The 39 Steps",
@@ -996,6 +996,12 @@
    "tmdbId": 523,
    "rep": true
   },
+  "rocky-horror-picture-show-live": {
+   "title": "The Rocky Horror Picture Show (Live)",
+   "director": "Jim Sharman",
+   "runtime": 101,
+   "poster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/1587-oj.jpg"
+  },
   "rose-2026": {
    "title": "Rose",
    "year": 2026,
@@ -1109,6 +1115,21 @@
     "Comedy"
    ],
    "tmdbId": 1370191
+  },
+  "to-be-or-not-to-be-1942": {
+   "title": "To Be or Not to Be",
+   "year": 1942,
+   "director": "Ernst Lubitsch",
+   "runtime": 99,
+   "poster": "https://image.tmdb.org/t/p/w342/dDQRpEoyjHT4fzw9cNklIvZuXYg.jpg",
+   "overview": "During the Nazi occupation of Poland, an acting troupe becomes embroiled in a Polish soldier's efforts to track down a German spy.",
+   "genres": [
+    "Comedy",
+    "War",
+    "Romance"
+   ],
+   "tmdbId": 198,
+   "rep": true
   },
   "toni-erdmann-2016": {
    "title": "Toni Erdmann",
@@ -1254,179 +1275,6 @@
   }
  },
  "screenings": [
-  {
-   "film": "dune-part-three-2026",
-   "title": "Dune: Part Three",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
-   "date": "2026-12-29",
-   "time": "10:15",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/dune-part-three",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/27754-oj.jpg"
-  },
-  {
-   "film": "avengers-doomsday-2026",
-   "title": "Avengers: Doomsday",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
-   "date": "2026-12-29",
-   "time": "10:30",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/avengers-doomsday",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
-  },
-  {
-   "film": "debut-2026",
-   "title": "The Debut",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
-   "date": "2026-12-29",
-   "time": "10:45",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/the-debut",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/30806-oj.jpg"
-  },
-  {
-   "film": "werwulf-2026",
-   "title": "Werwulf",
-   "venueId": "afi",
-   "venue": "AFI Silver Theatre",
-   "date": "2026-12-29",
-   "time": "11:15",
-   "ticketLink": "https://silver.afi.com/movies/detail/0100005834",
-   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005834?referenceScheme=HeadOffice&allowPlaceHolder=true"
-  },
-  {
-   "film": "tender-loving-care-2026",
-   "title": "Tender Loving Care",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2026-12-29",
-   "time": "11:30",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=676075~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/tender-loving-care"
-  },
-  {
-   "film": "elsinore-2026",
-   "title": "Elsinore",
-   "venueId": "afi",
-   "venue": "AFI Silver Theatre",
-   "date": "2026-12-29",
-   "time": "11:50",
-   "ticketLink": "https://silver.afi.com/movies/detail/0100005837",
-   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005837?referenceScheme=HeadOffice&allowPlaceHolder=true"
-  },
-  {
-   "film": "debut-2026",
-   "title": "The Debut",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2026-12-29",
-   "time": "12:00",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=676071~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/the-debut"
-  },
-  {
-   "film": "dune-part-three-digital-2026",
-   "title": "DUNE: PART THREE (Digital)",
-   "venueId": "afi",
-   "venue": "AFI Silver Theatre",
-   "date": "2026-12-29",
-   "time": "12:15",
-   "ticketLink": "https://silver.afi.com/movies/detail/0100005835"
-  },
-  {
-   "film": "further-mis-adventures-of-cliff-booth-2026",
-   "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-29",
-   "time": "12:25",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "avengers-doomsday-2026",
-   "title": "Avengers: Doomsday",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-29",
-   "time": "12:40",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "dune-part-three-2026",
-   "title": "Dune: Part Three",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-29",
-   "time": "12:50",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "dune-part-three-2026",
-   "title": "Dune: Part Three",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
-   "date": "2026-12-29",
-   "time": "13:10",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/dune-part-three",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/27754-oj.jpg"
-  },
-  {
-   "film": "jumanji-open-world-2026",
-   "title": "Jumanji: Open World",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-29",
-   "time": "13:10",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "werwulf-2026",
-   "title": "Werwulf",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-29",
-   "time": "13:20",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "debut-2026",
-   "title": "The Debut",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
-   "date": "2026-12-29",
-   "time": "13:25",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/the-debut",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/30806-oj.jpg"
-  },
-  {
-   "film": "avengers-doomsday-2026",
-   "title": "Avengers: Doomsday",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-29",
-   "time": "13:40",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "avengers-doomsday-2026",
-   "title": "Avengers: Doomsday",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
-   "date": "2026-12-29",
-   "time": "13:45",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/avengers-doomsday",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
-  },
-  {
-   "film": "werwulf-2026",
-   "title": "Werwulf",
-   "venueId": "afi",
-   "venue": "AFI Silver Theatre",
-   "date": "2026-12-29",
-   "time": "13:45",
-   "ticketLink": "https://silver.afi.com/movies/detail/0100005834",
-   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005834?referenceScheme=HeadOffice&allowPlaceHolder=true"
-  },
   {
    "film": "tender-loving-care-2026",
    "title": "Tender Loving Care",
@@ -3201,9 +3049,9 @@
    "venue": "Suns Cinema",
    "date": "2027-01-01",
    "time": "18:00",
-   "ticketLink": "https://sunscinema.com/purchase/452025/",
-   "infoLink": "https://sunscinema.com/movies/austin-powers-international-man-of-mystery/",
-   "venuePoster": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/197/2026/12/26131609/5uD4dxNX8JKFjWKYMHyOsqhi5pN.jpg"
+   "ticketLink": "https://sunscinema.com/movies/austin-powers-international-man-of-mystery/",
+   "venuePoster": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/197/2026/12/26131609/5uD4dxNX8JKFjWKYMHyOsqhi5pN.jpg",
+   "soldOut": true
   },
   {
    "film": "dune-part-three-2026",
@@ -5753,6 +5601,17 @@
    "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/30806-oj.jpg"
   },
   {
+   "film": "to-be-or-not-to-be-1942",
+   "title": "To Be or Not to Be",
+   "venueId": "suns",
+   "venue": "Suns Cinema",
+   "date": "2027-01-07",
+   "time": "19:00",
+   "ticketLink": "https://sunscinema.com/purchase/452233/",
+   "infoLink": "https://sunscinema.com/movies/to-be-or-not-to-be/",
+   "venuePoster": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/197/2026/12/26132553/dDQRpEoyjHT4fzw9cNklIvZuXYg.jpg"
+  },
+  {
    "film": "tender-loving-care-2026",
    "title": "Tender Loving Care",
    "venueId": "avalon",
@@ -5802,16 +5661,6 @@
    "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005834?referenceScheme=HeadOffice&allowPlaceHolder=true"
   },
   {
-   "film": "avengers-doomsday-2026",
-   "title": "Avengers: Doomsday",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
-   "date": "2027-01-08",
-   "time": "10:00",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/avengers-doomsday",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
-  },
-  {
    "film": "artificial-2026",
    "title": "Artificial",
    "venueId": "afi",
@@ -5822,16 +5671,6 @@
    "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005839?referenceScheme=HeadOffice&allowPlaceHolder=true"
   },
   {
-   "film": "avengers-doomsday-2026",
-   "title": "Avengers: Doomsday",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
-   "date": "2027-01-08",
-   "time": "13:30",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/avengers-doomsday",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
-  },
-  {
    "film": "artificial-2026",
    "title": "Artificial",
    "venueId": "afi",
@@ -5840,16 +5679,6 @@
    "time": "15:30",
    "ticketLink": "https://silver.afi.com/movies/detail/0100005839",
    "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005839?referenceScheme=HeadOffice&allowPlaceHolder=true"
-  },
-  {
-   "film": "avengers-doomsday-2026",
-   "title": "Avengers: Doomsday",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
-   "date": "2027-01-08",
-   "time": "17:00",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/avengers-doomsday",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
   },
   {
    "film": "la-gradiva-2026",
@@ -5873,16 +5702,6 @@
    "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005839?referenceScheme=HeadOffice&allowPlaceHolder=true"
   },
   {
-   "film": "avengers-doomsday-2026",
-   "title": "Avengers: Doomsday",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
-   "date": "2027-01-08",
-   "time": "20:30",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/avengers-doomsday",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
-  },
-  {
    "film": "artificial-2026",
    "title": "Artificial",
    "venueId": "afi",
@@ -5903,16 +5722,6 @@
    "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100000519?referenceScheme=HeadOffice&allowPlaceHolder=true"
   },
   {
-   "film": "avengers-doomsday-2026",
-   "title": "Avengers: Doomsday",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
-   "date": "2027-01-09",
-   "time": "10:00",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/avengers-doomsday",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
-  },
-  {
    "film": "artificial-2026",
    "title": "Artificial",
    "venueId": "afi",
@@ -5921,16 +5730,6 @@
    "time": "12:40",
    "ticketLink": "https://silver.afi.com/movies/detail/0100005839",
    "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005839?referenceScheme=HeadOffice&allowPlaceHolder=true"
-  },
-  {
-   "film": "avengers-doomsday-2026",
-   "title": "Avengers: Doomsday",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
-   "date": "2027-01-09",
-   "time": "13:30",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/avengers-doomsday",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
   },
   {
    "film": "sunrise-a-song-of-two-humans-preceded-by-the-stars-watch-from-long-ago",
@@ -5953,16 +5752,6 @@
    "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005839?referenceScheme=HeadOffice&allowPlaceHolder=true"
   },
   {
-   "film": "avengers-doomsday-2026",
-   "title": "Avengers: Doomsday",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
-   "date": "2027-01-09",
-   "time": "17:00",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/avengers-doomsday",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
-  },
-  {
    "film": "artificial-2026",
    "title": "Artificial",
    "venueId": "afi",
@@ -5971,16 +5760,6 @@
    "time": "18:20",
    "ticketLink": "https://silver.afi.com/movies/detail/0100005839",
    "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005839?referenceScheme=HeadOffice&allowPlaceHolder=true"
-  },
-  {
-   "film": "avengers-doomsday-2026",
-   "title": "Avengers: Doomsday",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
-   "date": "2027-01-09",
-   "time": "20:30",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/avengers-doomsday",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
   },
   {
    "film": "artificial-2026",
@@ -5993,14 +5772,13 @@
    "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005839?referenceScheme=HeadOffice&allowPlaceHolder=true"
   },
   {
-   "film": "avengers-doomsday-2026",
-   "title": "Avengers: Doomsday",
+   "film": "rocky-horror-picture-show-live",
+   "title": "The Rocky Horror Picture Show (Live)",
    "venueId": "angelika",
    "venue": "Angelika Pop-Up at Union Market",
-   "date": "2027-01-10",
-   "time": "10:00",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/avengers-doomsday",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
+   "date": "2027-01-09",
+   "time": "22:00",
+   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/the-rocky-horror-picture-show-live"
   },
   {
    "film": "artificial-2026",
@@ -6013,17 +5791,6 @@
    "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005839?referenceScheme=HeadOffice&allowPlaceHolder=true"
   },
   {
-   "film": "avengers-doomsday-2026",
-   "title": "Avengers: Doomsday",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
-   "date": "2027-01-10",
-   "time": "13:30",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/avengers-doomsday",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg",
-   "note": "Open Captions"
-  },
-  {
    "film": "artificial-2026",
    "title": "Artificial",
    "venueId": "afi",
@@ -6032,16 +5799,6 @@
    "time": "15:30",
    "ticketLink": "https://silver.afi.com/movies/detail/0100005839",
    "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005839?referenceScheme=HeadOffice&allowPlaceHolder=true"
-  },
-  {
-   "film": "avengers-doomsday-2026",
-   "title": "Avengers: Doomsday",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
-   "date": "2027-01-10",
-   "time": "17:00",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/avengers-doomsday",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
   },
   {
    "film": "perfect-world-1993",
@@ -6065,16 +5822,6 @@
    "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005839?referenceScheme=HeadOffice&allowPlaceHolder=true"
   },
   {
-   "film": "avengers-doomsday-2026",
-   "title": "Avengers: Doomsday",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
-   "date": "2027-01-10",
-   "time": "20:30",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/avengers-doomsday",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
-  },
-  {
    "film": "artificial-2026",
    "title": "Artificial",
    "venueId": "afi",
@@ -6083,16 +5830,6 @@
    "time": "21:10",
    "ticketLink": "https://silver.afi.com/movies/detail/0100005839",
    "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005839?referenceScheme=HeadOffice&allowPlaceHolder=true"
-  },
-  {
-   "film": "avengers-doomsday-2026",
-   "title": "Avengers: Doomsday",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
-   "date": "2027-01-11",
-   "time": "10:00",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/avengers-doomsday",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
   },
   {
    "film": "artificial-2026",
@@ -6105,16 +5842,6 @@
    "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005839?referenceScheme=HeadOffice&allowPlaceHolder=true"
   },
   {
-   "film": "avengers-doomsday-2026",
-   "title": "Avengers: Doomsday",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
-   "date": "2027-01-11",
-   "time": "13:30",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/avengers-doomsday",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
-  },
-  {
    "film": "artificial-2026",
    "title": "Artificial",
    "venueId": "afi",
@@ -6123,16 +5850,6 @@
    "time": "15:30",
    "ticketLink": "https://silver.afi.com/movies/detail/0100005839",
    "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005839?referenceScheme=HeadOffice&allowPlaceHolder=true"
-  },
-  {
-   "film": "avengers-doomsday-2026",
-   "title": "Avengers: Doomsday",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
-   "date": "2027-01-11",
-   "time": "17:00",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/avengers-doomsday",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
   },
   {
    "film": "sully-2016",
@@ -6156,16 +5873,6 @@
    "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005839?referenceScheme=HeadOffice&allowPlaceHolder=true"
   },
   {
-   "film": "avengers-doomsday-2026",
-   "title": "Avengers: Doomsday",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
-   "date": "2027-01-11",
-   "time": "20:30",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/avengers-doomsday",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
-  },
-  {
    "film": "hereafter-2010",
    "title": "Hereafter",
    "venueId": "suns",
@@ -6187,16 +5894,6 @@
    "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005839?referenceScheme=HeadOffice&allowPlaceHolder=true"
   },
   {
-   "film": "avengers-doomsday-2026",
-   "title": "Avengers: Doomsday",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
-   "date": "2027-01-12",
-   "time": "10:00",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/avengers-doomsday",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
-  },
-  {
    "film": "artificial-2026",
    "title": "Artificial",
    "venueId": "afi",
@@ -6207,16 +5904,6 @@
    "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005839?referenceScheme=HeadOffice&allowPlaceHolder=true"
   },
   {
-   "film": "avengers-doomsday-2026",
-   "title": "Avengers: Doomsday",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
-   "date": "2027-01-12",
-   "time": "13:30",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/avengers-doomsday",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
-  },
-  {
    "film": "artificial-2026",
    "title": "Artificial",
    "venueId": "afi",
@@ -6225,16 +5912,6 @@
    "time": "15:30",
    "ticketLink": "https://silver.afi.com/movies/detail/0100005839",
    "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005839?referenceScheme=HeadOffice&allowPlaceHolder=true"
-  },
-  {
-   "film": "avengers-doomsday-2026",
-   "title": "Avengers: Doomsday",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
-   "date": "2027-01-12",
-   "time": "17:00",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/avengers-doomsday",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
   },
   {
    "film": "artificial-2026",
@@ -6258,16 +5935,6 @@
    "venuePoster": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/197/2026/12/26133741/jLIHytkdr4MX2YRD8pvZsDIk0Iw.jpg"
   },
   {
-   "film": "avengers-doomsday-2026",
-   "title": "Avengers: Doomsday",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
-   "date": "2027-01-12",
-   "time": "20:30",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/avengers-doomsday",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
-  },
-  {
    "film": "artificial-2026",
    "title": "Artificial",
    "venueId": "afi",
@@ -6276,16 +5943,6 @@
    "time": "21:10",
    "ticketLink": "https://silver.afi.com/movies/detail/0100005839",
    "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005839?referenceScheme=HeadOffice&allowPlaceHolder=true"
-  },
-  {
-   "film": "avengers-doomsday-2026",
-   "title": "Avengers: Doomsday",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
-   "date": "2027-01-13",
-   "time": "10:00",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/avengers-doomsday",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
   },
   {
    "film": "artificial-2026",
@@ -6298,16 +5955,6 @@
    "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005839?referenceScheme=HeadOffice&allowPlaceHolder=true"
   },
   {
-   "film": "avengers-doomsday-2026",
-   "title": "Avengers: Doomsday",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
-   "date": "2027-01-13",
-   "time": "13:30",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/avengers-doomsday",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
-  },
-  {
    "film": "artificial-2026",
    "title": "Artificial",
    "venueId": "afi",
@@ -6316,16 +5963,6 @@
    "time": "15:30",
    "ticketLink": "https://silver.afi.com/movies/detail/0100005839",
    "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005839?referenceScheme=HeadOffice&allowPlaceHolder=true"
-  },
-  {
-   "film": "avengers-doomsday-2026",
-   "title": "Avengers: Doomsday",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
-   "date": "2027-01-13",
-   "time": "17:00",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/avengers-doomsday",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
   },
   {
    "film": "artificial-2026",
@@ -6359,16 +5996,6 @@
    "infoLink": "https://www.theavalon.org/films/little-thief"
   },
   {
-   "film": "avengers-doomsday-2026",
-   "title": "Avengers: Doomsday",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
-   "date": "2027-01-13",
-   "time": "20:30",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/avengers-doomsday",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
-  },
-  {
    "film": "artificial-2026",
    "title": "Artificial",
    "venueId": "afi",
@@ -6390,16 +6017,6 @@
    "venuePoster": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/197/2022/07/27142246/images-7.jpeg"
   },
   {
-   "film": "avengers-doomsday-2026",
-   "title": "Avengers: Doomsday",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
-   "date": "2027-01-14",
-   "time": "10:00",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/avengers-doomsday",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
-  },
-  {
    "film": "artificial-2026",
    "title": "Artificial",
    "venueId": "afi",
@@ -6410,16 +6027,6 @@
    "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005839?referenceScheme=HeadOffice&allowPlaceHolder=true"
   },
   {
-   "film": "avengers-doomsday-2026",
-   "title": "Avengers: Doomsday",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
-   "date": "2027-01-14",
-   "time": "13:30",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/avengers-doomsday",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
-  },
-  {
    "film": "artificial-2026",
    "title": "Artificial",
    "venueId": "afi",
@@ -6428,16 +6035,6 @@
    "time": "15:30",
    "ticketLink": "https://silver.afi.com/movies/detail/0100005839",
    "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005839?referenceScheme=HeadOffice&allowPlaceHolder=true"
-  },
-  {
-   "film": "avengers-doomsday-2026",
-   "title": "Avengers: Doomsday",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
-   "date": "2027-01-14",
-   "time": "17:00",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/avengers-doomsday",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
   },
   {
    "film": "artificial-2026",
@@ -6459,16 +6056,6 @@
    "ticketLink": "https://sunscinema.com/purchase/452055/",
    "infoLink": "https://sunscinema.com/movies/the-39-steps/",
    "venuePoster": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/197/2026/12/26134001/oC81jK6aAug4MA0xzYVngHmjsZS.jpg"
-  },
-  {
-   "film": "avengers-doomsday-2026",
-   "title": "Avengers: Doomsday",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
-   "date": "2027-01-14",
-   "time": "20:30",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/avengers-doomsday",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
   },
   {
    "film": "artificial-2026",
@@ -7469,6 +7056,15 @@
    "note": "35mm"
   },
   {
+   "film": "rocky-horror-picture-show-live",
+   "title": "The Rocky Horror Picture Show (Live)",
+   "venueId": "angelika",
+   "venue": "Angelika Pop-Up at Union Market",
+   "date": "2027-02-13",
+   "time": "22:00",
+   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/the-rocky-horror-picture-show-live"
+  },
+  {
    "film": "renoir-and-love-2027",
    "title": "Renoir & Love",
    "venueId": "avalon",
@@ -7791,6 +7387,15 @@
    "ticketLink": "https://silver.afi.com/movies/detail/0100005844",
    "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005844?referenceScheme=HeadOffice&allowPlaceHolder=true",
    "series": "In Memoriam: Michael Caine (1933–2026)"
+  },
+  {
+   "film": "rocky-horror-picture-show-live",
+   "title": "The Rocky Horror Picture Show (Live)",
+   "venueId": "angelika",
+   "venue": "Angelika Pop-Up at Union Market",
+   "date": "2027-03-13",
+   "time": "22:00",
+   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/the-rocky-horror-picture-show-live"
   }
  ]
 }
