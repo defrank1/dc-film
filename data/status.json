@@ -1,61 +1,60 @@
 {
- "generatedAt": "2026-12-29T19:59:23.753Z",
+ "generatedAt": "2026-12-30T06:32:00.791Z",
  "venues": {
   "4eye": {
    "status": "ok",
    "count": 2,
-   "lastSuccess": "2026-12-29T19:58:50.972Z",
-   "seconds": 0.5
+   "lastSuccess": "2026-12-30T06:31:20.621Z",
+   "seconds": 0.3
   },
   "suns": {
    "status": "ok",
-   "count": 26,
-   "lastSuccess": "2026-12-29T19:58:51.565Z",
-   "seconds": 1.1
-  },
-  "loc": {
-   "status": "empty",
-   "count": 0,
-   "lastSuccess": "2026-12-29T19:58:54.151Z",
-   "seconds": 3.6,
-   "message": "no upcoming screenings listed"
-  },
-  "afi": {
-   "status": "ok",
-   "count": 240,
-   "lastSuccess": "2026-12-29T19:58:55.332Z",
-   "seconds": 5
+   "count": 55,
+   "lastSuccess": "2026-12-30T06:31:20.960Z",
+   "seconds": 0.7
   },
   "miracle": {
    "status": "ok",
    "count": 10,
-   "lastSuccess": "2026-12-29T19:58:55.410Z",
-   "seconds": 4.9
+   "lastSuccess": "2026-12-30T06:31:22.210Z",
+   "seconds": 1.9
+  },
+  "loc": {
+   "status": "empty",
+   "count": 0,
+   "lastSuccess": "2026-12-30T06:31:22.509Z",
+   "seconds": 2.1,
+   "message": "no upcoming screenings listed"
+  },
+  "afi": {
+   "status": "ok",
+   "count": 232,
+   "lastSuccess": "2026-12-30T06:31:25.641Z",
+   "seconds": 5.4
   },
   "angelika": {
    "status": "ok",
-   "count": 117,
-   "lastSuccess": "2026-12-29T19:59:02.800Z",
-   "seconds": 12.3
+   "count": 112,
+   "lastSuccess": "2026-12-30T06:31:28.813Z",
+   "seconds": 8.5
+  },
+  "nga": {
+   "status": "ok",
+   "count": 11,
+   "lastSuccess": "2026-12-30T06:31:36.064Z",
+   "seconds": 15.7
   },
   "landmark": {
    "status": "ok",
-   "count": 122,
-   "lastSuccess": "2026-12-29T19:59:15.100Z",
-   "seconds": 24.5
-  },
-  "nga": {
-   "status": "blocked",
-   "count": 11,
-   "lastSuccess": "2026-12-29T07:09:50.385Z",
-   "message": "nga.gov kept showing its browser check instead of the calendar",
-   "keptStale": true
+   "count": 153,
+   "lastSuccess": "2026-12-30T06:31:51.801Z",
+   "seconds": 31.4
   },
   "avalon": {
    "status": "ok",
-   "count": 89,
-   "lastSuccess": "2026-12-29T19:59:23.419Z",
-   "seconds": 33
+   "count": 83,
+   "lastSuccess": "2026-12-30T06:31:54.309Z",
+   "seconds": 34
   }
  }
 }
