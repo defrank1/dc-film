@@ -1,60 +1,60 @@
 {
- "generatedAt": "2027-01-01T06:57:22.525Z",
+ "generatedAt": "2027-01-01T19:53:41.892Z",
  "venues": {
-  "4eye": {
-   "status": "ok",
-   "count": 2,
-   "lastSuccess": "2027-01-01T06:56:54.927Z",
-   "seconds": 0.4
-  },
   "suns": {
    "status": "ok",
    "count": 50,
-   "lastSuccess": "2027-01-01T06:56:55.521Z",
-   "seconds": 1
+   "lastSuccess": "2027-01-01T19:53:15.930Z",
+   "seconds": 0.7
   },
   "loc": {
    "status": "empty",
    "count": 0,
-   "lastSuccess": "2027-01-01T06:56:55.729Z",
-   "seconds": 1.1,
+   "lastSuccess": "2027-01-01T19:53:15.932Z",
+   "seconds": 0.6,
    "message": "no upcoming screenings listed"
+  },
+  "4eye": {
+   "status": "ok",
+   "count": 3,
+   "lastSuccess": "2027-01-01T19:53:15.983Z",
+   "seconds": 0.8
   },
   "miracle": {
    "status": "ok",
    "count": 10,
-   "lastSuccess": "2027-01-01T06:57:02.303Z",
-   "seconds": 7.7
-  },
-  "angelika": {
-   "status": "ok",
-   "count": 86,
-   "lastSuccess": "2027-01-01T06:57:03.379Z",
-   "seconds": 8.8
+   "lastSuccess": "2027-01-01T19:53:17.140Z",
+   "seconds": 2
   },
   "afi": {
    "status": "ok",
-   "count": 246,
-   "lastSuccess": "2027-01-01T06:57:04.277Z",
-   "seconds": 9.8
+   "count": 241,
+   "lastSuccess": "2027-01-01T19:53:19.496Z",
+   "seconds": 4.5
+  },
+  "angelika": {
+   "status": "ok",
+   "count": 81,
+   "lastSuccess": "2027-01-01T19:53:26.111Z",
+   "seconds": 10.9
   },
   "nga": {
    "status": "ok",
    "count": 11,
-   "lastSuccess": "2027-01-01T06:57:07.725Z",
-   "seconds": 13.2
+   "lastSuccess": "2027-01-01T19:53:28.690Z",
+   "seconds": 13.5
   },
   "avalon": {
    "status": "ok",
-   "count": 67,
-   "lastSuccess": "2027-01-01T06:57:09.783Z",
-   "seconds": 15.2
+   "count": 65,
+   "lastSuccess": "2027-01-01T19:53:31.362Z",
+   "seconds": 16.2
   },
   "landmark": {
    "status": "ok",
-   "count": 111,
-   "lastSuccess": "2027-01-01T06:57:20.266Z",
-   "seconds": 25.6
+   "count": 105,
+   "lastSuccess": "2027-01-01T19:53:41.695Z",
+   "seconds": 26.4
   }
  }
 }
