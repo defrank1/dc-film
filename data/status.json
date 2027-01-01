@@ -1,61 +1,60 @@
 {
- "generatedAt": "2026-12-31T19:52:23.438Z",
+ "generatedAt": "2027-01-01T06:57:22.525Z",
  "venues": {
   "4eye": {
    "status": "ok",
    "count": 2,
-   "lastSuccess": "2026-12-31T19:51:53.051Z",
-   "seconds": 0.6
+   "lastSuccess": "2027-01-01T06:56:54.927Z",
+   "seconds": 0.4
   },
   "suns": {
    "status": "ok",
-   "count": 55,
-   "lastSuccess": "2026-12-31T19:51:53.267Z",
-   "seconds": 0.8
-  },
-  "miracle": {
-   "status": "ok",
-   "count": 10,
-   "lastSuccess": "2026-12-31T19:51:54.419Z",
-   "seconds": 2
+   "count": 50,
+   "lastSuccess": "2027-01-01T06:56:55.521Z",
+   "seconds": 1
   },
   "loc": {
    "status": "empty",
    "count": 0,
-   "lastSuccess": "2026-12-31T19:51:55.240Z",
-   "seconds": 2.7,
+   "lastSuccess": "2027-01-01T06:56:55.729Z",
+   "seconds": 1.1,
    "message": "no upcoming screenings listed"
   },
-  "afi": {
+  "miracle": {
    "status": "ok",
-   "count": 216,
-   "lastSuccess": "2026-12-31T19:51:57.232Z",
-   "seconds": 4.9
+   "count": 10,
+   "lastSuccess": "2027-01-01T06:57:02.303Z",
+   "seconds": 7.7
   },
   "angelika": {
    "status": "ok",
-   "count": 93,
-   "lastSuccess": "2026-12-31T19:52:00.875Z",
-   "seconds": 8.4
+   "count": 86,
+   "lastSuccess": "2027-01-01T06:57:03.379Z",
+   "seconds": 8.8
+  },
+  "afi": {
+   "status": "ok",
+   "count": 246,
+   "lastSuccess": "2027-01-01T06:57:04.277Z",
+   "seconds": 9.8
+  },
+  "nga": {
+   "status": "ok",
+   "count": 11,
+   "lastSuccess": "2027-01-01T06:57:07.725Z",
+   "seconds": 13.2
   },
   "avalon": {
    "status": "ok",
-   "count": 73,
-   "lastSuccess": "2026-12-31T19:52:08.860Z",
-   "seconds": 16.4
+   "count": 67,
+   "lastSuccess": "2027-01-01T06:57:09.783Z",
+   "seconds": 15.2
   },
   "landmark": {
    "status": "ok",
-   "count": 123,
-   "lastSuccess": "2026-12-31T19:52:17.551Z",
-   "seconds": 25
-  },
-  "nga": {
-   "status": "blocked",
-   "count": 11,
-   "lastSuccess": "2026-12-30T06:31:36.064Z",
-   "message": "nga.gov kept showing its browser check instead of the calendar",
-   "keptStale": true
+   "count": 111,
+   "lastSuccess": "2027-01-01T06:57:20.266Z",
+   "seconds": 25.6
   }
  }
 }

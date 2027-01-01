@@ -195,6 +195,25 @@
    ]
   }
  },
+ "anatomy-of-a-fall|2023": {
+  "at": "2027-01-01",
+  "q": "Anatomy of a Fall",
+  "sig": "2023|Justine Triet||",
+  "data": {
+   "tmdbId": 915935,
+   "title": "Anatomy of a Fall",
+   "year": 2023,
+   "poster": "https://image.tmdb.org/t/p/w342/1ho0d4LNZw3Y0voeKmSvPSgJOJ2.jpg",
+   "director": "Justine Triet",
+   "runtime": 151,
+   "overview": "A woman is suspected of her husband's murder, and their blind son faces a moral dilemma as the sole witness.",
+   "genres": [
+    "Thriller",
+    "Mystery",
+    "Crime"
+   ]
+  }
+ },
  "angelika-members-exclusive-mystery-screening-january-6|": {
   "at": "2026-12-28",
   "q": "Angelika Members Exclusive Mystery Screening: January 6",
@@ -1456,6 +1475,25 @@
    ]
   }
  },
+ "dark-knight|2008": {
+  "at": "2027-01-01",
+  "q": "The Dark Knight",
+  "sig": "2008|Christopher Nolan||",
+  "data": {
+   "tmdbId": 155,
+   "title": "The Dark Knight",
+   "year": 2008,
+   "poster": "https://image.tmdb.org/t/p/w342/qJ2tW6WMUDux911r6m7haRef0WH.jpg",
+   "director": "Christopher Nolan",
+   "runtime": 152,
+   "overview": "Batman raises the stakes in his war on crime. With the help of Lt. Jim Gordon and District Attorney Harvey Dent, Batman sets out to dismantle the remaining criminal organizations that plague the streets. The partnership proves to be effective, but they soon find themselves prey to a reign of chaos unleashed by a rising criminal mastermind known to the terrified citizens of Gotham as the Joker.",
+   "genres": [
+    "Action",
+    "Thriller",
+    "Crime"
+   ]
+  }
+ },
  "dark-nuns|2025": {
   "at": "2026-11-11",
   "q": "Dark Nuns",
@@ -1574,6 +1612,25 @@
    "director": "Jesse Eisenberg",
    "runtime": 105,
    "overview": "When Mona Friedman is cast in a bit part at a small community theater, she transforms from a shy, unassuming housewife into a zealous method actor willing to do anything to protect the artistic integrity of her marginal role—even if it means waging war against the show’s domineering director.",
+   "genres": [
+    "Music",
+    "Comedy",
+    "Drama"
+   ]
+  }
+ },
+ "debut|2026": {
+  "at": "2027-01-01",
+  "q": "The Debut",
+  "sig": "2026|Jesse Eisenberg|tt34718200|",
+  "data": {
+   "tmdbId": 1391239,
+   "title": "The Debut",
+   "year": 2026,
+   "poster": "https://image.tmdb.org/t/p/w342/qk8qWJxM9hZSbSjSoEz0LAzcoPb.jpg",
+   "director": "Jesse Eisenberg",
+   "runtime": 105,
+   "overview": "When Mona Friedman is cast in a bit part at a small community theater, she transforms from a shy, unassuming housewife into a zealous method actor willing to do anything to protect the artistic integrity of her marginal role—even if it means waging war against the show's domineering director.",
    "genres": [
     "Music",
     "Comedy",
@@ -1711,7 +1768,7 @@
   }
  },
  "dune-part-three-digital|2026": {
-  "at": "2026-12-27",
+  "at": "2027-01-01",
   "q": "DUNE: PART THREE (Digital)",
   "sig": "2026|Denis Villeneuve||",
   "data": null
@@ -2034,7 +2091,7 @@
   "data": null
  },
  "fatherland|2026": {
-  "at": "2026-11-11",
+  "at": "2027-01-01",
   "q": "Fatherland",
   "sig": "2026|Paweł Pawlikowski||",
   "data": {
@@ -3116,6 +3173,12 @@
     "Drama"
    ]
   }
+ },
+ "il-cinema-ritrovato-sunrise-a-song-of-two-humans|1927": {
+  "at": "2027-01-01",
+  "q": "Il Cinema Ritrovato: SUNRISE: A SONG OF TWO HUMANS",
+  "sig": "1927|F. W. Murnau||",
+  "data": null
  },
  "ill-be-gone-in-june|2026": {
   "at": "2026-11-11",
@@ -4755,6 +4818,24 @@
    ]
   }
  },
+ "obsession|2025": {
+  "at": "2027-01-01",
+  "q": "Obsession",
+  "sig": "2025|Curry Barker||",
+  "data": {
+   "tmdbId": 1339713,
+   "title": "Obsession",
+   "year": 2026,
+   "poster": "https://image.tmdb.org/t/p/w342/bRwnj8WEKBCvmfeUNOukJPwB43K.jpg",
+   "director": "Curry Barker",
+   "runtime": 109,
+   "overview": "After breaking the mysterious \"One Wish Willow\" to win his crush's heart, a hopeless romantic finds himself getting exactly what he asked for but soon discovers that some desires come at a dark, sinister price.",
+   "genres": [
+    "Horror",
+    "Thriller"
+   ]
+  }
+ },
  "once-a-thief|1991": {
   "at": "2026-11-11",
   "q": "Once a Thief",
@@ -5014,6 +5095,25 @@
   "at": "2026-12-22",
   "q": "Paper Tiger",
   "sig": "||tt34385689|",
+  "data": {
+   "tmdbId": 1381273,
+   "title": "Paper Tiger",
+   "year": 2026,
+   "poster": "https://image.tmdb.org/t/p/w342/p6oLmq5KmuWY6uRXBQBL2q30jia.jpg",
+   "director": "James Gray",
+   "runtime": 115,
+   "overview": "Two brothers become entangled in a scheme that turns out to be too good to be true. As they try to navigate their way through the dangerous world of the Russian mafia, family bonds begin to fray with life-altering consequences.",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Thriller"
+   ]
+  }
+ },
+ "paper-tiger|2026": {
+  "at": "2027-01-01",
+  "q": "Paper Tiger",
+  "sig": "2026|James Gray|tt34385689|",
   "data": {
    "tmdbId": 1381273,
    "title": "Paper Tiger",
@@ -5578,6 +5678,25 @@
    ]
   }
  },
+ "project-hail-mary|": {
+  "at": "2027-01-01",
+  "q": "Project Hail Mary",
+  "sig": "|Phil Lord, Christopher Miller||",
+  "data": {
+   "tmdbId": 687163,
+   "title": "Project Hail Mary",
+   "year": 2026,
+   "poster": "https://image.tmdb.org/t/p/w342/kWZ7RkvFqxjgmSzveIF4NwOG9qW.jpg",
+   "director": "Phil Lord, Christopher Miller",
+   "runtime": 157,
+   "overview": "Science teacher Ryland Grace wakes up on a spaceship light years from home with no recollection of who he is or how he got there. As his memory returns, he begins to uncover his mission: solve the riddle of the mysterious substance causing the sun to die out. He must call on his scientific knowledge and unorthodox ideas to save everything on Earth from extinction.",
+   "genres": [
+    "Science Fiction",
+    "Adventure",
+    "Comedy"
+   ]
+  }
+ },
  "promised-land|": {
   "at": "2026-11-11",
   "q": "The Promised Land",
@@ -5747,6 +5866,25 @@
   "at": "2026-12-16",
   "q": "Ray Gunn",
   "sig": "|||",
+  "data": {
+   "tmdbId": 940009,
+   "title": "Ray Gunn",
+   "year": 2026,
+   "poster": "https://image.tmdb.org/t/p/w342/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
+   "director": "Brad Bird",
+   "runtime": 120,
+   "overview": "In Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova.",
+   "genres": [
+    "Animation",
+    "Science Fiction",
+    "Crime"
+   ]
+  }
+ },
+ "ray-gunn|2026": {
+  "at": "2027-01-01",
+  "q": "Ray Gunn",
+  "sig": "2026|Brad Bird||",
   "data": {
    "tmdbId": 940009,
    "title": "Ray Gunn",
@@ -7584,9 +7722,9 @@
   }
  },
  "wild-horse-nine|2026": {
-  "at": "2026-12-08",
+  "at": "2027-01-01",
   "q": "Wild Horse Nine",
-  "sig": "2026|Martin McDonagh|tt15799564|",
+  "sig": "2026|Martin McDonagh||",
   "data": {
    "tmdbId": 891621,
    "title": "Wild Horse Nine",

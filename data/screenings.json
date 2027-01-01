@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-31T19:52:23.438Z",
+ "lastUpdated": "2027-01-01T06:57:22.525Z",
  "films": {
   "39-steps-1935": {
    "title": "The 39 Steps",
@@ -48,6 +48,21 @@
    "overview": "Italian artist Constantino Brumidi had a unique ability to translate the values of a young American democracy using the highest traditions of Italian painting. This cinematic journey through Brumidi’s artistic legacy examines his remarkable body of work in the US Capitol and the White House, including majestic frescoes in the Capitol Rotunda and the Senate Corridors. Through a series of…",
    "tmdbId": 1884194
   },
+  "anatomy-of-a-fall-2023": {
+   "title": "Anatomy of a Fall",
+   "year": 2023,
+   "director": "Justine Triet",
+   "runtime": 151,
+   "poster": "https://image.tmdb.org/t/p/w342/1ho0d4LNZw3Y0voeKmSvPSgJOJ2.jpg",
+   "overview": "A woman is suspected of her husband's murder, and their blind son faces a moral dilemma as the sole witness.",
+   "genres": [
+    "Thriller",
+    "Mystery",
+    "Crime"
+   ],
+   "tmdbId": 915935,
+   "rep": true
+  },
   "angelika-members-exclusive-mystery-screening-january-6": {
    "title": "Angelika Members Exclusive Mystery Screening: January 6",
    "director": "N/A",
@@ -80,49 +95,6 @@
     "Comedy"
    ],
    "tmdbId": 1492198
-  },
-  "austin-powers-in-goldmember-2002": {
-   "title": "Austin Powers in Goldmember",
-   "year": 2002,
-   "director": "Jay Roach",
-   "runtime": 94,
-   "poster": "https://image.tmdb.org/t/p/w342/n8V61f1v7idya4WJzGEJNoIp9iL.jpg",
-   "overview": "The world's most shagadelic spy continues his fight against Dr. Evil. This time, the diabolical doctor and his clone, Mini-Me, team up with a new foe—'70s kingpin Goldmember. While pursuing the team of villains to stop them from world domination, Austin gets help from his dad and an old girlfriend.",
-   "genres": [
-    "Comedy",
-    "Crime"
-   ],
-   "tmdbId": 818,
-   "rep": true
-  },
-  "austin-powers-international-man-of-mystery-1997": {
-   "title": "Austin Powers: International Man of Mystery",
-   "year": 1997,
-   "director": "Jay Roach",
-   "runtime": 89,
-   "poster": "https://image.tmdb.org/t/p/w342/5uD4dxNX8JKFjWKYMHyOsqhi5pN.jpg",
-   "overview": "As a swinging fashion photographer by day and a groovy British superagent by night, Austin Powers is the '60s' most shagadelic spy. But can he stop megalomaniac Dr. Evil after the bald villain freezes himself and unthaws in the '90s? With the help of sexy sidekick Vanessa Kensington, he just might.",
-   "genres": [
-    "Comedy",
-    "Crime"
-   ],
-   "tmdbId": 816,
-   "rep": true
-  },
-  "austin-powers-the-spy-who-shagged-me-1999": {
-   "title": "Austin Powers: The Spy Who Shagged Me",
-   "year": 1999,
-   "director": "Jay Roach",
-   "runtime": 95,
-   "poster": "https://image.tmdb.org/t/p/w342/jiF7UShERJFn5RtgfBK2lIJrOTc.jpg",
-   "overview": "When diabolical genius Dr. Evil travels back in time to steal superspy Austin Powers's ‘mojo,’ Austin must return to the swingin' '60s himself - with the help of American agent, Felicity Shagwell - to stop the dastardly plan. Once there, Austin faces off against Dr. Evil's army of minions to try to save the world in his own unbelievably groovy way.",
-   "genres": [
-    "Comedy",
-    "Adventure",
-    "Crime"
-   ],
-   "tmdbId": 817,
-   "rep": true
   },
   "avengers-doomsday-2026": {
    "title": "Avengers: Doomsday",
@@ -290,6 +262,21 @@
    "tmdbId": 8416,
    "rep": true
   },
+  "dark-knight-2008": {
+   "title": "The Dark Knight",
+   "year": 2008,
+   "director": "Christopher Nolan",
+   "runtime": 152,
+   "poster": "https://image.tmdb.org/t/p/w342/qJ2tW6WMUDux911r6m7haRef0WH.jpg",
+   "overview": "Batman raises the stakes in his war on crime. With the help of Lt. Jim Gordon and District Attorney Harvey Dent, Batman sets out to dismantle the remaining criminal organizations that plague the streets. The partnership proves to be effective, but they soon find themselves prey to a reign of chaos unleashed by a rising criminal mastermind known to the terrified citizens of Gotham as the Joker.",
+   "genres": [
+    "Action",
+    "Thriller",
+    "Crime"
+   ],
+   "tmdbId": 155,
+   "rep": true
+  },
   "de-gaulle-part-i-resistance-2026": {
    "title": "De Gaulle – Part I: Resistance",
    "year": 2026,
@@ -342,7 +329,7 @@
    "runtime": 105,
    "poster": "https://image.tmdb.org/t/p/w342/qk8qWJxM9hZSbSjSoEz0LAzcoPb.jpg",
    "still": "https://www.theavalon.org/wp-content/uploads/2026/11/THEDEBUTfeaturedWEB-300x166.jpg",
-   "overview": "When Mona Friedman is cast in a bit part at a small community theater, she transforms from a shy, unassuming housewife into a zealous method actor willing to do anything to protect the artistic integrity of her marginal role—even if it means waging war against the show’s domineering director.",
+   "overview": "When Mona Friedman is cast in a bit part at a small community theater, she transforms from a shy, unassuming housewife into a zealous method actor willing to do anything to protect the artistic integrity of her marginal role—even if it means waging war against the show's domineering director.",
    "genres": [
     "Music",
     "Comedy",
@@ -410,6 +397,19 @@
    ],
    "tmdbId": 264535,
    "rep": true
+  },
+  "fatherland-2026": {
+   "title": "Fatherland",
+   "year": 2026,
+   "director": "Paweł Pawlikowski",
+   "runtime": 82,
+   "poster": "https://image.tmdb.org/t/p/w342/oNejN1l69nBF8LdQwy5FkAQZT44.jpg",
+   "overview": "In 1949, German writer Thomas Mann and his daughter Erika embark on a road trip across a Germany in ruins, from US-dominated Frankfurt to Soviet-controlled Weimar.",
+   "genres": [
+    "Drama",
+    "History"
+   ],
+   "tmdbId": 1437696
   },
   "filibus-1915": {
    "title": "Filibus",
@@ -605,6 +605,14 @@
    ],
    "tmdbId": 1596248
   },
+  "il-cinema-ritrovato-sunrise-a-song-of-two-humans-1927": {
+   "title": "Il Cinema Ritrovato: SUNRISE: A SONG OF TWO HUMANS",
+   "year": 1927,
+   "director": "F. W. Murnau",
+   "runtime": 94,
+   "poster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100002889?referenceScheme=HeadOffice&allowPlaceHolder=true",
+   "rep": true
+  },
   "in-the-aisles-2018": {
    "title": "In the Aisles",
    "year": 2018,
@@ -792,7 +800,8 @@
     "Drama",
     "History"
    ],
-   "tmdbId": 1207627
+   "tmdbId": 1207627,
+   "rep": true
   },
   "little-thief-2026": {
    "title": "Little Thief",
@@ -984,7 +993,22 @@
    "genres": [
     "Documentary"
    ],
-   "tmdbId": 1526134
+   "tmdbId": 1526134,
+   "rep": true
+  },
+  "obsession-2025": {
+   "title": "Obsession",
+   "year": 2025,
+   "director": "Curry Barker",
+   "runtime": 109,
+   "poster": "https://image.tmdb.org/t/p/w342/bRwnj8WEKBCvmfeUNOukJPwB43K.jpg",
+   "overview": "After breaking the mysterious \"One Wish Willow\" to win his crush's heart, a hopeless romantic finds himself getting exactly what he asked for but soon discovers that some desires come at a dark, sinister price.",
+   "genres": [
+    "Horror",
+    "Thriller"
+   ],
+   "tmdbId": 1339713,
+   "rep": true
   },
   "outlaw-josey-wales-1976": {
    "title": "The Outlaw Josey Wales",
@@ -1139,6 +1163,20 @@
    ],
    "tmdbId": 2493,
    "rep": true
+  },
+  "project-hail-mary-2026": {
+   "title": "Project Hail Mary",
+   "year": 2026,
+   "director": "Phil Lord, Christopher Miller",
+   "runtime": 157,
+   "poster": "https://image.tmdb.org/t/p/w342/kWZ7RkvFqxjgmSzveIF4NwOG9qW.jpg",
+   "overview": "Science teacher Ryland Grace wakes up on a spaceship light years from home with no recollection of who he is or how he got there. As his memory returns, he begins to uncover his mission: solve the riddle of the mysterious substance causing the sun to die out. He must call on his scientific knowledge and unorthodox ideas to save everything on Earth from extinction.",
+   "genres": [
+    "Science Fiction",
+    "Adventure",
+    "Comedy"
+   ],
+   "tmdbId": 687163
   },
   "proposal-2009": {
    "title": "The Proposal",
@@ -1554,6 +1592,20 @@
    "tmdbId": 688301,
    "rep": true
   },
+  "wild-horse-nine-2026": {
+   "title": "Wild Horse Nine",
+   "year": 2026,
+   "director": "Martin McDonagh",
+   "runtime": 117,
+   "poster": "https://image.tmdb.org/t/p/w342/dNJFRtVg3xLQ7dbNIQ55cmmIniD.jpg",
+   "overview": "Shortly before the 1973 Chilean coup, CIA agents Chris and Lee are dispatched from Santiago to Easter Island by their bureau chief, MJ. Amongst the Island's iconic statues, and as the longtime partners wrestle with their dark pasts and present conspiracies, Chris's newfound bond with a pair of rebellious students threatens to send everyone’s trip to this remote paradise sideways.",
+   "genres": [
+    "Comedy",
+    "Crime",
+    "Thriller"
+   ],
+   "tmdbId": 891621
+  },
   "wildwood-2026": {
    "title": "Wildwood",
    "year": 2026,
@@ -1623,332 +1675,6 @@
   }
  },
  "screenings": [
-  {
-   "film": "tender-loving-care-2026",
-   "title": "Tender Loving Care",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2026-12-31",
-   "time": "14:00",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=676092~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/tender-loving-care"
-  },
-  {
-   "film": "all-of-a-sudden-2026",
-   "title": "All of a Sudden",
-   "venueId": "afi",
-   "venue": "AFI Silver Theatre",
-   "date": "2026-12-31",
-   "time": "14:15",
-   "ticketLink": "https://silver.afi.com/movies/detail/0100005786",
-   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005786?referenceScheme=HeadOffice&allowPlaceHolder=true"
-  },
-  {
-   "film": "debut-2026",
-   "title": "The Debut",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2026-12-31",
-   "time": "14:30",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=676086~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/the-debut"
-  },
-  {
-   "film": "dune-part-three-digital-2026",
-   "title": "DUNE: PART THREE (Digital)",
-   "venueId": "afi",
-   "venue": "AFI Silver Theatre",
-   "date": "2026-12-31",
-   "time": "15:15",
-   "ticketLink": "https://silver.afi.com/movies/detail/0100005835"
-  },
-  {
-   "film": "further-mis-adventures-of-cliff-booth-2026",
-   "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-31",
-   "time": "15:40",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "avengers-doomsday-2026",
-   "title": "Avengers: Doomsday",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-31",
-   "time": "15:50",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "dune-part-three-2026",
-   "title": "Dune: Part Three",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-31",
-   "time": "16:00",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "debut-2026",
-   "title": "The Debut",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
-   "date": "2026-12-31",
-   "time": "16:00",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/the-debut",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/30806-oj.jpg"
-  },
-  {
-   "film": "werwulf-2026",
-   "title": "Werwulf",
-   "venueId": "afi",
-   "venue": "AFI Silver Theatre",
-   "date": "2026-12-31",
-   "time": "16:00",
-   "ticketLink": "https://silver.afi.com/movies/detail/0100005834",
-   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005834?referenceScheme=HeadOffice&allowPlaceHolder=true"
-  },
-  {
-   "film": "jumanji-open-world-2026",
-   "title": "Jumanji: Open World",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-31",
-   "time": "16:10",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "werwulf-2026",
-   "title": "Werwulf",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-31",
-   "time": "16:20",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "dune-part-three-2026",
-   "title": "Dune: Part Three",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
-   "date": "2026-12-31",
-   "time": "16:30",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/dune-part-three",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/27754-oj.jpg"
-  },
-  {
-   "film": "tender-loving-care-2026",
-   "title": "Tender Loving Care",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2026-12-31",
-   "time": "16:30",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=676093~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/tender-loving-care"
-  },
-  {
-   "film": "avengers-doomsday-2026",
-   "title": "Avengers: Doomsday",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-31",
-   "time": "16:50",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "avengers-doomsday-2026",
-   "title": "Avengers: Doomsday",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
-   "date": "2026-12-31",
-   "time": "17:00",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/avengers-doomsday",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg",
-   "note": "Open Captions"
-  },
-  {
-   "film": "debut-2026",
-   "title": "The Debut",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2026-12-31",
-   "time": "17:00",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=676087~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/the-debut"
-  },
-  {
-   "film": "elsinore-2026",
-   "title": "Elsinore",
-   "venueId": "afi",
-   "venue": "AFI Silver Theatre",
-   "date": "2026-12-31",
-   "time": "18:00",
-   "ticketLink": "https://silver.afi.com/movies/detail/0100005837",
-   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005837?referenceScheme=HeadOffice&allowPlaceHolder=true"
-  },
-  {
-   "film": "dune-part-three-digital-2026",
-   "title": "DUNE: PART THREE (Digital)",
-   "venueId": "afi",
-   "venue": "AFI Silver Theatre",
-   "date": "2026-12-31",
-   "time": "18:15",
-   "ticketLink": "https://silver.afi.com/movies/detail/0100005835"
-  },
-  {
-   "film": "debut-2026",
-   "title": "The Debut",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
-   "date": "2026-12-31",
-   "time": "18:30",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/the-debut",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/30806-oj.jpg"
-  },
-  {
-   "film": "werwulf-2026",
-   "title": "Werwulf",
-   "venueId": "afi",
-   "venue": "AFI Silver Theatre",
-   "date": "2026-12-31",
-   "time": "18:30",
-   "ticketLink": "https://silver.afi.com/movies/detail/0100005834",
-   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005834?referenceScheme=HeadOffice&allowPlaceHolder=true"
-  },
-  {
-   "film": "la-bola-negra-2026",
-   "title": "LA BOLA NEGRA",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-31",
-   "time": "18:35",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "jumanji-open-world-2026",
-   "title": "Jumanji: Open World",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-31",
-   "time": "18:45",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "avengers-doomsday-2026",
-   "title": "Avengers: Doomsday",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-31",
-   "time": "19:00",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "dune-part-three-2026",
-   "title": "Dune: Part Three",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-31",
-   "time": "19:10",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "tender-loving-care-2026",
-   "title": "Tender Loving Care",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2026-12-31",
-   "time": "19:15",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=676094~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/tender-loving-care"
-  },
-  {
-   "film": "werwulf-2026",
-   "title": "Werwulf",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-31",
-   "time": "19:20",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "debut-2026",
-   "title": "The Debut",
-   "venueId": "avalon",
-   "venue": "Avalon Theatre",
-   "date": "2026-12-31",
-   "time": "19:45",
-   "ticketLink": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=676088~6c8c0697-5bfe-46a4-9ff7-3b01a44d6e6f&",
-   "infoLink": "https://www.theavalon.org/films/the-debut"
-  },
-  {
-   "film": "avengers-doomsday-2026",
-   "title": "Avengers: Doomsday",
-   "venueId": "landmark",
-   "venue": "Landmark Atlantic Plumbing Cinema",
-   "date": "2026-12-31",
-   "time": "20:00",
-   "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "dune-part-three-2026",
-   "title": "Dune: Part Three",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
-   "date": "2026-12-31",
-   "time": "20:00",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/dune-part-three",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/27754-oj.jpg"
-  },
-  {
-   "film": "all-of-a-sudden-2026",
-   "title": "All of a Sudden",
-   "venueId": "afi",
-   "venue": "AFI Silver Theatre",
-   "date": "2026-12-31",
-   "time": "20:15",
-   "ticketLink": "https://silver.afi.com/movies/detail/0100005786",
-   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005786?referenceScheme=HeadOffice&allowPlaceHolder=true"
-  },
-  {
-   "film": "avengers-doomsday-2026",
-   "title": "Avengers: Doomsday",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
-   "date": "2026-12-31",
-   "time": "20:15",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/avengers-doomsday",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/19655-oj.jpg"
-  },
-  {
-   "film": "dune-part-three-digital-2026",
-   "title": "DUNE: PART THREE (Digital)",
-   "venueId": "afi",
-   "venue": "AFI Silver Theatre",
-   "date": "2026-12-31",
-   "time": "21:00",
-   "ticketLink": "https://silver.afi.com/movies/detail/0100005835"
-  },
-  {
-   "film": "debut-2026",
-   "title": "The Debut",
-   "venueId": "angelika",
-   "venue": "Angelika Pop-Up at Union Market",
-   "date": "2026-12-31",
-   "time": "21:00",
-   "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/the-debut",
-   "venuePoster": "https://d35zcch9f9it10.cloudfront.net/wpdata/images/30806-oj.jpg"
-  },
-  {
-   "film": "werwulf-2026",
-   "title": "Werwulf",
-   "venueId": "afi",
-   "venue": "AFI Silver Theatre",
-   "date": "2026-12-31",
-   "time": "21:15",
-   "ticketLink": "https://silver.afi.com/movies/detail/0100005834",
-   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005834?referenceScheme=HeadOffice&allowPlaceHolder=true"
-  },
   {
    "film": "werwulf-2026",
    "title": "Werwulf",
@@ -2290,17 +2016,6 @@
    "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005837?referenceScheme=HeadOffice&allowPlaceHolder=true"
   },
   {
-   "film": "austin-powers-international-man-of-mystery-1997",
-   "title": "Austin Powers: International Man of Mystery",
-   "venueId": "suns",
-   "venue": "Suns Cinema",
-   "date": "2027-01-01",
-   "time": "18:00",
-   "ticketLink": "https://sunscinema.com/purchase/452025/",
-   "infoLink": "https://sunscinema.com/movies/austin-powers-international-man-of-mystery/",
-   "venuePoster": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/197/2026/12/26131609/5uD4dxNX8JKFjWKYMHyOsqhi5pN.jpg"
-  },
-  {
    "film": "dune-part-three-2026",
    "title": "Dune: Part Three",
    "venueId": "landmark",
@@ -2436,17 +2151,6 @@
    "ticketLink": "https://www.landmarktheatres.com/showtimes/"
   },
   {
-   "film": "austin-powers-the-spy-who-shagged-me-1999",
-   "title": "Austin Powers: The Spy Who Shagged Me",
-   "venueId": "suns",
-   "venue": "Suns Cinema",
-   "date": "2027-01-01",
-   "time": "20:15",
-   "ticketLink": "https://sunscinema.com/purchase/452026/",
-   "infoLink": "https://sunscinema.com/movies/austin-powers-the-spy-who-shagged-me/",
-   "venuePoster": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/197/2026/12/26131646/jiF7UShERJFn5RtgfBK2lIJrOTc.jpg"
-  },
-  {
    "film": "werwulf-2026",
    "title": "Werwulf",
    "venueId": "afi",
@@ -2530,17 +2234,6 @@
    "date": "2027-01-01",
    "time": "22:10",
    "ticketLink": "https://www.landmarktheatres.com/showtimes/"
-  },
-  {
-   "film": "austin-powers-in-goldmember-2002",
-   "title": "Austin Powers in Goldmember",
-   "venueId": "suns",
-   "venue": "Suns Cinema",
-   "date": "2027-01-01",
-   "time": "22:35",
-   "ticketLink": "https://sunscinema.com/purchase/452027/",
-   "infoLink": "https://sunscinema.com/movies/austin-powers-in-goldmember/",
-   "venuePoster": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/197/2026/12/26131724/n8V61f1v7idya4WJzGEJNoIp9iL.jpg"
   },
   {
    "film": "hundreds-of-beavers-2024",
@@ -4844,17 +4537,6 @@
    "ticketLink": "https://www.landmarktheatres.com/showtimes/"
   },
   {
-   "film": "austin-powers-international-man-of-mystery-1997",
-   "title": "Austin Powers: International Man of Mystery",
-   "venueId": "suns",
-   "venue": "Suns Cinema",
-   "date": "2027-01-06",
-   "time": "19:00",
-   "ticketLink": "https://sunscinema.com/purchase/452035/",
-   "infoLink": "https://sunscinema.com/movies/austin-powers-international-man-of-mystery/",
-   "venuePoster": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/197/2026/12/26131609/5uD4dxNX8JKFjWKYMHyOsqhi5pN.jpg"
-  },
-  {
    "film": "avengers-doomsday-2026",
    "title": "Avengers: Doomsday",
    "venueId": "landmark",
@@ -4947,17 +4629,6 @@
    "date": "2027-01-06",
    "time": "21:00",
    "ticketLink": "https://silver.afi.com/movies/detail/0100005835"
-  },
-  {
-   "film": "austin-powers-the-spy-who-shagged-me-1999",
-   "title": "Austin Powers: The Spy Who Shagged Me",
-   "venueId": "suns",
-   "venue": "Suns Cinema",
-   "date": "2027-01-06",
-   "time": "21:15",
-   "ticketLink": "https://sunscinema.com/purchase/452036/",
-   "infoLink": "https://sunscinema.com/movies/austin-powers-the-spy-who-shagged-me/",
-   "venuePoster": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/197/2026/12/26131646/jiF7UShERJFn5RtgfBK2lIJrOTc.jpg"
   },
   {
    "film": "werwulf-2026",
@@ -6158,9 +5829,9 @@
    "venue": "Suns Cinema",
    "date": "2027-01-22",
    "time": "21:05",
-   "ticketLink": "https://sunscinema.com/purchase/452094/",
-   "infoLink": "https://sunscinema.com/movies/tinker-tailor-soldier-spy/",
-   "venuePoster": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/197/2026/12/26143239/e0dZ7TapGY9HtJ9xk1TUHPEOccl.jpg"
+   "ticketLink": "https://sunscinema.com/movies/tinker-tailor-soldier-spy/",
+   "venuePoster": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/197/2026/12/26143239/e0dZ7TapGY9HtJ9xk1TUHPEOccl.jpg",
+   "soldOut": true
   },
   {
    "film": "possible-love-2026",
@@ -7424,6 +7095,323 @@
    "series": "In Memoriam: Michael Caine (1933–2026)"
   },
   {
+   "film": "filipinana-2026",
+   "title": "Filipiñana",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-03-01",
+   "time": "16:45",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005857",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005857?referenceScheme=HeadOffice&allowPlaceHolder=true",
+   "series": "In Memoriam: Jorrybell Agoto (1994–2026)"
+  },
+  {
+   "film": "batman-begins-2005",
+   "title": "Batman Begins",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-03-01",
+   "time": "21:00",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005844",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005844?referenceScheme=HeadOffice&allowPlaceHolder=true",
+   "series": "In Memoriam: Michael Caine (1933–2026)"
+  },
+  {
+   "film": "batman-begins-2005",
+   "title": "Batman Begins",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-03-02",
+   "time": "18:30",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005844",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005844?referenceScheme=HeadOffice&allowPlaceHolder=true",
+   "series": "In Memoriam: Michael Caine (1933–2026)"
+  },
+  {
+   "film": "filipinana-2026",
+   "title": "Filipiñana",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-03-02",
+   "time": "21:10",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005857",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005857?referenceScheme=HeadOffice&allowPlaceHolder=true",
+   "series": "In Memoriam: Jorrybell Agoto (1994–2026)"
+  },
+  {
+   "film": "batman-begins-2005",
+   "title": "Batman Begins",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-03-03",
+   "time": "16:00",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005844",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005844?referenceScheme=HeadOffice&allowPlaceHolder=true",
+   "series": "In Memoriam: Michael Caine (1933–2026)"
+  },
+  {
+   "film": "filipinana-2026",
+   "title": "Filipiñana",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-03-03",
+   "time": "18:45",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005857",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005857?referenceScheme=HeadOffice&allowPlaceHolder=true",
+   "series": "In Memoriam: Jorrybell Agoto (1994–2026)"
+  },
+  {
+   "film": "filipinana-2026",
+   "title": "Filipiñana",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-03-04",
+   "time": "16:15",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005857",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005857?referenceScheme=HeadOffice&allowPlaceHolder=true",
+   "series": "In Memoriam: Jorrybell Agoto (1994–2026)"
+  },
+  {
+   "film": "batman-begins-2005",
+   "title": "Batman Begins",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-03-04",
+   "time": "21:00",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005844",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005844?referenceScheme=HeadOffice&allowPlaceHolder=true",
+   "series": "In Memoriam: Michael Caine (1933–2026)"
+  },
+  {
+   "film": "anatomy-of-a-fall-2023",
+   "title": "Anatomy of a Fall",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-03-05",
+   "time": "15:15",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100004396",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100004396?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "il-cinema-ritrovato-sunrise-a-song-of-two-humans-1927",
+   "title": "Il Cinema Ritrovato: SUNRISE: A SONG OF TWO HUMANS",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-03-05",
+   "time": "18:45",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100002889"
+  },
+  {
+   "film": "paper-tiger-2026",
+   "title": "Paper Tiger",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-03-05",
+   "time": "21:00",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005858",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005858?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "anatomy-of-a-fall-2023",
+   "title": "Anatomy of a Fall",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-03-06",
+   "time": "11:15",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100004396",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100004396?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "dark-knight-2008",
+   "title": "The Dark Knight",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-03-06",
+   "time": "21:00",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100004131",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100004131?referenceScheme=HeadOffice&allowPlaceHolder=true",
+   "series": "In Memoriam: Michael Caine (1933–2026)",
+   "note": "35mm"
+  },
+  {
+   "film": "ray-gunn-2026",
+   "title": "Ray Gunn",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-03-07",
+   "time": "11:00",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005859",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005859?referenceScheme=HeadOffice&allowPlaceHolder=true",
+   "note": "Nominee, 2026 Golden Globes, Best Motion Picture – Animated"
+  },
+  {
+   "film": "debut-2026",
+   "title": "The Debut",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-03-07",
+   "time": "13:15",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005860",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005860?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "dark-knight-2008",
+   "title": "The Dark Knight",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-03-07",
+   "time": "18:30",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100004131",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100004131?referenceScheme=HeadOffice&allowPlaceHolder=true",
+   "series": "In Memoriam: Michael Caine (1933–2026)",
+   "note": "35mm"
+  },
+  {
+   "film": "ray-gunn-2026",
+   "title": "Ray Gunn",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-03-08",
+   "time": "16:00",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005859",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005859?referenceScheme=HeadOffice&allowPlaceHolder=true",
+   "note": "Nominee, 2026 Golden Globes, Best Motion Picture – Animated"
+  },
+  {
+   "film": "anatomy-of-a-fall-2023",
+   "title": "Anatomy of a Fall",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-03-08",
+   "time": "20:45",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100004396",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100004396?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "anatomy-of-a-fall-2023",
+   "title": "Anatomy of a Fall",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-03-09",
+   "time": "13:00",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100004396",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100004396?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "debut-2026",
+   "title": "The Debut",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-03-09",
+   "time": "16:15",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005860",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005860?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "ray-gunn-2026",
+   "title": "Ray Gunn",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-03-09",
+   "time": "18:30",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005859",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005859?referenceScheme=HeadOffice&allowPlaceHolder=true",
+   "note": "Nominee, 2026 Golden Globes, Best Motion Picture – Animated"
+  },
+  {
+   "film": "ray-gunn-2026",
+   "title": "Ray Gunn",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-03-10",
+   "time": "13:30",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005859",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005859?referenceScheme=HeadOffice&allowPlaceHolder=true",
+   "note": "Nominee, 2026 Golden Globes, Best Motion Picture – Animated"
+  },
+  {
+   "film": "paper-tiger-2026",
+   "title": "Paper Tiger",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-03-10",
+   "time": "18:30",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005858",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005858?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "anatomy-of-a-fall-2023",
+   "title": "Anatomy of a Fall",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-03-10",
+   "time": "21:00",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100004396",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100004396?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "paper-tiger-2026",
+   "title": "Paper Tiger",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-03-11",
+   "time": "16:00",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005858",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005858?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "debut-2026",
+   "title": "The Debut",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-03-11",
+   "time": "18:30",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005860",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005860?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "wild-horse-nine-2026",
+   "title": "Wild Horse Nine",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-03-12",
+   "time": "11:45",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005767",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005767?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "fatherland-2026",
+   "title": "Fatherland",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-03-12",
+   "time": "14:45",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005712",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005712?referenceScheme=HeadOffice&allowPlaceHolder=true",
+   "note": "2027 Oscar® Selection, Poland"
+  },
+  {
+   "film": "obsession-2025",
+   "title": "Obsession",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-03-12",
+   "time": "21:15",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005861",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005861?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "fatherland-2026",
+   "title": "Fatherland",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-03-13",
+   "time": "11:00",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005712",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005712?referenceScheme=HeadOffice&allowPlaceHolder=true",
+   "note": "2027 Oscar® Selection, Poland"
+  },
+  {
    "film": "rocky-horror-picture-show-live",
    "title": "The Rocky Horror Picture Show (Live)",
    "venueId": "angelika",
@@ -7431,6 +7419,102 @@
    "date": "2027-03-13",
    "time": "22:00",
    "ticketLink": "https://angelikafilmcenter.com/dc/movies/details/the-rocky-horror-picture-show-live"
+  },
+  {
+   "film": "project-hail-mary-2026",
+   "title": "Project Hail Mary",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-03-14",
+   "time": "13:15",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005529",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005529?referenceScheme=HeadOffice&allowPlaceHolder=true",
+   "series": "2026: A Second Look",
+   "note": "70mm"
+  },
+  {
+   "film": "wild-horse-nine-2026",
+   "title": "Wild Horse Nine",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-03-14",
+   "time": "16:00",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005767",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005767?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "wild-horse-nine-2026",
+   "title": "Wild Horse Nine",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-03-15",
+   "time": "11:45",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005767",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005767?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "wild-horse-nine-2026",
+   "title": "Wild Horse Nine",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-03-16",
+   "time": "14:00",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005767",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005767?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "obsession-2025",
+   "title": "Obsession",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-03-16",
+   "time": "18:30",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005861",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005861?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "fatherland-2026",
+   "title": "Fatherland",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-03-16",
+   "time": "20:45",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005712",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005712?referenceScheme=HeadOffice&allowPlaceHolder=true",
+   "note": "2027 Oscar® Selection, Poland"
+  },
+  {
+   "film": "obsession-2025",
+   "title": "Obsession",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-03-17",
+   "time": "12:15",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005861",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005861?referenceScheme=HeadOffice&allowPlaceHolder=true"
+  },
+  {
+   "film": "fatherland-2026",
+   "title": "Fatherland",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-03-17",
+   "time": "14:30",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005712",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005712?referenceScheme=HeadOffice&allowPlaceHolder=true",
+   "note": "2027 Oscar® Selection, Poland"
+  },
+  {
+   "film": "project-hail-mary-2026",
+   "title": "Project Hail Mary",
+   "venueId": "afi",
+   "venue": "AFI Silver Theatre",
+   "date": "2027-03-17",
+   "time": "19:30",
+   "ticketLink": "https://silver.afi.com/movies/detail/0100005529",
+   "venuePoster": "https://vista.afi.com/CDN/media/entity/get/FilmPosterGraphic/e-0100005529?referenceScheme=HeadOffice&allowPlaceHolder=true",
+   "series": "2026: A Second Look",
+   "note": "70mm"
   }
  ]
 }
