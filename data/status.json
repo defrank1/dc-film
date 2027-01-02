@@ -1,60 +1,60 @@
 {
- "generatedAt": "2027-01-01T19:53:41.892Z",
+ "generatedAt": "2027-01-02T06:20:27.232Z",
  "venues": {
   "suns": {
    "status": "ok",
-   "count": 50,
-   "lastSuccess": "2027-01-01T19:53:15.930Z",
-   "seconds": 0.7
-  },
-  "loc": {
-   "status": "empty",
-   "count": 0,
-   "lastSuccess": "2027-01-01T19:53:15.932Z",
-   "seconds": 0.6,
-   "message": "no upcoming screenings listed"
+   "count": 49,
+   "lastSuccess": "2027-01-02T06:19:34.974Z",
+   "seconds": 0.6
   },
   "4eye": {
    "status": "ok",
-   "count": 3,
-   "lastSuccess": "2027-01-01T19:53:15.983Z",
-   "seconds": 0.8
+   "count": 2,
+   "lastSuccess": "2027-01-02T06:19:35.027Z",
+   "seconds": 0.7
   },
   "miracle": {
    "status": "ok",
    "count": 10,
-   "lastSuccess": "2027-01-01T19:53:17.140Z",
+   "lastSuccess": "2027-01-02T06:19:36.380Z",
    "seconds": 2
   },
   "afi": {
    "status": "ok",
-   "count": 241,
-   "lastSuccess": "2027-01-01T19:53:19.496Z",
-   "seconds": 4.5
+   "count": 235,
+   "lastSuccess": "2027-01-02T06:19:38.360Z",
+   "seconds": 4.4
   },
   "angelika": {
    "status": "ok",
-   "count": 81,
-   "lastSuccess": "2027-01-01T19:53:26.111Z",
-   "seconds": 10.9
+   "count": 72,
+   "lastSuccess": "2027-01-02T06:19:44.296Z",
+   "seconds": 9.9
   },
   "nga": {
    "status": "ok",
    "count": 11,
-   "lastSuccess": "2027-01-01T19:53:28.690Z",
-   "seconds": 13.5
+   "lastSuccess": "2027-01-02T06:19:47.433Z",
+   "seconds": 13.1
   },
   "avalon": {
    "status": "ok",
-   "count": 65,
-   "lastSuccess": "2027-01-01T19:53:31.362Z",
-   "seconds": 16.2
+   "count": 59,
+   "lastSuccess": "2027-01-02T06:19:49.329Z",
+   "seconds": 15
   },
   "landmark": {
    "status": "ok",
-   "count": 105,
-   "lastSuccess": "2027-01-01T19:53:41.695Z",
-   "seconds": 26.4
+   "count": 88,
+   "lastSuccess": "2027-01-02T06:20:00.616Z",
+   "seconds": 26.2
+  },
+  "loc": {
+   "status": "empty",
+   "count": 0,
+   "lastSuccess": "2027-01-02T06:20:26.928Z",
+   "seconds": 52.5,
+   "message": "no upcoming screenings listed"
   }
  }
 }
